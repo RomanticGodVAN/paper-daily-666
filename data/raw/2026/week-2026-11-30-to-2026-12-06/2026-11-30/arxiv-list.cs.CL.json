@@ -1,0 +1,3585 @@
+{
+  "source": "arxiv_list_pastweek_html",
+  "category": "cs.CL",
+  "announcement_date": "2026-11-30",
+  "fetched_at": "2026-11-30T09:54:29Z",
+  "count": 188,
+  "entries": [
+    {
+      "paper_id": "2611.37917",
+      "abs_url": "https://arxiv.org/abs/2611.37917",
+      "source_category": "cs.CL",
+      "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+      "authors": [
+        "Samuel Simko",
+        "Punya Syon Pandey",
+        "Zhijing Jin",
+        "Bernhard Schölkopf"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37881",
+      "abs_url": "https://arxiv.org/abs/2611.37881",
+      "source_category": "cs.CL",
+      "title": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
+      "authors": [
+        "Liana Ermakova",
+        "Igor Kuzmin",
+        "Jaap Kamps"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37839",
+      "abs_url": "https://arxiv.org/abs/2611.37839",
+      "source_category": "cs.CL",
+      "title": "A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation",
+      "authors": [
+        "Jungseob Lee",
+        "Sugyeong Eo",
+        "Chanjun Park",
+        "Hyeonseok Moon",
+        "Jaehyung Seo"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37838",
+      "abs_url": "https://arxiv.org/abs/2611.37838",
+      "source_category": "cs.CL",
+      "title": "GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression",
+      "authors": [
+        "Nikolai Kaliazin",
+        "Magauiya Zhussip",
+        "Baher Mohammad",
+        "Ammar Ali",
+        "Stamatios Lefkimmiatis"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37814",
+      "abs_url": "https://arxiv.org/abs/2611.37814",
+      "source_category": "cs.CL",
+      "title": "Rectifying Latent Dynamics inside Looped Transformers",
+      "authors": [
+        "Jizhihui Liu",
+        "Mingyue Guo",
+        "Jinpeng Wang",
+        "Lu Wang",
+        "Yaowei Wang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37772",
+      "abs_url": "https://arxiv.org/abs/2611.37772",
+      "source_category": "cs.CL",
+      "title": "Labels, Sources and Routes: Presentation Sensitivity and Advice Following in Language Models",
+      "authors": [
+        "Rushitha Satla",
+        "Nithin Nagaraj"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37746",
+      "abs_url": "https://arxiv.org/abs/2611.37746",
+      "source_category": "cs.CL",
+      "title": "HistXLS: Cross-Lingual Text Summarization of Historical Documents",
+      "authors": [
+        "Matthias Schöffel",
+        "Marco Zeulner",
+        "Matthias Aßenmacher",
+        "Esteban Garcés Arias"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37741",
+      "abs_url": "https://arxiv.org/abs/2611.37741",
+      "source_category": "cs.CL",
+      "title": "SeenRef: How Reference Choice Distorts Few-Shot Style-Adaptation Scores",
+      "authors": [
+        "Jiwoo Jung",
+        "Daecheol An"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37726",
+      "abs_url": "https://arxiv.org/abs/2611.37726",
+      "source_category": "cs.CL",
+      "title": "Same Change, Different Meaning: A Paired Audit of Epistemic Drift in LLM Rewrites",
+      "authors": [
+        "Aliaksei Kaliutau"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37706",
+      "abs_url": "https://arxiv.org/abs/2611.37706",
+      "source_category": "cs.CL",
+      "title": "Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule",
+      "authors": [
+        "Shounak Paul",
+        "Seungeon Lee",
+        "Christoph Engel",
+        "Krishna P. Gummadi"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37705",
+      "abs_url": "https://arxiv.org/abs/2611.37705",
+      "source_category": "cs.CL",
+      "title": "REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank",
+      "authors": [
+        "Tianyi Li",
+        "Aditya A. Ramesh",
+        "Nacime Bouziani",
+        "Jens Lehmann",
+        "Stefanos Laskaridis"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37690",
+      "abs_url": "https://arxiv.org/abs/2611.37690",
+      "source_category": "cs.CL",
+      "title": "Investigating the effect of spontaneous speech features on by-speaker automatic speech recognition performance",
+      "authors": [
+        "Jessica Wormald",
+        "Lauren Harrington"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37670",
+      "abs_url": "https://arxiv.org/abs/2611.37670",
+      "source_category": "cs.CL",
+      "title": "SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy",
+      "authors": [
+        "Kangcheng Luo",
+        "Weijia Zhang",
+        "Jue Zhang",
+        "Yiming Jia",
+        "Zhe Li",
+        "Xuzheng Chen",
+        "Chenglei Shen",
+        "Shuheng Cao",
+        "Hongyi Du",
+        "Yijie Lu",
+        "Xingyuan Lu",
+        "Zhenwei An",
+        "Kun Xu",
+        "Yansong Feng"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37660",
+      "abs_url": "https://arxiv.org/abs/2611.37660",
+      "source_category": "cs.CL",
+      "title": "Spontaneous reasoning reorders language models' gains from chain-of-thought",
+      "authors": [
+        "Dean Ariel",
+        "Eyal Hadad",
+        "Harel Navon",
+        "Tomer Hamuel",
+        "Ran Balicer",
+        "Seffi Cohen"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37659",
+      "abs_url": "https://arxiv.org/abs/2611.37659",
+      "source_category": "cs.CL",
+      "title": "Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents",
+      "authors": [
+        "Jing Jin",
+        "An-Zi Yen",
+        "Hen-Hsen Huang",
+        "Hsin-Hsi Chen"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37554",
+      "abs_url": "https://arxiv.org/abs/2611.37554",
+      "source_category": "cs.CL",
+      "title": "Patient-Specific Residual-Error Modeling in Personalized Mandarin Dysarthric ASR: Distributional Fidelity and Correction Diagnostics",
+      "authors": [
+        "Zhongzhen Ding",
+        "Yuxuan Wu",
+        "Zhaojie Luo"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37527",
+      "abs_url": "https://arxiv.org/abs/2611.37527",
+      "source_category": "cs.CL",
+      "title": "SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services",
+      "authors": [
+        "Xijia Feng",
+        "Han Qiu",
+        "Jianshuo Dong",
+        "Biplab Sikdar"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37486",
+      "abs_url": "https://arxiv.org/abs/2611.37486",
+      "source_category": "cs.CL",
+      "title": "Multi-Scale Selective State-Space Memory for Temporal Knowledge Graph Extrapolation",
+      "authors": [
+        "Xitong Xu",
+        "Pingyang Huang",
+        "Yuqian Gao",
+        "Siyuan Li"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37474",
+      "abs_url": "https://arxiv.org/abs/2611.37474",
+      "source_category": "cs.CL",
+      "title": "JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search",
+      "authors": [
+        "Hu Tu",
+        "Zhen Zhao",
+        "Linjian Meng",
+        "Yuqi Fang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37472",
+      "abs_url": "https://arxiv.org/abs/2611.37472",
+      "source_category": "cs.CL",
+      "title": "Prompt Geometry: Pullback Fisher Metrics for LLM Interpretability",
+      "authors": [
+        "Harry Cavanagh",
+        "Edward Hirst",
+        "Guto Leoni Santos",
+        "Tomás S. R. Silva"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37415",
+      "abs_url": "https://arxiv.org/abs/2611.37415",
+      "source_category": "cs.CL",
+      "title": "A linguistic evaluation of transcription errors produced by an automatic speech recognition system",
+      "authors": [
+        "Lauren Harrington",
+        "Jessica Wormald",
+        "Tallulah Buckley"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37385",
+      "abs_url": "https://arxiv.org/abs/2611.37385",
+      "source_category": "cs.CL",
+      "title": "Reconciling Conflicting Signals in LLM Post-Training",
+      "authors": [
+        "Zhouyang Yu",
+        "Shiqi Liu",
+        "Zeyu He",
+        "Feihong Zhang",
+        "Jing Su",
+        "Kai Yu",
+        "Yang Guan",
+        "Shengbo Eben Li"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37377",
+      "abs_url": "https://arxiv.org/abs/2611.37377",
+      "source_category": "cs.CL",
+      "title": "SILICA: Certified Counterfactual Evaluation of Identifiability in Unseen-Language Induction",
+      "authors": [
+        "Pengcheng Xu",
+        "Xinyu Guan"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37373",
+      "abs_url": "https://arxiv.org/abs/2611.37373",
+      "source_category": "cs.CL",
+      "title": "To Optimize or Not to Optimize: When Input Optimization Helps and Hurts LLM Agents",
+      "authors": [
+        "Chuang Zhao",
+        "Xiaomeng Li"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37363",
+      "abs_url": "https://arxiv.org/abs/2611.37363",
+      "source_category": "cs.CL",
+      "title": "Value-grounded schema-graph reasoning for auditable Text-to-SQL in electronic medical records",
+      "authors": [
+        "Weikuan Qiu",
+        "Chongzhao Xu",
+        "Xijian Zhuo",
+        "Jinlian Ma"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37357",
+      "abs_url": "https://arxiv.org/abs/2611.37357",
+      "source_category": "cs.CL",
+      "title": "BhashaGuard: Robust Transformer Models for Hindi Language under Stealthy Poisoning Attacks",
+      "authors": [
+        "Koushik Layek",
+        "Yogender Kumar",
+        "Ramesh Naidu Laveti",
+        "Hari Babu Pasupuleti"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37347",
+      "abs_url": "https://arxiv.org/abs/2611.37347",
+      "source_category": "cs.CL",
+      "title": "How many prompts, models, and runs? A generalizability theory tutorial for large language model ratings of L2 pragmatic appropriateness",
+      "authors": [
+        "Katikela Sreeharsha Kishore"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37344",
+      "abs_url": "https://arxiv.org/abs/2611.37344",
+      "source_category": "cs.CL",
+      "title": "Assessing Cross-lingual Knowledge Conductivity in LLMs",
+      "authors": [
+        "Antoni Lasik",
+        "Ondřej Dušek",
+        "Mateusz Lango"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37328",
+      "abs_url": "https://arxiv.org/abs/2611.37328",
+      "source_category": "cs.CL",
+      "title": "Schema-Guided LLM Verification and Conflict Resolution between LLM-Based and Data-Driven Causal Discovery",
+      "authors": [
+        "Amana Batool",
+        "Zhangchi Qiu",
+        "Christopher P. Carty",
+        "Michael Schwartz",
+        "Alan Wee-Chung Liew"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37309",
+      "abs_url": "https://arxiv.org/abs/2611.37309",
+      "source_category": "cs.CL",
+      "title": "MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces",
+      "authors": [
+        "Jan Frick",
+        "Dennis Fast",
+        "Conor Fallon",
+        "Konstantin Schlüter",
+        "Roseli Neuschäfer",
+        "Jonas Antonio Cittadino",
+        "Felix Gers",
+        "Alexander Löser"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37296",
+      "abs_url": "https://arxiv.org/abs/2611.37296",
+      "source_category": "cs.CL",
+      "title": "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings",
+      "authors": [
+        "A. Orhun Gun"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "q-fin.GN"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37293",
+      "abs_url": "https://arxiv.org/abs/2611.37293",
+      "source_category": "cs.CL",
+      "title": "From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures",
+      "authors": [
+        "A. Orhun Gun"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "q-fin.GN"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37292",
+      "abs_url": "https://arxiv.org/abs/2611.37292",
+      "source_category": "cs.CL",
+      "title": "Disentangling and Mitigating Biases in LLM-as-a-Judge Evaluation of Summaries",
+      "authors": [
+        "Alireza Zarei",
+        "Jonathn Chang",
+        "Radoslav Koynov",
+        "Rosan Sharma",
+        "Andreas Henrich",
+        "Philipp Wieder"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37284",
+      "abs_url": "https://arxiv.org/abs/2611.37284",
+      "source_category": "cs.CL",
+      "title": "Evaluating Retrieval-Augmented Large Language Models for Causal Discovery in Cerebral Palsy",
+      "authors": [
+        "Amana Batool",
+        "Zhangchi Qiu",
+        "Christopher P. Carty",
+        "Michael Schwartz",
+        "Alan Wee-Chung Liew"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37283",
+      "abs_url": "https://arxiv.org/abs/2611.37283",
+      "source_category": "cs.CL",
+      "title": "Internal, Verbalised, and Perceived Confidence in Multilingual LLMs",
+      "authors": [
+        "Alessandra Terranova",
+        "Alexandra Birch",
+        "Björn Ross"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37274",
+      "abs_url": "https://arxiv.org/abs/2611.37274",
+      "source_category": "cs.CL",
+      "title": "Intern-Med: Step-Level Credit Assignment for Medical Reasoning",
+      "authors": [
+        "Shuyun Yang",
+        "Rongzhao Zhang",
+        "Tao Yang",
+        "Yiran Wang",
+        "Xiangyu Li",
+        "Lantian Zhang",
+        "Lu Lu",
+        "Yun Zhong",
+        "Jinru Ding",
+        "Mouxiao Bian",
+        "Yi Fu",
+        "Zhao Jin",
+        "Ming Hu",
+        "Yirong Chen",
+        "Jie Xu"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37273",
+      "abs_url": "https://arxiv.org/abs/2611.37273",
+      "source_category": "cs.CL",
+      "title": "Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B",
+      "authors": [
+        "Kapardhi Kannekanti",
+        "Durvankur Chavan",
+        "B Tarun Sandilya"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37263",
+      "abs_url": "https://arxiv.org/abs/2611.37263",
+      "source_category": "cs.CL",
+      "title": "RoDeL: Role-Decoupled Learning for Context Distillation",
+      "authors": [
+        "Ruiyi Yan",
+        "Zhuoyuan Mao",
+        "Yugo Murawaki",
+        "Yiwen Guo"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37257",
+      "abs_url": "https://arxiv.org/abs/2611.37257",
+      "source_category": "cs.CL",
+      "title": "Linguistic Features of Local Geometry in Language Models",
+      "authors": [
+        "Lucia Domenichelli",
+        "Iuri Macocco",
+        "Dominique Brunato",
+        "Felice Dell'Orletta",
+        "Marco Baroni"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37256",
+      "abs_url": "https://arxiv.org/abs/2611.37256",
+      "source_category": "cs.CL",
+      "title": "Measuring Word-Order Flexibility Without Syntactic Annotations",
+      "authors": [
+        "Wessel Poelman",
+        "Kushal Tatariya",
+        "Jonas Mayer Martins",
+        "Coleman Haley",
+        "Miryam de Lhoneux"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37244",
+      "abs_url": "https://arxiv.org/abs/2611.37244",
+      "source_category": "cs.CL",
+      "title": "Self-Train, Then Buy: Budgeted Adaptation of Hate-Speech Classifiers under Cross-Dataset Shift",
+      "authors": [
+        "Gal Shubeli",
+        "Dan Vilenchik",
+        "Tal Golan"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37235",
+      "abs_url": "https://arxiv.org/abs/2611.37235",
+      "source_category": "cs.CL",
+      "title": "VESTIGE: What De-identification Leaves Behind in Multilingual Healthcare Communication",
+      "authors": [
+        "Christoph Otto",
+        "Antonin Meyer",
+        "Vera Czehmann",
+        "Matthieu Le Cauchois",
+        "Adèle Lutun",
+        "Katharina Kersting",
+        "Elisabeth Eberle",
+        "Sebastian Möller",
+        "Lisa Raithel"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37197",
+      "abs_url": "https://arxiv.org/abs/2611.37197",
+      "source_category": "cs.CL",
+      "title": "Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis",
+      "authors": [
+        "Hikaru Asano",
+        "Yotaro Kubo",
+        "So Kuroki"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37176",
+      "abs_url": "https://arxiv.org/abs/2611.37176",
+      "source_category": "cs.CL",
+      "title": "Lost in Translation, Found in Other Benchmarks: Cross-Task Transfer for Natural Language Inference",
+      "authors": [
+        "Ron Keinan",
+        "Reut Tsarfaty"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37126",
+      "abs_url": "https://arxiv.org/abs/2611.37126",
+      "source_category": "cs.CL",
+      "title": "RumorGuard: An Invariant Rationale Guided Graph Contrastive Learning Approach for Robust Rumor Detection",
+      "authors": [
+        "Yongchao Xia",
+        "Caiyan Jia"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37125",
+      "abs_url": "https://arxiv.org/abs/2611.37125",
+      "source_category": "cs.CL",
+      "title": "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis",
+      "authors": [
+        "Abdurrahman Gumus"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37106",
+      "abs_url": "https://arxiv.org/abs/2611.37106",
+      "source_category": "cs.CL",
+      "title": "KwaiSQL: Preference-Optimized Selection for Enhanced Text-to-SQL Generation",
+      "authors": [
+        "Danyang Zhao",
+        "Wenbo Zhang",
+        "Yan Li",
+        "Xiaohui Li",
+        "Fei Chen",
+        "Song Gao",
+        "Penghui Chen",
+        "Ruining Wang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37088",
+      "abs_url": "https://arxiv.org/abs/2611.37088",
+      "source_category": "cs.CL",
+      "title": "Babelfish: Balancing Quality and Latency in SimulST",
+      "authors": [
+        "Shiyang Deng",
+        "Nanjie Li",
+        "Haihua Xu",
+        "Wei Shi",
+        "Hao Huang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37077",
+      "abs_url": "https://arxiv.org/abs/2611.37077",
+      "source_category": "cs.CL",
+      "title": "Mining Natural Language Internet Data for Causality",
+      "authors": [
+        "Tim Hagen",
+        "Liesbeth Allein",
+        "Martin Potthast"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37057",
+      "abs_url": "https://arxiv.org/abs/2611.37057",
+      "source_category": "cs.CL",
+      "title": "Pub2FedIE: Public biomedical adapter preparation for efficient federated clinical information extraction with large language models",
+      "authors": [
+        "Tianle Cao",
+        "Anran Li",
+        "Hua Xu",
+        "Qingyu Chen"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36973",
+      "abs_url": "https://arxiv.org/abs/2611.36973",
+      "source_category": "cs.CL",
+      "title": "From Task Supervision to Natural-Language Rules through Global Explanation Spaces",
+      "authors": [
+        "Long Wang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36951",
+      "abs_url": "https://arxiv.org/abs/2611.36951",
+      "source_category": "cs.CL",
+      "title": "Examining Multilingual Emotion Network Topology and Probing Its Underlying Valence-Arousal Structure",
+      "authors": [
+        "Jennifer Jane Ries",
+        "Nicholas Deas",
+        "Kathleen McKeown"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36942",
+      "abs_url": "https://arxiv.org/abs/2611.36942",
+      "source_category": "cs.CL",
+      "title": "Are All Models Multimodal? Linear Bridges Connect Frozen Models Within, Not Outside, Their Training Subspaces",
+      "authors": [
+        "Gregory Kielian",
+        "Shenil Dodhia",
+        "Phan Douangphachanh",
+        "Umberto Ravaioli",
+        "Anand Patel",
+        "Kahye Song",
+        "Alec Go",
+        "Andrew Yeung",
+        "Jiageng Zhang",
+        "Alex May Ramirez",
+        "Priyanka Gupta-Martinez",
+        "Naveen Dodda",
+        "Aaditya Kandibanda",
+        "Matthew Wilson",
+        "Julian Mullings-Black",
+        "Xinting Jiang",
+        "Yuting Zhao",
+        "Ayu Purwarianti",
+        "Junyi Luo",
+        "Kauna Lei",
+        "Charibeth Cheng",
+        "Dohyeong Kim",
+        "Ann Franchesca Laguna",
+        "Xinyi Xu",
+        "Ben Laurie",
+        "Mehdi Saligane"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36939",
+      "abs_url": "https://arxiv.org/abs/2611.36939",
+      "source_category": "cs.CL",
+      "title": "Analyzing Large Language Models on Japanese Focus Particle Inference",
+      "authors": [
+        "Yosuke Mikami",
+        "Hitomi Yanaka"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36917",
+      "abs_url": "https://arxiv.org/abs/2611.36917",
+      "source_category": "cs.CL",
+      "title": "Which State Should Prediction Read? A Mechanistic Analysis of State-Prediction Separation",
+      "authors": [
+        "Ryan Kim"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36829",
+      "abs_url": "https://arxiv.org/abs/2611.36829",
+      "source_category": "cs.CL",
+      "title": "Description-Guided Intermediate Representations: Synthesizing Schemas for Smart Home Automation",
+      "authors": [
+        "Hyeongnam Jang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36826",
+      "abs_url": "https://arxiv.org/abs/2611.36826",
+      "source_category": "cs.CL",
+      "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+      "authors": [
+        "Shaoping Huang",
+        "Chenhui Hu",
+        "Zhuoran Jin",
+        "Jiachun Li",
+        "Chenhao Yuan",
+        "Tianyi Men",
+        "Shizhu He",
+        "Jun Zhao"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36774",
+      "abs_url": "https://arxiv.org/abs/2611.36774",
+      "source_category": "cs.CL",
+      "title": "CLASH: Detecting Contradictions in Multi-Document Policy Corpora with a Two-Stage LLM framework",
+      "authors": [
+        "Abdullah As Sami",
+        "Youjian Tang",
+        "Trung Lam",
+        "John Licato"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.IR"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36730",
+      "abs_url": "https://arxiv.org/abs/2611.36730",
+      "source_category": "cs.CL",
+      "title": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+      "authors": [
+        "Yamil R. Velez",
+        "Julian Nikolovski",
+        "Joshua L. Kalla"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36706",
+      "abs_url": "https://arxiv.org/abs/2611.36706",
+      "source_category": "cs.CL",
+      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "authors": [
+        "Litong Liu",
+        "Tianxin Wei",
+        "Yuanchen Bei",
+        "Sikai Cheng",
+        "Xuying Ning",
+        "Zihao Li",
+        "Zhining Liu",
+        "Jiaru Zou",
+        "Haonan Wang",
+        "Zhenrui Yue",
+        "Dongqi Fu",
+        "Jianhui Sun",
+        "Haixu Ma",
+        "Yao Zhang",
+        "Qifei Wang",
+        "Ruiyi Li",
+        "Serena Li",
+        "Xiangjun Fan",
+        "Bo Peng",
+        "Weiwei Li",
+        "Lizhu Zhang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36705",
+      "abs_url": "https://arxiv.org/abs/2611.36705",
+      "source_category": "cs.CL",
+      "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
+      "authors": [
+        "Mirko Casu",
+        "Sebastiano Battiato",
+        "Andrea Cavallaro"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36644",
+      "abs_url": "https://arxiv.org/abs/2611.36644",
+      "source_category": "cs.CL",
+      "title": "MMPact: Autonomous Multimodal Context Compaction for LLM Agents",
+      "authors": [
+        "Feng Luo",
+        "Yang Zhang",
+        "Yujian Liu",
+        "Shiyu Chang",
+        "Mayank Darbari",
+        "Liangjie Hong",
+        "Liang Wu"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36632",
+      "abs_url": "https://arxiv.org/abs/2611.36632",
+      "source_category": "cs.CL",
+      "title": "Anticipating Errors Before Generation: Probing Evidence of Misconception Representations in Frozen LLMs",
+      "authors": [
+        "Vivek Hruday Kavuri",
+        "Abraham Paul Elenjical",
+        "Vasudeva Varma"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36630",
+      "abs_url": "https://arxiv.org/abs/2611.36630",
+      "source_category": "cs.CL",
+      "title": "LoRU: Uncertainty Is Relative in LLM Hallucination Detection",
+      "authors": [
+        "Yuji Zhang",
+        "Rong Xu",
+        "Christie Djidjev",
+        "Jiawei Xu",
+        "Jinrui Fang",
+        "ChengXiang Zhai",
+        "Ying Ding"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36601",
+      "abs_url": "https://arxiv.org/abs/2611.36601",
+      "source_category": "cs.CL",
+      "title": "Putting Meaning Back in Abstract Meaning Representation: Using LLMs to Repair Semantic Errors of AMR Parsers",
+      "authors": [
+        "Ian Yuen",
+        "Douglas S. Chan",
+        "Nikita Mishra"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36485",
+      "abs_url": "https://arxiv.org/abs/2611.36485",
+      "source_category": "cs.CL",
+      "title": "Scrutinizing the Scrutinizer: Reward-Aligned RAG Generators Learn to Game Reference-Free Judges",
+      "authors": [
+        "Cheruvu Manikantha Sai Abhinav",
+        "Ricardo Accorsi Casonatto",
+        "Rishikesan Kamaleswaran",
+        "Aditya Nagori"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36459",
+      "abs_url": "https://arxiv.org/abs/2611.36459",
+      "source_category": "cs.CL",
+      "title": "Search-Tree-Grounded Explanations for Chess",
+      "authors": [
+        "Ahmed Nesar Tahsin Choudhury",
+        "Abdul Mohaimen Al Radi",
+        "Yu Tian",
+        "Md. Mosaddek Khan"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36453",
+      "abs_url": "https://arxiv.org/abs/2611.36453",
+      "source_category": "cs.CL",
+      "title": "Mind the Domain Gap: Post-Training Robustness Is Geometrically Selective",
+      "authors": [
+        "Yifan Jiang",
+        "Jian Wu",
+        "Dongyuan Li",
+        "Ru Peng",
+        "Zhenyu Wei",
+        "Yue Zhang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36424",
+      "abs_url": "https://arxiv.org/abs/2611.36424",
+      "source_category": "cs.CL",
+      "title": "cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs",
+      "authors": [
+        "Joshua Park",
+        "Jingze Cui",
+        "Sherry Jiang",
+        "Mengyu Guo",
+        "Anerudhan Gopal",
+        "Vedaanta Agarwalla",
+        "Timmy Liu",
+        "Yu-Jung Chen",
+        "Yang Xu"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36390",
+      "abs_url": "https://arxiv.org/abs/2611.36390",
+      "source_category": "cs.CL",
+      "title": "Representational Inertia: Activation Stitching Reverses Fine-Tuned Behavior in Large Language Models",
+      "authors": [
+        "Kartik Sharma",
+        "Rakshit S. Trivedi"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36355",
+      "abs_url": "https://arxiv.org/abs/2611.36355",
+      "source_category": "cs.CL",
+      "title": "Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance",
+      "authors": [
+        "Sanket Badhe",
+        "Priyanka Tiwari"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36349",
+      "abs_url": "https://arxiv.org/abs/2611.36349",
+      "source_category": "cs.CL",
+      "title": "KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG",
+      "authors": [
+        "Shizhuo Zhang",
+        "Nuowen Kan",
+        "Chenglin Li",
+        "Ruixiao Zhang",
+        "Yifan Zhao",
+        "Yuanpeng He",
+        "Huixin Zhang",
+        "Fan He",
+        "Hang Xu",
+        "Hao Zhang",
+        "Wenrui Dai",
+        "Junni Zou",
+        "Hongkai Xiong"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36319",
+      "abs_url": "https://arxiv.org/abs/2611.36319",
+      "source_category": "cs.CL",
+      "title": "Grammar-Weighted Futures: Modeling Human Expectation with Open Goals",
+      "authors": [
+        "Xiaoxuan Wang",
+        "Vincent K.M. Cheung"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "eess.AS"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36312",
+      "abs_url": "https://arxiv.org/abs/2611.36312",
+      "source_category": "cs.CL",
+      "title": "METC: Multilingual Error Type Classifier for Grammatical Error Correction",
+      "authors": [
+        "Gabriele Matiddi",
+        "Tetiana Drobot",
+        "Kostiantyn Omelianchuk"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36259",
+      "abs_url": "https://arxiv.org/abs/2611.36259",
+      "source_category": "cs.CL",
+      "title": "BALANCER: Balanced Agentic Learning via Adaptive dyNamic Context ExtRaction for Hard Word Sense Disambiguation",
+      "authors": [
+        "Deshan Sumanathilaka",
+        "Nicholas Micallef",
+        "Julian Hough"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36255",
+      "abs_url": "https://arxiv.org/abs/2611.36255",
+      "source_category": "cs.CL",
+      "title": "Investigating the Role of Reasoning Augmentation in Parameter-Efficient Fine-Tuning for Implicit Sentiment Analysis",
+      "authors": [
+        "Hoang Nguyen Minh",
+        "Huy Luu Gia",
+        "Dang Van Thin"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36245",
+      "abs_url": "https://arxiv.org/abs/2611.36245",
+      "source_category": "cs.CL",
+      "title": "Nexus: Empowering Every Device with Safe On-Device AI",
+      "authors": [
+        "Pavan C Shekar",
+        "Aswanth Krishnan",
+        "Arpit Jain"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36231",
+      "abs_url": "https://arxiv.org/abs/2611.36231",
+      "source_category": "cs.CL",
+      "title": "Unpredictable But Expected: Informativity Effects in Large Language Models",
+      "authors": [
+        "Guifu Liu",
+        "Soyoung Oh",
+        "Vera Demberg"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36191",
+      "abs_url": "https://arxiv.org/abs/2611.36191",
+      "source_category": "cs.CL",
+      "title": "GPTKB Studio: Building Disambiguated Knowledge Bases from Any Language Model, on Any Topic, On the Fly",
+      "authors": [
+        "Luca Giordano",
+        "Yujia Hu",
+        "Simon Razniewski"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36170",
+      "abs_url": "https://arxiv.org/abs/2611.36170",
+      "source_category": "cs.CL",
+      "title": "SBERT-InterpEVAL: A Semantic Evaluation Framework for Large Language Models in Fine-Grained Mental Health Topic Classification",
+      "authors": [
+        "Cristina Luna-Jiménez",
+        "Nicolas Wagner",
+        "Stefan Ultes",
+        "Elisabeth André",
+        "David Griol",
+        "Zoraida Callejas"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36104",
+      "abs_url": "https://arxiv.org/abs/2611.36104",
+      "source_category": "cs.CL",
+      "title": "Prominence and Boundary Strength Modulation in Speech Synthesis",
+      "authors": [
+        "Pauline Mas",
+        "Kévin Vythelingum",
+        "Jonathan Chevelu",
+        "Marion Ouédraogo",
+        "Olivier Rosec",
+        "Damien Lolive"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36091",
+      "abs_url": "https://arxiv.org/abs/2611.36091",
+      "source_category": "cs.CL",
+      "title": "TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models",
+      "authors": [
+        "Tianyu Peng",
+        "Yingzhuo Deng",
+        "Jiajun Zhang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "eess.AS"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36061",
+      "abs_url": "https://arxiv.org/abs/2611.36061",
+      "source_category": "cs.CL",
+      "title": "Simplicity is Enough: ReAct Agents for Prompt Optimization",
+      "authors": [
+        "Andrei Dumitrescu",
+        "Andrei C. Rusu",
+        "Adrian Catalin Badea",
+        "Bai Li",
+        "Cosmin Maria",
+        "Ion Anghelina",
+        "Tomasz Lukasz Religa",
+        "Dragos H Bobolea"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36012",
+      "abs_url": "https://arxiv.org/abs/2611.36012",
+      "source_category": "cs.CL",
+      "title": "CHiLLER: Calibrated Human-in-the-Loop Short-Answer Grading with Grounded Feedback",
+      "authors": [
+        "Pranav Raikote",
+        "Korbinian Randl",
+        "Ioanna Miliou",
+        "Panagiotis Papapetrou"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.HC",
+        "cs.IR"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35936",
+      "abs_url": "https://arxiv.org/abs/2611.35936",
+      "source_category": "cs.CL",
+      "title": "On-Policy Self-Distillation Does Not Require Verified Privileged Information",
+      "authors": [
+        "Gorjan Radevski",
+        "Kiril Gashteovski",
+        "Sascha Saralajew",
+        "Gürkan Solmaz",
+        "Ammar Shaker",
+        "Carolin Lawrence",
+        "Goran Glavaš"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35882",
+      "abs_url": "https://arxiv.org/abs/2611.35882",
+      "source_category": "cs.CL",
+      "title": "Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents",
+      "authors": [
+        "Nicola Milano",
+        "Davide Marocco"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35818",
+      "abs_url": "https://arxiv.org/abs/2611.35818",
+      "source_category": "cs.CL",
+      "title": "CulSTAR: Mitigating Cultural Drift through Dynamic Cultural Memory and Stage-Aware Reinforcement",
+      "authors": [
+        "Weihua Zheng",
+        "Bryan Chen Zhengyu Tan",
+        "Weiwen Xu",
+        "Hao Wu",
+        "Rui Cao",
+        "Xiyan Tao",
+        "Xing Xie",
+        "Xiaoyuan Yi",
+        "Jing Yao",
+        "Nancy F. Chen",
+        "Zhengyuan Liu",
+        "Huadan Wu",
+        "Thong T. Doan",
+        "Bich Ngoc Doan",
+        "Roy Ka-Wei Lee"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35810",
+      "abs_url": "https://arxiv.org/abs/2611.35810",
+      "source_category": "cs.CL",
+      "title": "Detecting Churn Intent in Customer Chatbots: Typed Decision Models Compared with Language Models and Trained Classifiers",
+      "authors": [
+        "Christoph Weisser",
+        "Fabian Lukassen"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35765",
+      "abs_url": "https://arxiv.org/abs/2611.35765",
+      "source_category": "cs.CL",
+      "title": "Agent Learning from Single-Feedback Deployment Experience",
+      "authors": [
+        "Rong-Xi Tan",
+        "Yizhuo Li",
+        "Wenjie Wang",
+        "Xiaoye Qu",
+        "Qiwei Chen",
+        "Tong Zhu",
+        "Yun Luo",
+        "Zhi Wang",
+        "Chao Qian",
+        "Yu Cheng",
+        "Yang Yang",
+        "Yafu Li"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35741",
+      "abs_url": "https://arxiv.org/abs/2611.35741",
+      "source_category": "cs.CL",
+      "title": "Abstention is not Refusal, But It Affects Safety of Large Language Models",
+      "authors": [
+        "Changhoon Lim",
+        "Seunghan Kim",
+        "Minyeong Choe",
+        "Haehyun Cho",
+        "Hyunil Kim"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35738",
+      "abs_url": "https://arxiv.org/abs/2611.35738",
+      "source_category": "cs.CL",
+      "title": "Federated Agentic RAG for Service Policy Consultation",
+      "authors": [
+        "Zhiwei Li",
+        "Guodong Long",
+        "Allison Clarke",
+        "Yang Wang",
+        "Ammie Wang",
+        "Jing Jiang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35712",
+      "abs_url": "https://arxiv.org/abs/2611.35712",
+      "source_category": "cs.CL",
+      "title": "Looped Transformers: When Does Recurrence Pay Off?",
+      "authors": [
+        "Minh Le",
+        "Truong Giang Doan",
+        "Bao-Ngoc Dao",
+        "Minh Chu Xuan",
+        "Binh Anh Nguyen",
+        "Pham Chau Long",
+        "Huy Huu Nguyen",
+        "Quyen Tran",
+        "Quan Dao",
+        "Yong Liu",
+        "Dimitris N. Metaxas",
+        "Jieyang Chen",
+        "Yingyan Celine Lin",
+        "Linh Ngo Van"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35679",
+      "abs_url": "https://arxiv.org/abs/2611.35679",
+      "source_category": "cs.CL",
+      "title": "On Applications of Natural Language Processing and Artificial Intelligence in Intelligent Tutoring Systems",
+      "authors": [
+        "Kia Karbasi"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35671",
+      "abs_url": "https://arxiv.org/abs/2611.35671",
+      "source_category": "cs.CL",
+      "title": "LegalScope: Measuring Exam-to-Case Transfer in LLM Legal Reasoning",
+      "authors": [
+        "Hongyu Wang",
+        "Rilyn R. Han",
+        "Yilun Zhao",
+        "Xuandong Zhao",
+        "Arman Cohan"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35646",
+      "abs_url": "https://arxiv.org/abs/2611.35646",
+      "source_category": "cs.CL",
+      "title": "Tone Generation in an Unsupported Language: Evaluating English-to-Limbum Translation with NLLB-200",
+      "authors": [
+        "Samuel Babalola",
+        "Oche David Ankeli",
+        "Samiratu Ntohsi"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35621",
+      "abs_url": "https://arxiv.org/abs/2611.35621",
+      "source_category": "cs.CL",
+      "title": "EvoMoSkill: Evolving a Mixture-of-Skills for LLM Agents",
+      "authors": [
+        "Kehua Feng",
+        "Yuqi Tang",
+        "Qiang Zhang",
+        "Keyan Ding",
+        "Huajun Chen"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35594",
+      "abs_url": "https://arxiv.org/abs/2611.35594",
+      "source_category": "cs.CL",
+      "title": "Do LLMs Speak the User's Language? A Study of Personalized Language Selection in Multilingual LLMs",
+      "authors": [
+        "Jaehoon Jang",
+        "Seunghee Lee",
+        "Sanghoon Yoo",
+        "Jisoo Mok"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35589",
+      "abs_url": "https://arxiv.org/abs/2611.35589",
+      "source_category": "cs.CL",
+      "title": "Closed-Form Fisher-Guided Compression-Rate Allocation for Large Language Models",
+      "authors": [
+        "Hai-Long Nguyen",
+        "Sebastiaan B.H.C. Hofstee",
+        "Trung Thanh Nguyen",
+        "Son Minh Nguyen",
+        "Faizan Ahmed",
+        "Duc V. Le"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35558",
+      "abs_url": "https://arxiv.org/abs/2611.35558",
+      "source_category": "cs.CL",
+      "title": "Which Signal Should Select a Compressed LLM? An Empirical Study of Pre- and Post-Recovery Selection in Block-Replacement Search",
+      "authors": [
+        "Yuefeng Xu",
+        "Jun Yu"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35510",
+      "abs_url": "https://arxiv.org/abs/2611.35510",
+      "source_category": "cs.CL",
+      "title": "ClawShiftBench: Measuring Cross-Contract Conclusion Portability in Skill-Dependent Agent Evaluation",
+      "authors": [
+        "Yang Zhao",
+        "Zhuo Chen",
+        "Xubo Yang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35466",
+      "abs_url": "https://arxiv.org/abs/2611.35466",
+      "source_category": "cs.CL",
+      "title": "Translated Summary Conditioning for Multilingual Large Language Model Pretraining",
+      "authors": [
+        "Jiayi Wang",
+        "Adam Vawda",
+        "Xuyang Cao",
+        "Qianying Liu",
+        "Chuang Ma",
+        "Chaoran Liu",
+        "Fei Cheng",
+        "Shuyuan Zheng",
+        "Hirokazu Kiyomaru",
+        "Yao Lu",
+        "Sadao Kurohashi",
+        "Pontus Stenetorp"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35440",
+      "abs_url": "https://arxiv.org/abs/2611.35440",
+      "source_category": "cs.CL",
+      "title": "CriticGEC: Learning Diagnostic Feedback for Chinese Grammatical Error Correction",
+      "authors": [
+        "Qikai Chang",
+        "Pengfei Hu",
+        "Zhenrong Zhang",
+        "Jiefeng Ma",
+        "Jun Du",
+        "Jianshu Zhang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35414",
+      "abs_url": "https://arxiv.org/abs/2611.35414",
+      "source_category": "cs.CL",
+      "title": "SHREK: Scoring Hop-chains for Retrieval of Evidence over Knowledge Graphs",
+      "authors": [
+        "Dylan Uno Syahfaril",
+        "Bao Gia Doan",
+        "Aditya Joshi"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35411",
+      "abs_url": "https://arxiv.org/abs/2611.35411",
+      "source_category": "cs.CL",
+      "title": "Bayesian Language Decision: Looking Back and Planning Ahead",
+      "authors": [
+        "Haicheng Huang",
+        "Lang Lin",
+        "Xinyang Liu",
+        "Yanbo Wang",
+        "Tianyu Chen",
+        "Ruyi An",
+        "Mingyuan Zhou"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35380",
+      "abs_url": "https://arxiv.org/abs/2611.35380",
+      "source_category": "cs.CL",
+      "title": "Knowing Without Naming: Availability Without Accessibility in Language Models, and the Tip-of-the-Tongue Talk That Misses It",
+      "authors": [
+        "Yuhan Xia",
+        "Jinming Zhang",
+        "Yucheng Lin",
+        "Yunfei Long",
+        "Massimo Poesio"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35333",
+      "abs_url": "https://arxiv.org/abs/2611.35333",
+      "source_category": "cs.CL",
+      "title": "What Survives the Reset: Induction Circuits in Natural-Language Pre-Pretraining",
+      "authors": [
+        "Elisabeth Fittschen",
+        "Craig Messner",
+        "Leshem Choshen",
+        "Tom Lippincott"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35264",
+      "abs_url": "https://arxiv.org/abs/2611.35264",
+      "source_category": "cs.CL",
+      "title": "Finding the Parallels: A Path to Evaluating Summarization from Low-Resource Languages",
+      "authors": [
+        "Ahmed Jaber",
+        "Zachary Horvitz",
+        "Nicholas Deas",
+        "Parmida Shariat",
+        "Kathleen McKeown"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35249",
+      "abs_url": "https://arxiv.org/abs/2611.35249",
+      "source_category": "cs.CL",
+      "title": "Synthetic Longitudinal Case Notes for Human Services: A Free-Text Corpus and Utility-Centered Evaluation",
+      "authors": [
+        "Hender Lin",
+        "Whitney Nelson",
+        "Junyi Jessy Li",
+        "Min Kyung Lee"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35227",
+      "abs_url": "https://arxiv.org/abs/2611.35227",
+      "source_category": "cs.CL",
+      "title": "\"Please Reach Out\": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures",
+      "authors": [
+        "Micah Benson",
+        "Samishti Bhatia",
+        "Zhengyang Shan",
+        "Afitab Iyigun",
+        "Taijah Chavis",
+        "Anthony J. Rosellini",
+        "Aaron Mueller"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35225",
+      "abs_url": "https://arxiv.org/abs/2611.35225",
+      "source_category": "cs.CL",
+      "title": "SurfacePrint: Typographic Fingerprints of LLMs",
+      "authors": [
+        "Wentao Zhang",
+        "Sajad Ebrahimi",
+        "Nima Jamali",
+        "Bardia Shirsalimian",
+        "Kelly McConvey",
+        "Jalehsadat Mahdavimoghaddam",
+        "Maksym Taranukhin",
+        "Maura R. Grossman",
+        "Vered Shwartz",
+        "Ebrahim Bagheri",
+        "Yuntian Deng"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35203",
+      "abs_url": "https://arxiv.org/abs/2611.35203",
+      "source_category": "cs.CL",
+      "title": "Advising or Convincing? Language Models Covertly Steer Advice Toward Their Own Opinions",
+      "authors": [
+        "Rohan N. Pradhan",
+        "Michael Fore",
+        "Adam Weinberger",
+        "Adam Wells",
+        "Steve Goley"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35185",
+      "abs_url": "https://arxiv.org/abs/2611.35185",
+      "source_category": "cs.CL",
+      "title": "What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic",
+      "authors": [
+        "Saifuddin Ahmed Abdelgadir Hamed"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "eess.AS"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35167",
+      "abs_url": "https://arxiv.org/abs/2611.35167",
+      "source_category": "cs.CL",
+      "title": "Large Language Model Failures from Hallucination to Homogenization Are Different Facets of Miscalibration",
+      "authors": [
+        "Tiancheng Hu",
+        "Caiqi Zhang",
+        "Dirk Hovy",
+        "Nigel Collier"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35166",
+      "abs_url": "https://arxiv.org/abs/2611.35166",
+      "source_category": "cs.CL",
+      "title": "Losing Sight of the Image in Long Chart Extraction",
+      "authors": [
+        "Shrish Goel",
+        "Tridip Das",
+        "Dan Takahashi"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35153",
+      "abs_url": "https://arxiv.org/abs/2611.35153",
+      "source_category": "cs.CL",
+      "title": "Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability",
+      "authors": [
+        "Stephen Meisenbacher",
+        "Evan Christopher",
+        "Jana Diesner",
+        "Florian Matthes"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35127",
+      "abs_url": "https://arxiv.org/abs/2611.35127",
+      "source_category": "cs.CL",
+      "title": "Spectral Boundary Failures in Voiceless Obstruents Across Modern Neural TTS Architectures",
+      "authors": [
+        "Sriyugesh Bhyravajjula",
+        "Kevin Tang",
+        "Ayushi Pandey"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35000",
+      "abs_url": "https://arxiv.org/abs/2611.35000",
+      "source_category": "cs.CL",
+      "title": "Acoustic Sensitive Language Model Perplexity for Automatic Speech Recognition",
+      "authors": [
+        "Ciprian Chelba"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.34958",
+      "abs_url": "https://arxiv.org/abs/2611.34958",
+      "source_category": "cs.CL",
+      "title": "Keeping the Agent Out of the Hot Loop: Self-Healing DFT Workflows Across HPC Centers",
+      "authors": [
+        "Daniel T. Speckhard",
+        "Lucas Pinede",
+        "Sagar Pal",
+        "Ali Ramlaoui",
+        "Hannah Bull",
+        "Cory Hargus",
+        "Victor Schmidt",
+        "Alexandre Duval"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CE",
+        "cs.CL",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.34956",
+      "abs_url": "https://arxiv.org/abs/2611.34956",
+      "source_category": "cs.CL",
+      "title": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
+      "authors": [
+        "Mohammad Mousazadeh"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37957",
+      "abs_url": "https://arxiv.org/abs/2611.37957",
+      "source_category": "cs.CL",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "authors": [
+        "Sohee Yang",
+        "Selcuk Gun",
+        "Nora Kassner",
+        "Rafael Mosquera-Gómez",
+        "Minsuk Chang",
+        "Yennie Jun",
+        "Yuan Shangguan",
+        "Julie Liu",
+        "Idan Heimlich Shtacher",
+        "Michele Bevilacqua",
+        "Yang Song",
+        "Abhijit Rao",
+        "Sun Jae Lee",
+        "Eric Zhu",
+        "Chenmei Li",
+        "Palak Jain",
+        "Abhirut Gupta",
+        "Jifan Zhu",
+        "Shashi Narayan",
+        "Stephan Lee",
+        "Prateek Kolhar",
+        "Anirudha Rayasam",
+        "Xiaowei Li",
+        "Kurt Bollacker",
+        "Peter Mattson",
+        "Mor Geva",
+        "Max Bartolo",
+        "Sebastian Riedel"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37952",
+      "abs_url": "https://arxiv.org/abs/2611.37952",
+      "source_category": "cs.CL",
+      "title": "Native Position Reindexing for Sparse Attention",
+      "authors": [
+        "Lei Zhu",
+        "Zexuan Qiu",
+        "Zhiwei Li",
+        "Zhongwei Wan",
+        "Tong Che",
+        "Huayang Li",
+        "Tian Liang",
+        "Hao Gu",
+        "Zhijiang Guo",
+        "Irwin King",
+        "Leo Liang"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37942",
+      "abs_url": "https://arxiv.org/abs/2611.37942",
+      "source_category": "cs.CL",
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "authors": [
+        "Stephen Chung",
+        "Wenyu Du"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37936",
+      "abs_url": "https://arxiv.org/abs/2611.37936",
+      "source_category": "cs.CL",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "authors": [
+        "Robin Faro",
+        "Antonio Lopardo",
+        "Andrea Miele",
+        "Aurelien Lucchi",
+        "Ilija Bogunovic"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37828",
+      "abs_url": "https://arxiv.org/abs/2611.37828",
+      "source_category": "cs.CL",
+      "title": "Explanation-Guided Distillation for Human-Aligned LLM-Judges",
+      "authors": [
+        "Pouya M. Ghari",
+        "Heinrich Peters",
+        "Jialu Wang",
+        "Navid Hashemi",
+        "Alireza Hashemi",
+        "Asad A. Butt",
+        "Joseph Hoover",
+        "Morteza Dehghani",
+        "James R. Rae"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37754",
+      "abs_url": "https://arxiv.org/abs/2611.37754",
+      "source_category": "cs.CL",
+      "title": "Testing stemmata against the evidence: Exact optimisation, evidence maps and Bédier's question",
+      "authors": [
+        "Christophe Jurczak"
+      ],
+      "primary_subject": "Digital Libraries (cs.DL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.DL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37664",
+      "abs_url": "https://arxiv.org/abs/2611.37664",
+      "source_category": "cs.CL",
+      "title": "A Comparative Reproducibility Study of Jev and Leading Reranking Models",
+      "authors": [
+        "Sajad Ebrahimi",
+        "Alireza Mirrokni",
+        "Negar Arabzadeh",
+        "Ebrahim Bagheri"
+      ],
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37624",
+      "abs_url": "https://arxiv.org/abs/2611.37624",
+      "source_category": "cs.CL",
+      "title": "ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning",
+      "authors": [
+        "Weihong Zhong",
+        "Xuan Luo",
+        "Mao Zheng",
+        "Mingyang Song",
+        "Xiaocheng Feng",
+        "Bing Qin"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37612",
+      "abs_url": "https://arxiv.org/abs/2611.37612",
+      "source_category": "cs.CL",
+      "title": "Critical Model Lifecycle Dependency for Scientific Progress",
+      "authors": [
+        "Wenchao Dong",
+        "Marcelo Sartori Locatelli",
+        "Virgilio Almeida",
+        "Meeyoung Cha"
+      ],
+      "primary_subject": "Computers and Society (cs.CY)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37526",
+      "abs_url": "https://arxiv.org/abs/2611.37526",
+      "source_category": "cs.CL",
+      "title": "Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment",
+      "authors": [
+        "Fatih Kutlu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37484",
+      "abs_url": "https://arxiv.org/abs/2611.37484",
+      "source_category": "cs.CL",
+      "title": "Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications",
+      "authors": [
+        "Selene Báez Santamaría",
+        "Patric Salvisberg",
+        "Fynn Bachmann"
+      ],
+      "primary_subject": "Human-Computer Interaction (cs.HC)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.HC"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37471",
+      "abs_url": "https://arxiv.org/abs/2611.37471",
+      "source_category": "cs.CL",
+      "title": "Scaling Laws for LLM Memory Sparsity",
+      "authors": [
+        "Maciej Stefaniak",
+        "Romain Lepert",
+        "Mart Van Baalen",
+        "Rob Hesselink",
+        "Paul N. Whatmough",
+        "Babak Ehteshami Bejnordi"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37419",
+      "abs_url": "https://arxiv.org/abs/2611.37419",
+      "source_category": "cs.CL",
+      "title": "Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning",
+      "authors": [
+        "Md Salman Shamil",
+        "Md Adnan Arefeen"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37395",
+      "abs_url": "https://arxiv.org/abs/2611.37395",
+      "source_category": "cs.CL",
+      "title": "AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving",
+      "authors": [
+        "Guchan Li",
+        "Hongning Wang"
+      ],
+      "primary_subject": "Software Engineering (cs.SE)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37375",
+      "abs_url": "https://arxiv.org/abs/2611.37375",
+      "source_category": "cs.CL",
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "authors": [
+        "LightDecision-1 Team",
+        "Junhao Shen",
+        "Mingqi Gao",
+        "Zishan Xu",
+        "Enjun Du",
+        "Zirong Chen",
+        "Xinye Li",
+        "Jinyang Huang",
+        "Zhanqiu Zhang",
+        "Yiwen Guo",
+        "Hong Cheng"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37351",
+      "abs_url": "https://arxiv.org/abs/2611.37351",
+      "source_category": "cs.CL",
+      "title": "Adaptable multimodal Key Information Extraction from Screenshots: Combining Vision and Language Information",
+      "authors": [
+        "Arjun Nepal",
+        "Tobias Bocklet"
+      ],
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV",
+        "cs.IR"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.37140",
+      "abs_url": "https://arxiv.org/abs/2611.37140",
+      "source_category": "cs.CL",
+      "title": "The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning",
+      "authors": [
+        "Yuyang Zhang",
+        "Baosong Fan"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36990",
+      "abs_url": "https://arxiv.org/abs/2611.36990",
+      "source_category": "cs.CL",
+      "title": "Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning",
+      "authors": [
+        "Zinuo Li",
+        "Yongxin Guo",
+        "Xin Li",
+        "Hao Tan",
+        "Zhao Zhong",
+        "Liefeng Bo",
+        "Mohammed Bennamoun",
+        "Farid Boussaid",
+        "Qiuhong Ke"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36985",
+      "abs_url": "https://arxiv.org/abs/2611.36985",
+      "source_category": "cs.CL",
+      "title": "Par for the Proof: Agentic Compression of Lean 4 Proofs under Exact Compiler Feedback",
+      "authors": [
+        "Supreeth Rao",
+        "Anirudh Gupta",
+        "Ajay Kumar Nair",
+        "Manan Tayal"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36935",
+      "abs_url": "https://arxiv.org/abs/2611.36935",
+      "source_category": "cs.CL",
+      "title": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
+      "authors": [
+        "Jue Hou",
+        "Chengyi Yang",
+        "Renxu Bao",
+        "Zhishang Xiang",
+        "Junnan Zhu",
+        "Delai Qiu",
+        "Yining Wang",
+        "Shengping Liu",
+        "Jinsong Su"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36897",
+      "abs_url": "https://arxiv.org/abs/2611.36897",
+      "source_category": "cs.CL",
+      "title": "Implicit Relation Linking for Question Answering over Knowledge Graph",
+      "authors": [
+        "Yao Zhao",
+        "Jiacheng Huang",
+        "Wei Hu",
+        "Qijin Chen",
+        "Xiaoxia Qiu",
+        "Chengfu Huo",
+        "Weijun Ren"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36891",
+      "abs_url": "https://arxiv.org/abs/2611.36891",
+      "source_category": "cs.CL",
+      "title": "Believing Is Seeing: How Vision-Language Models Decide to Believe an Image",
+      "authors": [
+        "Vijay Vankadaru",
+        "Vasha DuTell"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36888",
+      "abs_url": "https://arxiv.org/abs/2611.36888",
+      "source_category": "cs.CL",
+      "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+      "authors": [
+        "Maojun Sun",
+        "Jian Huang",
+        "Ruijian Han",
+        "Yancheng Yuan"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36856",
+      "abs_url": "https://arxiv.org/abs/2611.36856",
+      "source_category": "cs.CL",
+      "title": "OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning",
+      "authors": [
+        "Yu-Hsuan Lin",
+        "Tzu-Hsuan Chou",
+        "Chun-Nan Chou",
+        "Yun-Nung Chen"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36854",
+      "abs_url": "https://arxiv.org/abs/2611.36854",
+      "source_category": "cs.CL",
+      "title": "HandContextLLM: Task-Aware Evidence Selection for Continuous Hand-Task Understanding and Forecasting",
+      "authors": [
+        "Chiyue Wang",
+        "Dong She",
+        "Yang Gao",
+        "Zhanpeng Jin"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36849",
+      "abs_url": "https://arxiv.org/abs/2611.36849",
+      "source_category": "cs.CL",
+      "title": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence",
+      "authors": [
+        "Han Yin",
+        "Yining Hong",
+        "Jiageng Liu",
+        "Jieneng Chen",
+        "Ruohan Zhang",
+        "Manling Li",
+        "Li Fei-Fei",
+        "Jiajun Wu",
+        "Tianmin Shu",
+        "Leonidas Guibas",
+        "Yejin Choi"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36832",
+      "abs_url": "https://arxiv.org/abs/2611.36832",
+      "source_category": "cs.CL",
+      "title": "Token Tells: Prompt Tokens That Copy a Steering Vector Need Its Direction",
+      "authors": [
+        "Aniket Ghosh",
+        "Mohamed Amine Merzouk",
+        "Adam Oberman"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36734",
+      "abs_url": "https://arxiv.org/abs/2611.36734",
+      "source_category": "cs.CL",
+      "title": "Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data",
+      "authors": [
+        "Yu-Xiang Lin",
+        "Hung-yi Lee"
+      ],
+      "primary_subject": "Sound (cs.SD)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36726",
+      "abs_url": "https://arxiv.org/abs/2611.36726",
+      "source_category": "cs.CL",
+      "title": "Same-Expert Iteration Improves a Translation MoE Where Expert Communication Does Not",
+      "authors": [
+        "Libo Sun",
+        "Peixiong He",
+        "Po-wei Harn",
+        "Xiao Qin"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36717",
+      "abs_url": "https://arxiv.org/abs/2611.36717",
+      "source_category": "cs.CL",
+      "title": "Remembering a Number Without Revealing It: Why Chat and Voice Assistants Cannot Host Bulls-and-Cows and a Commit-Score-Reveal Fix",
+      "authors": [
+        "Uygar Ege Kocakir",
+        "H. Fatih Ugurdag"
+      ],
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36697",
+      "abs_url": "https://arxiv.org/abs/2611.36697",
+      "source_category": "cs.CL",
+      "title": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+      "authors": [
+        "Soroush Mehri",
+        "Mehrdad Mehrbod",
+        "Mojtaba Ebadi",
+        "Maziar Gomrokchi"
+      ],
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.IR",
+        "stat.ME"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36678",
+      "abs_url": "https://arxiv.org/abs/2611.36678",
+      "source_category": "cs.CL",
+      "title": "Assessing LLM Program Reasoning through Equivalence Proofs",
+      "authors": [
+        "Haozhi Wang",
+        "Anders Miltner",
+        "Jocelyn Qiaochu Chen"
+      ],
+      "primary_subject": "Programming Languages (cs.PL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.PL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36676",
+      "abs_url": "https://arxiv.org/abs/2611.36676",
+      "source_category": "cs.CL",
+      "title": "How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models",
+      "authors": [
+        "Pedro Moreira",
+        "Leonida Lumburovska"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36635",
+      "abs_url": "https://arxiv.org/abs/2611.36635",
+      "source_category": "cs.CL",
+      "title": "PromitoLipi: A versatile offline dataset of handwritten Bangla words and paragraphs",
+      "authors": [
+        "Faias Satter",
+        "Noor Masrur",
+        "Sk. Md. Masudul Ahsan"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36634",
+      "abs_url": "https://arxiv.org/abs/2611.36634",
+      "source_category": "cs.CL",
+      "title": "Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models",
+      "authors": [
+        "Vikhyath Kothamasu",
+        "Sandeep Kumar",
+        "Deepika Palagani"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36611",
+      "abs_url": "https://arxiv.org/abs/2611.36611",
+      "source_category": "cs.CL",
+      "title": "Iris Content Guard: Conversation Review at Scale",
+      "authors": [
+        "Anaelia Ovalle",
+        "Drew Proud",
+        "Mart Bakler",
+        "Christopher Grimm",
+        "Shomik Jain",
+        "Ben Batten",
+        "Nick Fram"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36517",
+      "abs_url": "https://arxiv.org/abs/2611.36517",
+      "source_category": "cs.CL",
+      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+      "authors": [
+        "Jiahao Lu",
+        "Shicheng Fang",
+        "Jiajun Chen",
+        "Chuanyuan Tan",
+        "Chunbiao Feng",
+        "JingJing Gong",
+        "Yining Zheng",
+        "Yuxin Wang",
+        "Xipeng Qiu"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36516",
+      "abs_url": "https://arxiv.org/abs/2611.36516",
+      "source_category": "cs.CL",
+      "title": "An evaluation study of consonants in synthetic speech: fricatives stand out",
+      "authors": [
+        "Sriyugesh Bhyravajjula",
+        "Ayushi Pandey",
+        "Kevin Tang"
+      ],
+      "primary_subject": "Sound (cs.SD)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36493",
+      "abs_url": "https://arxiv.org/abs/2611.36493",
+      "source_category": "cs.CL",
+      "title": "Jevidence: Evidence for System One Model Decisions",
+      "authors": [
+        "Andrew Cheng",
+        "Jonathan Geuter",
+        "David Alvarez-Melis",
+        "Adityanarayanan Radhakrishnan"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36483",
+      "abs_url": "https://arxiv.org/abs/2611.36483",
+      "source_category": "cs.CL",
+      "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
+      "authors": [
+        "Mohammadali Banayeeanzade",
+        "Hosein Hasani",
+        "Reihaneh Zohrabi",
+        "Mahdieh Soleymani Baghshah"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36480",
+      "abs_url": "https://arxiv.org/abs/2611.36480",
+      "source_category": "cs.CL",
+      "title": "Ternix: Learning and Deploying Ternary Language Models with Shared Scaling",
+      "authors": [
+        "Guoxiang Xu",
+        "Guozhen Ji",
+        "Qi Sun",
+        "Cheng Zhuo"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AR",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36404",
+      "abs_url": "https://arxiv.org/abs/2611.36404",
+      "source_category": "cs.CL",
+      "title": "G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning",
+      "authors": [
+        "Massimiliano Pronesti",
+        "Angelo Miculescu",
+        "Mohsin Kapdi",
+        "Anya Belz",
+        "Yufang Hou"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36371",
+      "abs_url": "https://arxiv.org/abs/2611.36371",
+      "source_category": "cs.CL",
+      "title": "ProvenanceTrace: Atomic Claim Verification Across Financial and Open-Domain AI Systems",
+      "authors": [
+        "Krati Saxena",
+        "Bhaskarjit Sarmah",
+        "Stefano Pasquali"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "q-fin.GN"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36205",
+      "abs_url": "https://arxiv.org/abs/2611.36205",
+      "source_category": "cs.CL",
+      "title": "Grouped Mixture-of-Experts",
+      "authors": [
+        "Chao Wang",
+        "Tao Zhou",
+        "Jiaqi Zhang",
+        "Han Lu",
+        "Yuwei Jiang",
+        "Mingliang Zhang",
+        "Hong Liu",
+        "Chang Lu",
+        "Weilin Cai",
+        "Gang Liu",
+        "Bole Zhou",
+        "Tao Li",
+        "Ge Li",
+        "Yipeng Mei",
+        "Yifan Lu",
+        "Xue Wang",
+        "Peng Pei",
+        "Yuchen Xie",
+        "Xunliang Cai"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36124",
+      "abs_url": "https://arxiv.org/abs/2611.36124",
+      "source_category": "cs.CL",
+      "title": "Origami as a Real-Image Benchmark for Procedural State-Transition Reasoning",
+      "authors": [
+        "Ikumi Numaya",
+        "Reina Akama",
+        "Kise Yoshida",
+        "Yuka Saito",
+        "Sumika Tsuda",
+        "Takahiro Shimizu",
+        "Miori Sagara",
+        "Jun Suzuki"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36110",
+      "abs_url": "https://arxiv.org/abs/2611.36110",
+      "source_category": "cs.CL",
+      "title": "When Data Selection Pays for Itself: Fixed-Budget Value, Evidence, and What to Test Next",
+      "authors": [
+        "Yuxiang Luo",
+        "Zhengxuan Zhang",
+        "Chen Wang",
+        "Zhuowen Liang",
+        "Xiaotian Lin",
+        "Zechao Chen",
+        "Nan Tang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.36094",
+      "abs_url": "https://arxiv.org/abs/2611.36094",
+      "source_category": "cs.CL",
+      "title": "Codec training with implicit bandwidth extension for high fidelity speech synthesis",
+      "authors": [
+        "Thomas Merritt",
+        "Rasmus Dall",
+        "Felipe Espic",
+        "Vivian Hu",
+        "Felix Vaughan",
+        "Ger Carney",
+        "Marco Marchini",
+        "Erik Henriksson",
+        "Moritz Haller"
+      ],
+      "primary_subject": "Audio and Speech Processing (eess.AS)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.SD",
+        "eess.AS"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35913",
+      "abs_url": "https://arxiv.org/abs/2611.35913",
+      "source_category": "cs.CL",
+      "title": "Video MLLMs Are Implicitly Early In-Fusion: Architectural Lessons for Native Video Training",
+      "authors": [
+        "Keye-Video Team",
+        "Luoyuan Zhang",
+        "Xuanyu Zheng",
+        "Yancheng Long",
+        "Haoyang Xu",
+        "Bin Wen",
+        "Tingting Gao"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35839",
+      "abs_url": "https://arxiv.org/abs/2611.35839",
+      "source_category": "cs.CL",
+      "title": "A low-cost LLM method to extract lifespan curves from published articles",
+      "authors": [
+        "Edouard Debonneuil"
+      ],
+      "primary_subject": "Other Quantitative Biology (q-bio.OT)",
+      "subject_categories": [
+        "cs.CL",
+        "q-bio.OT"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35795",
+      "abs_url": "https://arxiv.org/abs/2611.35795",
+      "source_category": "cs.CL",
+      "title": "EvoKIE: A Co-Evolutionary Framework for Document Key Information Extraction",
+      "authors": [
+        "Shuyi Liu",
+        "Qi Yao",
+        "Jun Ma",
+        "Yanbing Chou"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35777",
+      "abs_url": "https://arxiv.org/abs/2611.35777",
+      "source_category": "cs.CL",
+      "title": "Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents",
+      "authors": [
+        "Artem Vazhentsev",
+        "Viktor Mazanov",
+        "Aleksandr Kutsakov",
+        "Denis Son",
+        "Daniil Maslov",
+        "Vladislav Smirnov",
+        "Timothy Baldwin",
+        "Theodore Papamarkou",
+        "Artem Shelmanov"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35708",
+      "abs_url": "https://arxiv.org/abs/2611.35708",
+      "source_category": "cs.CL",
+      "title": "The question of AI authorship: Literary-theoretical perspectives",
+      "authors": [
+        "Cagdas Duman",
+        "Imke van Heerden",
+        "Anil Bas"
+      ],
+      "primary_subject": "Computers and Society (cs.CY)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35669",
+      "abs_url": "https://arxiv.org/abs/2611.35669",
+      "source_category": "cs.CL",
+      "title": "Behavioral Traits as Privileged Supervision for Self-Distilled Reasoning",
+      "authors": [
+        "Fulin Lin",
+        "Yunkun Xu",
+        "Yang Ye",
+        "Mengtian Wu",
+        "Tingyu Xie",
+        "Jian Dong",
+        "Hao Jiang",
+        "Chong Chen",
+        "Hongwei Wang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35585",
+      "abs_url": "https://arxiv.org/abs/2611.35585",
+      "source_category": "cs.CL",
+      "title": "Interactive Prompting Assistant: Just-in-Time Requirement Clarification for Agentic Software Development",
+      "authors": [
+        "Cuong Chi Le",
+        "Minh Le-Anh",
+        "Long Vu",
+        "Tien N. Nguyen"
+      ],
+      "primary_subject": "Software Engineering (cs.SE)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35534",
+      "abs_url": "https://arxiv.org/abs/2611.35534",
+      "source_category": "cs.CL",
+      "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
+      "authors": [
+        "Minsub Kim",
+        "Jaeeun Kil",
+        "Sungjae Lee",
+        "Jiwon Ryu",
+        "Jeongtae Lee",
+        "Hanbae Seo",
+        "Hoseung Kim",
+        "Sunghwan Shim",
+        "Jaegwang Lee",
+        "Hyunjoon Jeong",
+        "Junhee Yoo",
+        "Sunghyeon Woo"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35517",
+      "abs_url": "https://arxiv.org/abs/2611.35517",
+      "source_category": "cs.CL",
+      "title": "Universal scaling law",
+      "authors": [
+        "Zhiqi Bu",
+        "Junlin Han",
+        "Zeyuan Allen-Zhu",
+        "Ashok Cutkosky",
+        "Aaron Defazio",
+        "Mike Lewis",
+        "Lin Xiao"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35494",
+      "abs_url": "https://arxiv.org/abs/2611.35494",
+      "source_category": "cs.CL",
+      "title": "When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation",
+      "authors": [
+        "Bin Liang",
+        "Yuxi Lu",
+        "Jin Wang",
+        "Zhidong Li"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35407",
+      "abs_url": "https://arxiv.org/abs/2611.35407",
+      "source_category": "cs.CL",
+      "title": "MoEXViz: Interactive Visualizations of Sparse Mixture-of-Experts",
+      "authors": [
+        "Chinmayee Raman",
+        "Hazim Hasan Bajamal",
+        "Reza Rawassizadeh"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35388",
+      "abs_url": "https://arxiv.org/abs/2611.35388",
+      "source_category": "cs.CL",
+      "title": "Token-Level Credit Assignment via In-Context Value Learning",
+      "authors": [
+        "Rohin Manvi",
+        "Joey Hong",
+        "Kevin Frans",
+        "Sergey Levine"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35373",
+      "abs_url": "https://arxiv.org/abs/2611.35373",
+      "source_category": "cs.CL",
+      "title": "Customer Segmentation and Purchase Prediction Using Explainable AI",
+      "authors": [
+        "Tsion Melkamu Abay",
+        "Melkamu Abay Mersha"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CE",
+        "cs.CL",
+        "cs.CY",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35339",
+      "abs_url": "https://arxiv.org/abs/2611.35339",
+      "source_category": "cs.CL",
+      "title": "TabletVLM: End-to-End Cuneiform Tablet Transcription with a Spatially Grounded Vision Language Model",
+      "authors": [
+        "Jerry Cheng",
+        "Tiantong Lu",
+        "Adam G. Anderson"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35319",
+      "abs_url": "https://arxiv.org/abs/2611.35319",
+      "source_category": "cs.CL",
+      "title": "From Signs to Sequences: Compositional Synthesis for Cuneiform Recognition Across Periods and Collections",
+      "authors": [
+        "Tiantong Lu",
+        "Jerry Cheng",
+        "Adam G. Anderson"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35253",
+      "abs_url": "https://arxiv.org/abs/2611.35253",
+      "source_category": "cs.CL",
+      "title": "Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs",
+      "authors": [
+        "Amartya Hatua",
+        "Filip Cano",
+        "Badri Narayan Subudhi"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35187",
+      "abs_url": "https://arxiv.org/abs/2611.35187",
+      "source_category": "cs.CL",
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "authors": [
+        "Eric A. Posner",
+        "Shivam Saran"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35183",
+      "abs_url": "https://arxiv.org/abs/2611.35183",
+      "source_category": "cs.CL",
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "authors": [
+        "Eric A. Posner",
+        "Shivam Saran"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35168",
+      "abs_url": "https://arxiv.org/abs/2611.35168",
+      "source_category": "cs.CL",
+      "title": "Learning Graph Representations via Predictive Language Supervision",
+      "authors": [
+        "Jongwoo Kim",
+        "Chanjae Song",
+        "Jeongwhan Choi",
+        "Woosung Kang",
+        "Noseong Park",
+        "Mun Yong Yi"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35121",
+      "abs_url": "https://arxiv.org/abs/2611.35121",
+      "source_category": "cs.CL",
+      "title": "Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost",
+      "authors": [
+        "Jakob Gruber"
+      ],
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.35056",
+      "abs_url": "https://arxiv.org/abs/2611.35056",
+      "source_category": "cs.CL",
+      "title": "Capturing Design Intent Before The Code",
+      "authors": [
+        "Jens Krijgsman",
+        "Gideon Maillette de Buy Wenniger",
+        "Clara Maathuis"
+      ],
+      "primary_subject": "Software Engineering (cs.SE)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "announcement_date": "2026-11-30"
+    },
+    {
+      "paper_id": "2611.34951",
+      "abs_url": "https://arxiv.org/abs/2611.34951",
+      "source_category": "cs.CL",
+      "title": "NetCanvas: Interactive Visual Working Memory for LLM-Based IP Network Fault Localization",
+      "authors": [
+        "Manjing Cai",
+        "Chenwei Wu",
+        "Qiheng You",
+        "Weijian Sun",
+        "Xin Chen"
+      ],
+      "primary_subject": "Networking and Internet Architecture (cs.NI)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.NI"
+      ],
+      "announcement_date": "2026-11-30"
+    }
+  ]
+}
