@@ -1,0 +1,4069 @@
+{
+  "source": "arxiv_list_pastweek_html",
+  "category": "cs.CV",
+  "announcement_date": "2026-12-11",
+  "fetched_at": "2026-12-11T16:27:40Z",
+  "count": 208,
+  "entries": [
+    {
+      "paper_id": "2612.17347",
+      "abs_url": "https://arxiv.org/abs/2612.17347",
+      "source_category": "cs.CV",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "authors": [
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
+        "Peng Zhou",
+        "Vishal M. Patel",
+        "Lunbo Xu",
+        "Xiaohui Tao",
+        "Zhe Gan"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.IR"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17346",
+      "abs_url": "https://arxiv.org/abs/2612.17346",
+      "source_category": "cs.CV",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "authors": [
+        "Hongyang Du",
+        "Yunfei Xie",
+        "Cheng Wan",
+        "Xiaoyan Cong",
+        "Shihang Gui",
+        "Shitian Zhao",
+        "Vitor Guizilini",
+        "Chen Wei",
+        "Junjie Ye",
+        "Yue Wang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17345",
+      "abs_url": "https://arxiv.org/abs/2612.17345",
+      "source_category": "cs.CV",
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "authors": [
+        "Li-Zhong Szu-Tu",
+        "Ting-Lin Wu",
+        "Chia-Jui Chang",
+        "He Syu",
+        "Yi-Ruei Liu",
+        "Wei-Lun Chao",
+        "Yu-Lun Liu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17344",
+      "abs_url": "https://arxiv.org/abs/2612.17344",
+      "source_category": "cs.CV",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "authors": [
+        "Md Haider Zama",
+        "David Romero",
+        "Salman Khan",
+        "Ivan Laptev",
+        "Fabio Pizzati"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17343",
+      "abs_url": "https://arxiv.org/abs/2612.17343",
+      "source_category": "cs.CV",
+      "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+      "authors": [
+        "Mengyu Yang",
+        "Oriol Nieto",
+        "Johannes Imort",
+        "Anqi Yang",
+        "Zhiwen Cao",
+        "Naji Khosravan",
+        "James Hays",
+        "Justin Salamon",
+        "Bryan Russell",
+        "Prem Seetharaman"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17342",
+      "abs_url": "https://arxiv.org/abs/2612.17342",
+      "source_category": "cs.CV",
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "authors": [
+        "Guangzhao He",
+        "Linyi Jin",
+        "Pratul P. Srinivasan",
+        "Hadar Averbuch-Elor",
+        "Wei-Chiu Ma",
+        "George Kopanas",
+        "Noah Snavely",
+        "Aleksander Holynski",
+        "Jonathan T. Barron",
+        "Philipp Henzler",
+        "Dor Verbin"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17336",
+      "abs_url": "https://arxiv.org/abs/2612.17336",
+      "source_category": "cs.CV",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "authors": [
+        "Cheng-De Fan",
+        "Mian-Heng Shan",
+        "Ming-Lun Lee",
+        "Kun-Ru Wu",
+        "Yu-Chee Tseng",
+        "Yao-Chih Lee",
+        "Jia-Bin Huang",
+        "Yu-Lun Liu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17335",
+      "abs_url": "https://arxiv.org/abs/2612.17335",
+      "source_category": "cs.CV",
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "authors": [
+        "Honggyu An",
+        "Mungyeom Kim",
+        "Minkyeong Jeon",
+        "Jisang Han",
+        "Jaewoo Jung",
+        "Sunghwan Hong",
+        "Takuya Narihira",
+        "Kazumi Fukuda",
+        "Donghwan Shin",
+        "Yuki Mitsufuji",
+        "Seungryong Kim"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17323",
+      "abs_url": "https://arxiv.org/abs/2612.17323",
+      "source_category": "cs.CV",
+      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+      "authors": [
+        "Deheng Zhang",
+        "Letian Shi",
+        "Sayan Deb Sarkar",
+        "Runyi Yang",
+        "Yuqian Fu",
+        "Lei Sun",
+        "Kanzhi Wu",
+        "Luc Van Gool",
+        "Ajad Chhatkuli",
+        "Danda Pani Paudel"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17316",
+      "abs_url": "https://arxiv.org/abs/2612.17316",
+      "source_category": "cs.CV",
+      "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+      "authors": [
+        "Gayatri Deshmukh",
+        "Onkar Susladkar",
+        "Kiet A. Nguyen",
+        "Muntasir Wahed",
+        "Halil Ertugrul Aktas",
+        "Gorkem Durak",
+        "Ismini Lourentzou",
+        "Ulas Bagci"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17312",
+      "abs_url": "https://arxiv.org/abs/2612.17312",
+      "source_category": "cs.CV",
+      "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+      "authors": [
+        "Soham Lahiri",
+        "Bikash Santra"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17307",
+      "abs_url": "https://arxiv.org/abs/2612.17307",
+      "source_category": "cs.CV",
+      "title": "Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation",
+      "authors": [
+        "Dinura Dissanayake",
+        "Vishal M. Patel"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17285",
+      "abs_url": "https://arxiv.org/abs/2612.17285",
+      "source_category": "cs.CV",
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+      "authors": [
+        "Qianqi Yan",
+        "Jinru Han",
+        "Kaizhi Zheng",
+        "Yuhang Gan",
+        "Xin Eric Wang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17284",
+      "abs_url": "https://arxiv.org/abs/2612.17284",
+      "source_category": "cs.CV",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "authors": [
+        "Jessica Bader",
+        "Mateusz Pach",
+        "Serge Belongie",
+        "Bartosz Zieliński",
+        "Dawid Rymarczyk"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17277",
+      "abs_url": "https://arxiv.org/abs/2612.17277",
+      "source_category": "cs.CV",
+      "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+      "authors": [
+        "Qianqi Yan",
+        "Richard Y. Chen",
+        "Chi Zhang",
+        "Daniel Cociorva",
+        "Xin Eric Wang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17246",
+      "abs_url": "https://arxiv.org/abs/2612.17246",
+      "source_category": "cs.CV",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "authors": [
+        "Fei Shen",
+        "Linrui Xu",
+        "Chuancheng Shi",
+        "Chenhang Cui",
+        "Yixin Xiang",
+        "Yue Feng",
+        "Shuyi Miao",
+        "Jian Yu",
+        "Xiaohao Liu",
+        "Jinhe Bi",
+        "Pengyang Shao",
+        "Yanpeng Sun",
+        "Xiaobo Xia",
+        "Tat-Seng Chua"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17240",
+      "abs_url": "https://arxiv.org/abs/2612.17240",
+      "source_category": "cs.CV",
+      "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+      "authors": [
+        "Yuxuan Xue",
+        "Pradyumna YM",
+        "Margaret Kostyrko",
+        "Shaofeng Yin",
+        "Kai Xu",
+        "Gerard Pons-Moll",
+        "Haiwen Feng"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17239",
+      "abs_url": "https://arxiv.org/abs/2612.17239",
+      "source_category": "cs.CV",
+      "title": "UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction",
+      "authors": [
+        "Junyu Zhang",
+        "Sirui Xu",
+        "Margaret Kostyrko",
+        "Xiaohan Zhang",
+        "Shichen Liu",
+        "Kai Xu",
+        "Yu-Xiong Wang",
+        "Liangyan Gui",
+        "Gerard Pons-Moll",
+        "Yuxuan Xue"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17232",
+      "abs_url": "https://arxiv.org/abs/2612.17232",
+      "source_category": "cs.CV",
+      "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+      "authors": [
+        "Ahmed Heakl",
+        "Abdelrahman Elsayed",
+        "Rana Zayed",
+        "Abdelrahman M. Shaker",
+        "Fahad Shahbaz Khan",
+        "Salman Khan"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17229",
+      "abs_url": "https://arxiv.org/abs/2612.17229",
+      "source_category": "cs.CV",
+      "title": "A Judge Is All You Need: Adding Control to Editing Models without Paired Data",
+      "authors": [
+        "Chen Liu",
+        "Michael Fischer",
+        "Iliyan Georgiev",
+        "Anna Frühstück",
+        "Tobias Ritschel",
+        "Sam Sartor"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17201",
+      "abs_url": "https://arxiv.org/abs/2612.17201",
+      "source_category": "cs.CV",
+      "title": "RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration",
+      "authors": [
+        "Huiguo He",
+        "Ruixiang Ji",
+        "Jiantao Zhang",
+        "Cheng Da",
+        "Changqian Yu",
+        "Lianwen Jin"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17192",
+      "abs_url": "https://arxiv.org/abs/2612.17192",
+      "source_category": "cs.CV",
+      "title": "Interpretable Informal Settlement Detection via 2D/3D Building Morphology and Unsupervised Machine Learning",
+      "authors": [
+        "Srivatsa Kulkarni",
+        "Abhijit Sen",
+        "Kamlesh Kumar",
+        "Debarag Banerjee"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17180",
+      "abs_url": "https://arxiv.org/abs/2612.17180",
+      "source_category": "cs.CV",
+      "title": "SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering",
+      "authors": [
+        "Naixuan Huang",
+        "Huihui Fang",
+        "Ziyuan Yang",
+        "Si Yong Yeo",
+        "Zhiqi Shen"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17174",
+      "abs_url": "https://arxiv.org/abs/2612.17174",
+      "source_category": "cs.CV",
+      "title": "MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents",
+      "authors": [
+        "Siqi Wan",
+        "Jingwen Chen",
+        "Yehao Li",
+        "Yingwei Pan",
+        "Ting Yao",
+        "Tao Mei"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.MM"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17162",
+      "abs_url": "https://arxiv.org/abs/2612.17162",
+      "source_category": "cs.CV",
+      "title": "DONK: Multiplayer World Models with Generative World State",
+      "authors": [
+        "Guian Fang",
+        "Dongyue Lu",
+        "Shengju Qian",
+        "Xin Wang",
+        "Mike Zheng Shou"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17158",
+      "abs_url": "https://arxiv.org/abs/2612.17158",
+      "source_category": "cs.CV",
+      "title": "Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory",
+      "authors": [
+        "Pradyumna YM",
+        "Yuxuan Xue",
+        "Xianghui Xie",
+        "István Sárándi",
+        "Gerard Pons-Moll"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17128",
+      "abs_url": "https://arxiv.org/abs/2612.17128",
+      "source_category": "cs.CV",
+      "title": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
+      "authors": [
+        "Zelal Çiçek Taçyıldız Öztürk",
+        "Ruben Härle",
+        "Antonia Wüst",
+        "Kristian Kersting"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17126",
+      "abs_url": "https://arxiv.org/abs/2612.17126",
+      "source_category": "cs.CV",
+      "title": "Boosting Driving World Models with LiDAR Supervision",
+      "authors": [
+        "Stéphane Eilles-Chan Way",
+        "Nicolas Sereyjol-Garros",
+        "Renaud Marlet",
+        "Nermin Samet",
+        "Victor Besnier"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17123",
+      "abs_url": "https://arxiv.org/abs/2612.17123",
+      "source_category": "cs.CV",
+      "title": "Drift Rehearsal: Learning Error Compensation for Multi-Turn Image Editing",
+      "authors": [
+        "Jiwei Zhu",
+        "Jinyang Li",
+        "Bing Su",
+        "Fengyuan Piao",
+        "Baoyan Zhuang",
+        "Pengda Qin",
+        "Yue Ma",
+        "Wei Xu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17098",
+      "abs_url": "https://arxiv.org/abs/2612.17098",
+      "source_category": "cs.CV",
+      "title": "INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins",
+      "authors": [
+        "Jeffrey Liu",
+        "James Kuczynski",
+        "Richard Gervin",
+        "Emma McDaniel",
+        "John Aldridge"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17065",
+      "abs_url": "https://arxiv.org/abs/2612.17065",
+      "source_category": "cs.CV",
+      "title": "CurlScore: Non-Conservative Geometry for OOD Detection in Diffusion Models",
+      "authors": [
+        "Chi Zhang",
+        "Wei Wang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17057",
+      "abs_url": "https://arxiv.org/abs/2612.17057",
+      "source_category": "cs.CV",
+      "title": "Motion-Dependent Uncertainty for Asynchronous Stereo Human Pose Reconstruction: A Controlled Reliability Study",
+      "authors": [
+        "Jigyashman Hazarika",
+        "Prince Kumar",
+        "Karthik Vasu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17050",
+      "abs_url": "https://arxiv.org/abs/2612.17050",
+      "source_category": "cs.CV",
+      "title": "Quality-Aware Multiscale Solar Filament Instance Segmentation: Candidate Selection, Selective Refinement, and Panoptic-Quality Analysis",
+      "authors": [
+        "Prithivraj Selvakumar",
+        "Lighittha PR"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17013",
+      "abs_url": "https://arxiv.org/abs/2612.17013",
+      "source_category": "cs.CV",
+      "title": "SAFE-TTA: Selective Agreement-Aware Fusion for Enhanced Test-Time Augmentation",
+      "authors": [
+        "Parsa Razmara",
+        "Seyedarmin Azizi",
+        "Erfan Baghaei Potraghloo",
+        "Tawsifur Rahman",
+        "Aliasghar Tarkhan"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17011",
+      "abs_url": "https://arxiv.org/abs/2612.17011",
+      "source_category": "cs.CV",
+      "title": "KEEPSIGN: Keeping Manual and Non-Manual Cues in 3D Sign Language Motion Through Occlusion and Blur",
+      "authors": [
+        "Gloria Isotton",
+        "Niccolò Biondi",
+        "Chang Liu",
+        "Davide Talon",
+        "Elisa Ricci"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17010",
+      "abs_url": "https://arxiv.org/abs/2612.17010",
+      "source_category": "cs.CV",
+      "title": "CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance",
+      "authors": [
+        "Xinyi Zhang",
+        "Lei Li",
+        "Angela Dai"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16999",
+      "abs_url": "https://arxiv.org/abs/2612.16999",
+      "source_category": "cs.CV",
+      "title": "Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision",
+      "authors": [
+        "Ahmed Bourouis",
+        "Savas Ozkan",
+        "Alaa Eddine Mazouz",
+        "Andrea Maracani",
+        "Van-Tam Nguyen",
+        "Mete Ozay"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16992",
+      "abs_url": "https://arxiv.org/abs/2612.16992",
+      "source_category": "cs.CV",
+      "title": "I've Seen Noise You People Wouldn't Believe: A Training-Free Quadtree-based Approach for Detecting AI-Generated Images",
+      "authors": [
+        "Erik Nielsen",
+        "Carlotta Giacchetta",
+        "Marcus Vukojevic",
+        "Giovanni Iacca"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16990",
+      "abs_url": "https://arxiv.org/abs/2612.16990",
+      "source_category": "cs.CV",
+      "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+      "authors": [
+        "Jiaxing Yu",
+        "Dongyang Ren",
+        "Yishuo Xu",
+        "Xiaoyu Zhan",
+        "Dongjie Fu",
+        "Xiaohong Zhang",
+        "Yuanqi Li",
+        "Jie Guo",
+        "Yanwen Guo"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16979",
+      "abs_url": "https://arxiv.org/abs/2612.16979",
+      "source_category": "cs.CV",
+      "title": "FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation",
+      "authors": [
+        "Siyu Yan",
+        "Yifan Chang",
+        "Jie Zhang",
+        "Shuaiqi Cheng",
+        "Jieying Li",
+        "Kang He",
+        "Kaipeng Zhang",
+        "Bo Zhang",
+        "Song Guo",
+        "Yihao Liu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16976",
+      "abs_url": "https://arxiv.org/abs/2612.16976",
+      "source_category": "cs.CV",
+      "title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
+      "authors": [
+        "Xinheng Lyu",
+        "Wenting Chen",
+        "Junjie Zhou",
+        "Meidan Ding",
+        "Le Lu",
+        "Sen Yang",
+        "Xiangjian He",
+        "Linlin Shen"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16974",
+      "abs_url": "https://arxiv.org/abs/2612.16974",
+      "source_category": "cs.CV",
+      "title": "UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation",
+      "authors": [
+        "Mohan Zhang",
+        "Xuetai Wang",
+        "Jiayan Jiang",
+        "Ming Fang",
+        "Baiyang Wang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16972",
+      "abs_url": "https://arxiv.org/abs/2612.16972",
+      "source_category": "cs.CV",
+      "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
+      "authors": [
+        "Jiayi Zhou",
+        "Zuntao Liu",
+        "Xiuying Wang",
+        "Sifeng Shang",
+        "Chenyu Lin",
+        "Kaiyang Zhou"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16963",
+      "abs_url": "https://arxiv.org/abs/2612.16963",
+      "source_category": "cs.CV",
+      "title": "MedHorizon-SAGE: Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding",
+      "authors": [
+        "Bodong Du",
+        "Bowen Liu",
+        "Xinpeng Ding",
+        "Xiaomeng Li"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16958",
+      "abs_url": "https://arxiv.org/abs/2612.16958",
+      "source_category": "cs.CV",
+      "title": "PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation",
+      "authors": [
+        "Zhuoman Liu",
+        "Shufan Sun",
+        "Chen Wang",
+        "Yin Yang",
+        "Jiatao Gu",
+        "Lingjie Liu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.GR"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16948",
+      "abs_url": "https://arxiv.org/abs/2612.16948",
+      "source_category": "cs.CV",
+      "title": "MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing",
+      "authors": [
+        "Bainian Liu",
+        "Haomin Li",
+        "Fangxin Liu",
+        "Bowen Zhu",
+        "Zongwu Wang",
+        "Chenyang Guan",
+        "Li Jiang",
+        "Haibing Guan"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16943",
+      "abs_url": "https://arxiv.org/abs/2612.16943",
+      "source_category": "cs.CV",
+      "title": "Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection",
+      "authors": [
+        "Zicong Chen",
+        "Siyuan Yu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16931",
+      "abs_url": "https://arxiv.org/abs/2612.16931",
+      "source_category": "cs.CV",
+      "title": "Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation",
+      "authors": [
+        "Gerard Villarroya-Piqué",
+        "Víctor M. González",
+        "Esther Serrano-Pertierra",
+        "Antonello Novelli",
+        "M. Teresa Fernández-Sánchez",
+        "Angel Rio-Alvarez"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "q-bio.NC",
+        "q-bio.PE"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16930",
+      "abs_url": "https://arxiv.org/abs/2612.16930",
+      "source_category": "cs.CV",
+      "title": "CARTER: Capability-Aware Reinforcement for Tool-Efficient visual Reasoning",
+      "authors": [
+        "Jingyi Wang",
+        "Lele Xie",
+        "Song-Li Wu",
+        "Huining Yuan",
+        "Jiyong Li",
+        "Zhilin Huang",
+        "Ziqiang Dong",
+        "Yang Yang",
+        "Guanjun Jiang",
+        "Xiao-Ping Zhang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16924",
+      "abs_url": "https://arxiv.org/abs/2612.16924",
+      "source_category": "cs.CV",
+      "title": "Investigating the Usage of Auxiliary Information for Video Frame Reconstruction with Diffusion Models",
+      "authors": [
+        "Stelio Bompai",
+        "Stavros Bouras",
+        "Konstantinos Tserpes"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16918",
+      "abs_url": "https://arxiv.org/abs/2612.16918",
+      "source_category": "cs.CV",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "authors": [
+        "Weiyu Zhao",
+        "Haozhe Xie",
+        "Shuo Yang",
+        "Sizhe Zhao",
+        "Huan Wang",
+        "Shuigen Wang",
+        "Qinglin Liu",
+        "Chenyang Wang",
+        "Shengping Zhang",
+        "Xiangyang Ji"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16913",
+      "abs_url": "https://arxiv.org/abs/2612.16913",
+      "source_category": "cs.CV",
+      "title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes",
+      "authors": [
+        "Bingzhi Fan",
+        "Wei Jing",
+        "Yaoteng Zhang",
+        "Zhitong Xiong",
+        "Qi Wang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16893",
+      "abs_url": "https://arxiv.org/abs/2612.16893",
+      "source_category": "cs.CV",
+      "title": "C$^{3}$-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+      "authors": [
+        "Peiyuan Zhang",
+        "Qiuwei Ren",
+        "Xueying Li",
+        "Yibo Wang",
+        "Wenhui Jin",
+        "Hongbo Liu",
+        "Ningjing Liu",
+        "Xiangyu Zhao",
+        "Pengfei Chen",
+        "Yu Tian",
+        "Shaofeng Zhang",
+        "Zhihang Zhong",
+        "Xue Yang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16873",
+      "abs_url": "https://arxiv.org/abs/2612.16873",
+      "source_category": "cs.CV",
+      "title": "Preserving Open-Vocabulary Semantics in Binary Head One-Stage Detectors",
+      "authors": [
+        "Baichen Fan",
+        "Chongxi Meng",
+        "Zhipeng Wang",
+        "Bin He"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16863",
+      "abs_url": "https://arxiv.org/abs/2612.16863",
+      "source_category": "cs.CV",
+      "title": "Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera",
+      "authors": [
+        "Ahmed Bourouis",
+        "Savas Ozkan",
+        "Sinan Mutlu",
+        "Yi-Zhe Song",
+        "Mete Ozay"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16851",
+      "abs_url": "https://arxiv.org/abs/2612.16851",
+      "source_category": "cs.CV",
+      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "authors": [
+        "Sangoh Kim",
+        "Jinhyeok Choi",
+        "Soojong Jeon",
+        "Youngjin Shin",
+        "Yoonchan Kim",
+        "Namwoo Kim",
+        "Donghyun Yoon",
+        "Yoonjin Yoon",
+        "Seungryong Kim"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16849",
+      "abs_url": "https://arxiv.org/abs/2612.16849",
+      "source_category": "cs.CV",
+      "title": "Mask-Aligned Class Activation Maps for Brain Tumor MRI: A Controlled Evaluation of Localization, Annotation Cost, and Reliability",
+      "authors": [
+        "Ha Anh Vu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16838",
+      "abs_url": "https://arxiv.org/abs/2612.16838",
+      "source_category": "cs.CV",
+      "title": "TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video",
+      "authors": [
+        "Guoqing Zheng",
+        "Zhanfeng Liao",
+        "Jiajun Zhang",
+        "Yunqi Gao",
+        "Xiaowen Zhang",
+        "Zhouchang Chen",
+        "Wei Min",
+        "Haijiang Sun",
+        "Yebin Liu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16828",
+      "abs_url": "https://arxiv.org/abs/2612.16828",
+      "source_category": "cs.CV",
+      "title": "CaL-VCD: Candidate-Aware Localized Visual Contrastive Decoding for Hallucination Mitigation",
+      "authors": [
+        "Robert Chandler",
+        "Luoxiao Yang",
+        "Xueli Chen",
+        "Moi Hoon Yap",
+        "Xinqi Fan"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16825",
+      "abs_url": "https://arxiv.org/abs/2612.16825",
+      "source_category": "cs.CV",
+      "title": "SportsMM: A Sports Multimodal Understanding Benchmark with Controller-Augmented Reasoning Agent",
+      "authors": [
+        "Shijie Zhang",
+        "Zongjian Wu",
+        "Tong Zhang",
+        "Lei Zhang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16796",
+      "abs_url": "https://arxiv.org/abs/2612.16796",
+      "source_category": "cs.CV",
+      "title": "Hypersphere-Aware Modality Decomposition in Vision-Language Joint Embedding Space",
+      "authors": [
+        "Hyunwoo Oh",
+        "Si-Woo Kim",
+        "Seunghee Choi",
+        "Sungho Koh",
+        "MinJu Jeon",
+        "Myoungho Oh",
+        "U Jin Choi",
+        "Dong-Jin Kim"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16794",
+      "abs_url": "https://arxiv.org/abs/2612.16794",
+      "source_category": "cs.CV",
+      "title": "Prefix-Aligned Self-Training for Streaming Video Question Answering",
+      "authors": [
+        "Chenjia Min",
+        "Zhiyuan Yang",
+        "Yixiao Wei",
+        "Chen Wang",
+        "Jiajun Peng",
+        "Jiesong He",
+        "Heming Sun",
+        "Shaorui Pi",
+        "Chuangxin Zhao",
+        "Xuan Zhang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16782",
+      "abs_url": "https://arxiv.org/abs/2612.16782",
+      "source_category": "cs.CV",
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "authors": [
+        "Chinmay Talegaonkar",
+        "Roman Shapovalov",
+        "Andrea Vedaldi",
+        "Tom Monnier"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16780",
+      "abs_url": "https://arxiv.org/abs/2612.16780",
+      "source_category": "cs.CV",
+      "title": "Spatially-Aware Contrastive Representation Learning for Robust LVLM-Based Image Geolocation",
+      "authors": [
+        "Chun Liu",
+        "Hao Wei",
+        "Zhengxiang Huo",
+        "Gaoshuang Huang",
+        "Linlin Zhu",
+        "Tao Xu",
+        "Jie Ma"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16771",
+      "abs_url": "https://arxiv.org/abs/2612.16771",
+      "source_category": "cs.CV",
+      "title": "Ensembles of Vision-Language Models for Information Extraction from Historical Archival Records",
+      "authors": [
+        "Arthur Matei",
+        "Gernot A. Fink"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16763",
+      "abs_url": "https://arxiv.org/abs/2612.16763",
+      "source_category": "cs.CV",
+      "title": "EU-Fusion: Conflict-Aware Evidential Fusion with Pixel-Wise Uncertainty for Clinical-Prompt-Guided Fundus Image Enhancement",
+      "authors": [
+        "Qingshan Hou",
+        "Yangyang Liu",
+        "Fan Wu",
+        "Min Xue",
+        "Xuhui Huang",
+        "Meng Wang",
+        "Peng Cao",
+        "Huazhu Fu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16740",
+      "abs_url": "https://arxiv.org/abs/2612.16740",
+      "source_category": "cs.CV",
+      "title": "MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model",
+      "authors": [
+        "Tianbo Wang",
+        "Yuqing Ma",
+        "Lingyan Meng",
+        "Zhange Zhang",
+        "Kewei Liao",
+        "Jian Yang",
+        "Simin Li",
+        "Jinyang Guo",
+        "Xianglong Liu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16728",
+      "abs_url": "https://arxiv.org/abs/2612.16728",
+      "source_category": "cs.CV",
+      "title": "Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction",
+      "authors": [
+        "Adarsh Kappiyath",
+        "Xiatian Zhu",
+        "Lu Yin"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16726",
+      "abs_url": "https://arxiv.org/abs/2612.16726",
+      "source_category": "cs.CV",
+      "title": "When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges",
+      "authors": [
+        "Yaying Chen",
+        "Kelu Yao",
+        "Junxiao Xue",
+        "Zenan Chen",
+        "Shanji Liu",
+        "Yekai Huang",
+        "Chenghui Lv",
+        "Xiangyang Miao",
+        "Wen Shen",
+        "Chao Li"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16722",
+      "abs_url": "https://arxiv.org/abs/2612.16722",
+      "source_category": "cs.CV",
+      "title": "Mitigating Numerical Hallucinations in LVLMs via Counting-Sensitive Visual Enhancement",
+      "authors": [
+        "Yaying Chen",
+        "Kelu Yao",
+        "Zhenxin Qin",
+        "Junxiao Xue",
+        "Chenghui Lv",
+        "Yekai Huang",
+        "Xiangyang Miao",
+        "Shanji Liu",
+        "Wen Shen",
+        "Chao Li"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16721",
+      "abs_url": "https://arxiv.org/abs/2612.16721",
+      "source_category": "cs.CV",
+      "title": "NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction",
+      "authors": [
+        "Qingde Li",
+        "Qingqi Hong",
+        "Zihan Li",
+        "Jie Tian"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16716",
+      "abs_url": "https://arxiv.org/abs/2612.16716",
+      "source_category": "cs.CV",
+      "title": "GoLoIR: A Global-to-Local Image Restoration Agent with Closed-Loop Mixture-of-Skills Evolution",
+      "authors": [
+        "Qiyuan Guan",
+        "Xiang Chen",
+        "Jinshan Pan"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16701",
+      "abs_url": "https://arxiv.org/abs/2612.16701",
+      "source_category": "cs.CV",
+      "title": "Do VLMs See Space Beyond Their Own Viewpoint?",
+      "authors": [
+        "Jing Mi",
+        "Sara Buttau",
+        "Marco Fiorucci",
+        "Alberto Testolin",
+        "Lamberto Ballan"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16694",
+      "abs_url": "https://arxiv.org/abs/2612.16694",
+      "source_category": "cs.CV",
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+      "authors": [
+        "Daneul Kim",
+        "Masato Ishii",
+        "Akio Hayakawa",
+        "Takashi Shibuya",
+        "Jaesik Park",
+        "Yuki Mitsufuji"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16687",
+      "abs_url": "https://arxiv.org/abs/2612.16687",
+      "source_category": "cs.CV",
+      "title": "Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting",
+      "authors": [
+        "Peiqi Wang",
+        "Yanjia Li",
+        "Ruizeng Li",
+        "Youcheng Cai",
+        "Ligang Liu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16686",
+      "abs_url": "https://arxiv.org/abs/2612.16686",
+      "source_category": "cs.CV",
+      "title": "DirectCrowd: Direct Clean-Target Prediction with Conditional Diffusion for Crowd Density Forecasting",
+      "authors": [
+        "Miaogen Ling",
+        "Yuchen Ni",
+        "Yubao Sun"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16679",
+      "abs_url": "https://arxiv.org/abs/2612.16679",
+      "source_category": "cs.CV",
+      "title": "Accurate but Not Always Reliable: Auditing Calibration and Interpretability of Federated Gastrointestinal Endoscopy Classifiers under Client Heterogeneity",
+      "authors": [
+        "Muhammad Danial Ahmad Qureshi",
+        "Yasir Mahmood",
+        "Syed Farooq Ali",
+        "Ehtesham ul Haq Dar"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16660",
+      "abs_url": "https://arxiv.org/abs/2612.16660",
+      "source_category": "cs.CV",
+      "title": "Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance",
+      "authors": [
+        "Jaehyun Lee",
+        "Nojun Kwak"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16641",
+      "abs_url": "https://arxiv.org/abs/2612.16641",
+      "source_category": "cs.CV",
+      "title": "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport",
+      "authors": [
+        "Qichao Wang",
+        "Shizhuo Cheng",
+        "Junyi Zhang",
+        "Yuanchuan Wang",
+        "Wenzhe Qian",
+        "Min Zhang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16624",
+      "abs_url": "https://arxiv.org/abs/2612.16624",
+      "source_category": "cs.CV",
+      "title": "Failure Channel Exclusion is All Network Pruning Methods Need",
+      "authors": [
+        "Yuchen Liu",
+        "Feihu Huang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16608",
+      "abs_url": "https://arxiv.org/abs/2612.16608",
+      "source_category": "cs.CV",
+      "title": "GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA",
+      "authors": [
+        "Yuzeng Chen",
+        "Pengyu Dai",
+        "Junjue Wang",
+        "Hongruixuan Chen",
+        "Jian Song",
+        "Junshi Xia",
+        "Naoto Yokoya"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16593",
+      "abs_url": "https://arxiv.org/abs/2612.16593",
+      "source_category": "cs.CV",
+      "title": "RRL-HOI: Reflective Reinforcement Learning for Open-Vocabulary HOI Detection",
+      "authors": [
+        "Yongchao Xu",
+        "Junfeng Wang",
+        "Jiawei Liu",
+        "Yufei Zheng",
+        "Sen Tao",
+        "Tao Jiang",
+        "Jiangbo Ai",
+        "Jin Zhang",
+        "Zheng-Jun Zha"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16588",
+      "abs_url": "https://arxiv.org/abs/2612.16588",
+      "source_category": "cs.CV",
+      "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video",
+      "authors": [
+        "Xiangyu Sai",
+        "Loc-Phat Truong",
+        "Hugo Bertiche",
+        "Alberto Garcia-Garcia",
+        "Thabo Beeler",
+        "Sergio Orts-Escolano",
+        "Yong Xu",
+        "Sergio Escalera",
+        "Meysam Madadi"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16585",
+      "abs_url": "https://arxiv.org/abs/2612.16585",
+      "source_category": "cs.CV",
+      "title": "HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis",
+      "authors": [
+        "Omar Ikne",
+        "Hazem Wannous",
+        "Benjamin Allaert"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16572",
+      "abs_url": "https://arxiv.org/abs/2612.16572",
+      "source_category": "cs.CV",
+      "title": "Robust 3D Spatial Reasoning under Point-Cloud Degradation: From Diagnosis to Geometry-Anchored Visual Token Restoration",
+      "authors": [
+        "Chao Hu",
+        "Guanlin Wu",
+        "Yueling Che",
+        "Jie Xu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16566",
+      "abs_url": "https://arxiv.org/abs/2612.16566",
+      "source_category": "cs.CV",
+      "title": "PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery",
+      "authors": [
+        "David Fox",
+        "Kevin Qinghong Lin",
+        "Raul Santos-Rodriguez",
+        "Mauro Comi",
+        "Philip Torr",
+        "Mengyue Yang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16551",
+      "abs_url": "https://arxiv.org/abs/2612.16551",
+      "source_category": "cs.CV",
+      "title": "RayCal: Calibrating Generic Ray Models for Any Camera from Video in the Wild",
+      "authors": [
+        "Mukai Yu",
+        "Xiang Fei",
+        "Anton Wietzke",
+        "Wenshan Wang",
+        "László A. Jeni",
+        "Sebastian Scherer"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16541",
+      "abs_url": "https://arxiv.org/abs/2612.16541",
+      "source_category": "cs.CV",
+      "title": "LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction",
+      "authors": [
+        "Kaiyu Guo",
+        "Liang Zhao",
+        "Biao Wang",
+        "Kang Li"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16532",
+      "abs_url": "https://arxiv.org/abs/2612.16532",
+      "source_category": "cs.CV",
+      "title": "Do Concept Bottlenecks See What They Say? Auditing Concept Faithfulness Beyond Accuracy",
+      "authors": [
+        "Di Yan",
+        "Qiang Huang",
+        "Delong Zhao",
+        "Jun Yu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16523",
+      "abs_url": "https://arxiv.org/abs/2612.16523",
+      "source_category": "cs.CV",
+      "title": "Frame-Count Bias in Frame-Level Explanations of Video Models",
+      "authors": [
+        "Lahiru Nuwan Wijayasingha"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16520",
+      "abs_url": "https://arxiv.org/abs/2612.16520",
+      "source_category": "cs.CV",
+      "title": "Sepia: A Public Framework for Evaluating Pathology Foundation Models on Immunohistochemistry",
+      "authors": [
+        "Alexandre Filiot",
+        "Oskar Thaeter",
+        "Valentin Gaury",
+        "Jean-François Reboud",
+        "Elin Samuelsson",
+        "Debora Castel",
+        "Axel Boulet",
+        "Julia Mestl",
+        "Fabian Stögbauer",
+        "Mélanie Lubrano",
+        "Benoît Schmauch",
+        "Lionel Guillou",
+        "Peter Schüffler"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16508",
+      "abs_url": "https://arxiv.org/abs/2612.16508",
+      "source_category": "cs.CV",
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "authors": [
+        "Lan Feng",
+        "Peter Karkus",
+        "Maximilian Igl",
+        "Yuxiao Chen",
+        "Daniel Dauner",
+        "Alexander Naumann",
+        "Jef Packer",
+        "Wenhao Ding",
+        "Xiangyu Chen",
+        "Alexandre Alahi",
+        "Boris Ivanovic",
+        "Marco Pavone"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16496",
+      "abs_url": "https://arxiv.org/abs/2612.16496",
+      "source_category": "cs.CV",
+      "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+      "authors": [
+        "Jialuo Li",
+        "Chieh-Yun Chen",
+        "Jiannan Huang",
+        "Min Shi",
+        "Fengzhe Zhou",
+        "Humphrey Shi"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16493",
+      "abs_url": "https://arxiv.org/abs/2612.16493",
+      "source_category": "cs.CV",
+      "title": "Label-Efficient Few-Shot Adaptation of Foundation Models",
+      "authors": [
+        "Anastasiia Rozhyna",
+        "Gábor Márk Somfai",
+        "Henning Müller",
+        "Rui Santos"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16481",
+      "abs_url": "https://arxiv.org/abs/2612.16481",
+      "source_category": "cs.CV",
+      "title": "ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models",
+      "authors": [
+        "Siyi Tang",
+        "Lei Zhang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16476",
+      "abs_url": "https://arxiv.org/abs/2612.16476",
+      "source_category": "cs.CV",
+      "title": "Accurate Rounding Needn't Be Slow: FastRound for Post-Training Quantization of Vision Transformers",
+      "authors": [
+        "Le Su",
+        "Zhi Jin"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16466",
+      "abs_url": "https://arxiv.org/abs/2612.16466",
+      "source_category": "cs.CV",
+      "title": "OmniSG: Omni-modal Scene Graph Parser",
+      "authors": [
+        "Yue Zhang",
+        "Yixin Yan",
+        "Shengqiong Wu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16462",
+      "abs_url": "https://arxiv.org/abs/2612.16462",
+      "source_category": "cs.CV",
+      "title": "Near-Miss Detection Verification with Retrieval-Augmented Vision Language Models",
+      "authors": [
+        "Soheil Keshavarz",
+        "Brian Yang",
+        "Bart G. Treece",
+        "Xuegang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16444",
+      "abs_url": "https://arxiv.org/abs/2612.16444",
+      "source_category": "cs.CV",
+      "title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+      "authors": [
+        "Shenli Zheng",
+        "Yu Zhong",
+        "Jiacheng Yang",
+        "Rongyu Zhang",
+        "Zhou Fang",
+        "Enyu Li",
+        "Peiwen Lin",
+        "Chuang Wang",
+        "Yuan Du",
+        "Yijiang Liu",
+        "Li Du"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16438",
+      "abs_url": "https://arxiv.org/abs/2612.16438",
+      "source_category": "cs.CV",
+      "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+      "authors": [
+        "Haijier Chen",
+        "Shoujian Zhang",
+        "Xiaoquan Sun",
+        "Bo Chen",
+        "Ziyi Ding",
+        "Jiahui Chen",
+        "Jiarun Zhu",
+        "Huanzhang Hu",
+        "Dongchen Zheng",
+        "Mingqi Yuan",
+        "Jiayu Chen"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16433",
+      "abs_url": "https://arxiv.org/abs/2612.16433",
+      "source_category": "cs.CV",
+      "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+      "authors": [
+        "Jiaxuan Luo",
+        "Xiangxi Shi",
+        "Yingxin Jia",
+        "Wenqi Zheng",
+        "Yuanyuan Tan",
+        "Fiona Gu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16430",
+      "abs_url": "https://arxiv.org/abs/2612.16430",
+      "source_category": "cs.CV",
+      "title": "Towards Robust Continual Learning with Semantic-Gradient Coherence",
+      "authors": [
+        "Zijie Zhou",
+        "Wanxing Zhu",
+        "Wangshu Ma",
+        "Qihe Liu",
+        "Shijie Zhou",
+        "Jiguo Yu",
+        "Fei Ye"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16424",
+      "abs_url": "https://arxiv.org/abs/2612.16424",
+      "source_category": "cs.CV",
+      "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+      "authors": [
+        "Meng-Li Shih",
+        "Yu-Hsuan Yeh",
+        "Yu-Lun Liu",
+        "Brian Curless"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16417",
+      "abs_url": "https://arxiv.org/abs/2612.16417",
+      "source_category": "cs.CV",
+      "title": "Activity Recognition Using Multimodal Data and Artificial Intelligence: Application to the Detection of the Impact Moment in Human Falls",
+      "authors": [
+        "Tresor Y. Koffi"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16412",
+      "abs_url": "https://arxiv.org/abs/2612.16412",
+      "source_category": "cs.CV",
+      "title": "Generation Has Its Place: Coordinating Regional Refinement and Generation for Scalable Video Streaming",
+      "authors": [
+        "Zehao Cao",
+        "Zelin Huang",
+        "Zhan Ma",
+        "Xun Cao",
+        "Hao Chen"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "eess.IV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16410",
+      "abs_url": "https://arxiv.org/abs/2612.16410",
+      "source_category": "cs.CV",
+      "title": "PrimateBench: A Multi-Species Video Benchmark for Fine-Grained Primate Behavior Understanding",
+      "authors": [
+        "Risa Shinoda",
+        "Yumi Yamanashi",
+        "Nakamasa Inoue",
+        "Nobuaki Yoshida",
+        "Satoshi Hirata",
+        "Yoichi Sato"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16406",
+      "abs_url": "https://arxiv.org/abs/2612.16406",
+      "source_category": "cs.CV",
+      "title": "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors",
+      "authors": [
+        "Zeyi Zheng",
+        "Xinyang Li",
+        "Peng Wang",
+        "Yan-Pei Cao",
+        "Ran Yi"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16394",
+      "abs_url": "https://arxiv.org/abs/2612.16394",
+      "source_category": "cs.CV",
+      "title": "PaDO: Bridging Sparse Detection and Dense Occupancy for 3D Panoptic Driving Scene Understanding",
+      "authors": [
+        "Hanyoung An",
+        "Sungwoo Park",
+        "Suhyeon Lee",
+        "Hongje Seong"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16386",
+      "abs_url": "https://arxiv.org/abs/2612.16386",
+      "source_category": "cs.CV",
+      "title": "Beyond Reconstruction: A Multi-Level Benchmark with SVG-Specific Quality Metrics for Image-to-SVG Generation",
+      "authors": [
+        "Rui Zhang",
+        "Junhao Cao",
+        "Yixin Su"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16380",
+      "abs_url": "https://arxiv.org/abs/2612.16380",
+      "source_category": "cs.CV",
+      "title": "Volume Pose Transformer: Ambiguity-Aware Volumetric Correspondence for 6D Pose Estimation",
+      "authors": [
+        "Yufan Zhou",
+        "Yushi Lan",
+        "Yongwei Chen",
+        "Xudong Xu",
+        "Minghan Zhu",
+        "Xingang Pan"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16368",
+      "abs_url": "https://arxiv.org/abs/2612.16368",
+      "source_category": "cs.CV",
+      "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+      "authors": [
+        "Jiatong Si",
+        "Zhengyang Liang",
+        "Zhihan Zhang",
+        "Lizi Liao"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16349",
+      "abs_url": "https://arxiv.org/abs/2612.16349",
+      "source_category": "cs.CV",
+      "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+      "authors": [
+        "Jusen Du",
+        "Yuyang Zhao",
+        "Yu Cheng",
+        "Song Han",
+        "Han Cai"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16342",
+      "abs_url": "https://arxiv.org/abs/2612.16342",
+      "source_category": "cs.CV",
+      "title": "Diverse Style Transfer for Multiple Artists",
+      "authors": [
+        "Bin Liu",
+        "Wenhui Liu",
+        "Yubo Ma",
+        "Zhi-Fen He",
+        "Bo Li"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16338",
+      "abs_url": "https://arxiv.org/abs/2612.16338",
+      "source_category": "cs.CV",
+      "title": "From Change Captions to Semantic Tags: Multi-Task Change Understanding in Remote Sensing",
+      "authors": [
+        "Asim Kaymak",
+        "Enes Ozelbas",
+        "Ali Can Karaca"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16332",
+      "abs_url": "https://arxiv.org/abs/2612.16332",
+      "source_category": "cs.CV",
+      "title": "When Can Pseudo Anomalies Replace Real Ones? The AnomSwap Benchmark for Visual Anomaly Detection and Localization",
+      "authors": [
+        "Baizhi Wang",
+        "Rui Yan",
+        "Shaohua Kevin Zhou"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16326",
+      "abs_url": "https://arxiv.org/abs/2612.16326",
+      "source_category": "cs.CV",
+      "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
+      "authors": [
+        "Xinqing Li",
+        "Xu Zhang",
+        "Xindong Zhang",
+        "Yu-Huan Wu",
+        "Ming-Ming Cheng",
+        "Lei Zhang",
+        "Yun Liu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16324",
+      "abs_url": "https://arxiv.org/abs/2612.16324",
+      "source_category": "cs.CV",
+      "title": "SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images",
+      "authors": [
+        "Hanhong Xu",
+        "Yuqing Lin",
+        "Xiaolan Qiu",
+        "Rongyan Li",
+        "Hong Chen"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16323",
+      "abs_url": "https://arxiv.org/abs/2612.16323",
+      "source_category": "cs.CV",
+      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+      "authors": [
+        "Chia-Ming Lee",
+        "Ming-Ching Chang",
+        "Xin Li",
+        "Yu-Lun Liu",
+        "Chih-Chung Hsu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG",
+        "cs.MM"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16321",
+      "abs_url": "https://arxiv.org/abs/2612.16321",
+      "source_category": "cs.CV",
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "authors": [
+        "Sule Bai",
+        "Ximan Liu",
+        "Shi-Yu Tian",
+        "Guoqing Yang",
+        "Yong Liu",
+        "Tianrui Zhu",
+        "Yeda Wang",
+        "Chengzhi Gao",
+        "Weishan Bi",
+        "Yipeng Sun",
+        "Simiu Gu",
+        "Zheng Li",
+        "Zhida Jiang",
+        "Junhua Shu",
+        "Yang Pei",
+        "Chengzhi Huang",
+        "Xiyu Liu",
+        "Liangxu Zhang",
+        "Long Zhang",
+        "Xuhui Xia",
+        "Zhaolong Xing",
+        "Zhen Chen",
+        "Jinbao Xue",
+        "Ke Zhang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16298",
+      "abs_url": "https://arxiv.org/abs/2612.16298",
+      "source_category": "cs.CV",
+      "title": "Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging",
+      "authors": [
+        "Duc-Vinh Tran",
+        "Quyet-Thang Huynh"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16296",
+      "abs_url": "https://arxiv.org/abs/2612.16296",
+      "source_category": "cs.CV",
+      "title": "RoCA: Recover-or-Calibrate Ambiguity-Aware Decoding for Hallucination Mitigation in Large Vision-Language Models",
+      "authors": [
+        "Jingyu Zhong",
+        "Ronghua Shang",
+        "Weitong Zhang",
+        "Shasha Mao",
+        "Jie Feng"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16287",
+      "abs_url": "https://arxiv.org/abs/2612.16287",
+      "source_category": "cs.CV",
+      "title": "Shared Vision, Simple Decoding: A Strong Brain-to-Image Baseline",
+      "authors": [
+        "Yimeng Zhang",
+        "Jian Wang",
+        "Bing Zhao",
+        "Yan Cui",
+        "Jianqiang Huang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16282",
+      "abs_url": "https://arxiv.org/abs/2612.16282",
+      "source_category": "cs.CV",
+      "title": "Validation of Moremi Asabia Agent on the Ethio-CXR Dataset: A Radiologist-Reviewed Diagnostic Accuracy Study",
+      "authors": [
+        "Osman Tanko",
+        "Joshua Opare-Boateng",
+        "Kibrom Haftu",
+        "Ewunate Assaye Kassaw",
+        "Messay Gebrekidan",
+        "Darlington Akogo"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16273",
+      "abs_url": "https://arxiv.org/abs/2612.16273",
+      "source_category": "cs.CV",
+      "title": "Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching",
+      "authors": [
+        "Shuyue Feng",
+        "Cedric Caremel",
+        "Shintaro Shiba",
+        "Yoshihiro Kawahara"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16263",
+      "abs_url": "https://arxiv.org/abs/2612.16263",
+      "source_category": "cs.CV",
+      "title": "Learning to Be Biased: Controlled Bias Specialization for Debiased Image Classification",
+      "authors": [
+        "Divyaansh Mertia",
+        "Pratik Mazumder"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16259",
+      "abs_url": "https://arxiv.org/abs/2612.16259",
+      "source_category": "cs.CV",
+      "title": "Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences",
+      "authors": [
+        "Haoyuan Xia",
+        "Hui Li",
+        "Chunyu Li",
+        "Chaoyang Zhang",
+        "Hongyan Xiang",
+        "Baoyou Chen",
+        "Dong Liu",
+        "Siyu Zhu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16255",
+      "abs_url": "https://arxiv.org/abs/2612.16255",
+      "source_category": "cs.CV",
+      "title": "The Right Candidate, the Wrong Decision: Evidence-Calibrated Grounding",
+      "authors": [
+        "Wentao Yao",
+        "Jiawei Dou",
+        "Yi Chen",
+        "Junsheng Zhou"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16250",
+      "abs_url": "https://arxiv.org/abs/2612.16250",
+      "source_category": "cs.CV",
+      "title": "LG-MVSNet: Local Geometry-Guided Distribution Transport for Multi-View Stereo",
+      "authors": [
+        "Kaiqiang Xiong",
+        "Zhaosheng Wang",
+        "Wei Shan",
+        "Huachen Gao",
+        "Maoqing Yao"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16246",
+      "abs_url": "https://arxiv.org/abs/2612.16246",
+      "source_category": "cs.CV",
+      "title": "A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation",
+      "authors": [
+        "Sidi Mohamed Sid'El Moctar",
+        "Hélène Bouvrais"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "q-bio.QM"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16244",
+      "abs_url": "https://arxiv.org/abs/2612.16244",
+      "source_category": "cs.CV",
+      "title": "Learning Latent Skills for Hierarchical World Models",
+      "authors": [
+        "Muyang Lyu",
+        "Tianqiu Zhang",
+        "Fang Fang",
+        "Si Wu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16240",
+      "abs_url": "https://arxiv.org/abs/2612.16240",
+      "source_category": "cs.CV",
+      "title": "BRepAssemblyLLM: Reasoning over BReps for Executable CAD Assembly",
+      "authors": [
+        "Haopeng Sun",
+        "Sheng Jin",
+        "Wentao Liu",
+        "Chen Qian"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16237",
+      "abs_url": "https://arxiv.org/abs/2612.16237",
+      "source_category": "cs.CV",
+      "title": "WordPin: Putting Words Back on the Page for VLM-Based Document OCR",
+      "authors": [
+        "Jaeyeon Kang",
+        "Kibeom Hong"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16219",
+      "abs_url": "https://arxiv.org/abs/2612.16219",
+      "source_category": "cs.CV",
+      "title": "LTD3: Long-Tailed Dataset Distillation with Diverse Experts",
+      "authors": [
+        "Junseok Kim",
+        "Chanyoung Ko",
+        "Jae Won Cho"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16217",
+      "abs_url": "https://arxiv.org/abs/2612.16217",
+      "source_category": "cs.CV",
+      "title": "Uncertainty as an Underconstrained Axis in Lossy Compression",
+      "authors": [
+        "Enzo Tartaglione"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.IT",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16212",
+      "abs_url": "https://arxiv.org/abs/2612.16212",
+      "source_category": "cs.CV",
+      "title": "IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets",
+      "authors": [
+        "Yimin Fu",
+        "Songbo Wang",
+        "Baicheng Pan",
+        "Shangke Ouyang",
+        "Zhunga Liu",
+        "Michael K. Ng"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16211",
+      "abs_url": "https://arxiv.org/abs/2612.16211",
+      "source_category": "cs.CV",
+      "title": "FlyRouter: Measured Fly Motion Circuits as Routing Priors for Video Object Detection",
+      "authors": [
+        "Abhineet Kumar Pandey",
+        "Ming-Ching Chang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16209",
+      "abs_url": "https://arxiv.org/abs/2612.16209",
+      "source_category": "cs.CV",
+      "title": "Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting",
+      "authors": [
+        "Kyumin Kim",
+        "Dohae Lee",
+        "Hanul Baek",
+        "Minseok Lee",
+        "Ho Jung Lee",
+        "Hayeon Kim",
+        "In-Kwon Lee"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16199",
+      "abs_url": "https://arxiv.org/abs/2612.16199",
+      "source_category": "cs.CV",
+      "title": "Do Motion Representations Actually Capture Motion?",
+      "authors": [
+        "Rajeev Goel",
+        "Utkarsh Nath",
+        "Utkrisht Nath",
+        "Shrinu Kushagra",
+        "Pavan K. Turaga",
+        "Tejaswi Gowda"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16177",
+      "abs_url": "https://arxiv.org/abs/2612.16177",
+      "source_category": "cs.CV",
+      "title": "Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance",
+      "authors": [
+        "Edoardo Fazzari",
+        "Nicola Messina",
+        "Alberto Vignola",
+        "Luca Morgantini",
+        "Fabrizio Falchi",
+        "Simone Crivellaro",
+        "Cesare Stefanini"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.IR"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16174",
+      "abs_url": "https://arxiv.org/abs/2612.16174",
+      "source_category": "cs.CV",
+      "title": "Seeing but Not Speaking: Most Token-Mass Interference in Budget-Bounded Video Question Answering Is a Decoding Artifact",
+      "authors": [
+        "Aman Verma",
+        "Anupam Rawat"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16161",
+      "abs_url": "https://arxiv.org/abs/2612.16161",
+      "source_category": "cs.CV",
+      "title": "SCALE3D: An Indoor Real-world Scene Dataset and Benchmark Beyond Room-scale",
+      "authors": [
+        "Yiming Hao",
+        "Jiewen Xiao",
+        "Jinjian Zhao",
+        "Huanmin Huang",
+        "Yaozhao Gu",
+        "Yuancheng Zhou",
+        "Xiaoguang Han",
+        "Kun Zhou"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16158",
+      "abs_url": "https://arxiv.org/abs/2612.16158",
+      "source_category": "cs.CV",
+      "title": "AutoMind-DCAD: Precise Geometric Question Answering on Engineering Drawings with DXF-Native Geometric Understanding",
+      "authors": [
+        "Shuiqing Liu",
+        "Ying Jiang",
+        "Yang Yang",
+        "Yuming Li",
+        "Jicheng Zhao",
+        "Fei Wang",
+        "Shunyu Gou",
+        "Changwang Zhang",
+        "Hanling Yi",
+        "Chuang Dai"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16148",
+      "abs_url": "https://arxiv.org/abs/2612.16148",
+      "source_category": "cs.CV",
+      "title": "Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding",
+      "authors": [
+        "Jingfeng Gou",
+        "Zhengyuan Cao",
+        "Chengrui Lu",
+        "Jisheng Dang",
+        "Bimei Wang",
+        "Hong Peng",
+        "Jingwen Zhao",
+        "Bin Hu",
+        "Qi Tian",
+        "Tat-Seng Chua"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16144",
+      "abs_url": "https://arxiv.org/abs/2612.16144",
+      "source_category": "cs.CV",
+      "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+      "authors": [
+        "Yijiang Liu",
+        "Jie Fan",
+        "Takehiko Nagakura"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16139",
+      "abs_url": "https://arxiv.org/abs/2612.16139",
+      "source_category": "cs.CV",
+      "title": "MirR3R: Enabling Mirror Reflection Understanding in Feed-Forward 3D Reconstruction",
+      "authors": [
+        "Sk. Sabit Bin Mosaddek",
+        "Jai Nilesh Vasi",
+        "Akshat Dave"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16135",
+      "abs_url": "https://arxiv.org/abs/2612.16135",
+      "source_category": "cs.CV",
+      "title": "AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model",
+      "authors": [
+        "Sichen Zhu",
+        "Leslie Famularo",
+        "Andrea Fanelli"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16118",
+      "abs_url": "https://arxiv.org/abs/2612.16118",
+      "source_category": "cs.CV",
+      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+      "authors": [
+        "Zhongxiang Xie",
+        "Shuangxi Miao",
+        "Pinzhou Guan",
+        "Yelu Zeng",
+        "Wei Su",
+        "Jianxi Huang",
+        "Pedram Ghamisi",
+        "Jón Atli Benediktsson",
+        "Jing Yao"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16112",
+      "abs_url": "https://arxiv.org/abs/2612.16112",
+      "source_category": "cs.CV",
+      "title": "BRAVER: Animating RGB References into Reusable RGBA Videos",
+      "authors": [
+        "Mingwei Li",
+        "Shuning Chang",
+        "Yi Yang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16110",
+      "abs_url": "https://arxiv.org/abs/2612.16110",
+      "source_category": "cs.CV",
+      "title": "Unknown Sources, Known Ancestors: Benchmarking Hierarchical Open-Set Synthetic Image Source Attribution",
+      "authors": [
+        "Meiling Li",
+        "Pietro Bongini",
+        "Kai Zeng",
+        "Zhenxing Qian",
+        "Xinpeng Zhang",
+        "Benedetta Tondi",
+        "Mauro Barni"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16106",
+      "abs_url": "https://arxiv.org/abs/2612.16106",
+      "source_category": "cs.CV",
+      "title": "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection",
+      "authors": [
+        "Peiran Peng",
+        "Zhenghao Hu",
+        "Shiqi Huang",
+        "Haolin Song",
+        "Runqin Xu",
+        "Pin Lv"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16102",
+      "abs_url": "https://arxiv.org/abs/2612.16102",
+      "source_category": "cs.CV",
+      "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
+      "authors": [
+        "Juhyung Ha",
+        "Yu Wang",
+        "Frangil M Ramirez",
+        "David J Crandall"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16092",
+      "abs_url": "https://arxiv.org/abs/2612.16092",
+      "source_category": "cs.CV",
+      "title": "MSK-CRAFT: Benchmarking Tool-Using Agents for Structured Musculoskeletal Radiograph Assessment",
+      "authors": [
+        "Songxiao Yang",
+        "Pengyu Dai",
+        "Haolin Wang",
+        "Junmu Peng",
+        "Jian Song",
+        "Hongruixuan Chen",
+        "Shinya Takamaeda-Yamazaki",
+        "Yafei Ou"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16083",
+      "abs_url": "https://arxiv.org/abs/2612.16083",
+      "source_category": "cs.CV",
+      "title": "ShotFix: Agentic Tree Search for Multi-Shot Video Generation",
+      "authors": [
+        "Hyomin Kim",
+        "Seohwan Yun",
+        "Ye Rin Kim",
+        "Donghwan Chi",
+        "Yongjin Kim",
+        "Doyup Lee",
+        "Sungwoong Kim"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16076",
+      "abs_url": "https://arxiv.org/abs/2612.16076",
+      "source_category": "cs.CV",
+      "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "authors": [
+        "Yeyao Tao",
+        "Liaoyaqi Wang",
+        "Elias Stengel-Eskin",
+        "Hong Xu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16073",
+      "abs_url": "https://arxiv.org/abs/2612.16073",
+      "source_category": "cs.CV",
+      "title": "VISTA: Variance-Stabilized Test-Time Adaptation for Real-World Raw Image Denoising",
+      "authors": [
+        "Mila Xu",
+        "Xiaotong Luo",
+        "Yuan Gao",
+        "Xin Jin",
+        "Wenjun Zeng"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "eess.IV",
+        "eess.SP"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16058",
+      "abs_url": "https://arxiv.org/abs/2612.16058",
+      "source_category": "cs.CV",
+      "title": "Point or Abstain: A Benchmark and Training-Free Method for Part Grounding with LVLMs",
+      "authors": [
+        "Yelin Heo",
+        "Jin Hyun Kim",
+        "Sungeun Hong",
+        "Daekyum Kim"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16052",
+      "abs_url": "https://arxiv.org/abs/2612.16052",
+      "source_category": "cs.CV",
+      "title": "ReSwap: Do Image Editing Judges Match Changes to the Request?",
+      "authors": [
+        "Sihyun Kim",
+        "Sanghyun Jo",
+        "Kyungsu Kim"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16033",
+      "abs_url": "https://arxiv.org/abs/2612.16033",
+      "source_category": "cs.CV",
+      "title": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
+      "authors": [
+        "Chenxu Zhang",
+        "Yirui Yuan",
+        "Chenyang Zheng",
+        "Wolin Liang",
+        "Chen Li",
+        "Zhanpeng Jin",
+        "Yang Gao"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16032",
+      "abs_url": "https://arxiv.org/abs/2612.16032",
+      "source_category": "cs.CV",
+      "title": "CultureSim: Diverse Cultural Visual Generation via Perspective Simulation",
+      "authors": [
+        "Tianci Wu",
+        "Xiaolin Chen",
+        "Jinxin Guo",
+        "Han Liu",
+        "Yinwei Wei",
+        "Huaiwen Zhang",
+        "Mong-Li Lee",
+        "Wynne Hsu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16016",
+      "abs_url": "https://arxiv.org/abs/2612.16016",
+      "source_category": "cs.CV",
+      "title": "CMRC: Consistent Multi-level Representation Calibration for Cross-Domain Zero-Shot Anomaly Detection",
+      "authors": [
+        "Hangxu Fang",
+        "Gui Wang",
+        "Jinjian Wu",
+        "Liyan An",
+        "Wanglong Lu",
+        "Hanli Zhao"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15996",
+      "abs_url": "https://arxiv.org/abs/2612.15996",
+      "source_category": "cs.CV",
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "authors": [
+        "Sohyun An",
+        "Jieyu Lin",
+        "Anxhelo Diko",
+        "Ziyun Li",
+        "Vikas Natesh",
+        "Gianmarco Ottavi",
+        "Ennio Salemi",
+        "Cho-Jui Hsieh",
+        "Yuchen Cui",
+        "Chiao Liu",
+        "Barbara De Salvo",
+        "Stefano Ambrogio"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15991",
+      "abs_url": "https://arxiv.org/abs/2612.15991",
+      "source_category": "cs.CV",
+      "title": "Looking Outside the Box: Leveraging Context for Generative Super-Resolution",
+      "authors": [
+        "Asvin Kumar Venkataramanan",
+        "Abhiram Gnanasambandam",
+        "Abhinau K. Venkataramanan",
+        "Seok-Jun Lee",
+        "Hamid Rahim Sheikh"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "eess.IV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15988",
+      "abs_url": "https://arxiv.org/abs/2612.15988",
+      "source_category": "cs.CV",
+      "title": "STAVL-MR: Statement Verification Pretraining for Brain MRI Vision-Language Models",
+      "authors": [
+        "Hannah Yun",
+        "Hyunwoong Kim",
+        "Taejin Jeong",
+        "Junhyun Park",
+        "Mingyeong Jeon",
+        "Seongeun Lee",
+        "Jonggwon Park"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15965",
+      "abs_url": "https://arxiv.org/abs/2612.15965",
+      "source_category": "cs.CV",
+      "title": "Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models",
+      "authors": [
+        "Zhengqing Wang",
+        "Samuel Li",
+        "Pujith Kachana",
+        "Jiahui Huang",
+        "Fuyang Zhang",
+        "Jiezhi Yang",
+        "Daniel Rebain",
+        "Prajwal Chidananda",
+        "Saurabh Nair",
+        "Matthew Brown",
+        "Yasutaka Furukawa"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15958",
+      "abs_url": "https://arxiv.org/abs/2612.15958",
+      "source_category": "cs.CV",
+      "title": "AnchorPoser: Real-Time Avatar Video from Noisy Wearables via Physics-Grounded Denoising and Room-Anchored Pose",
+      "authors": [
+        "Tarik Reza Toha",
+        "Gengwei Zhang",
+        "Zhenyu Wang",
+        "Tianlong Chen",
+        "Shahriar Nirjon"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.HC"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15952",
+      "abs_url": "https://arxiv.org/abs/2612.15952",
+      "source_category": "cs.CV",
+      "title": "RF-Keypoint: Continuous Density for Efficient Pose Estimation",
+      "authors": [
+        "Isaac Robinson",
+        "Sergii Bondariev",
+        "Jiří Borovec"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15949",
+      "abs_url": "https://arxiv.org/abs/2612.15949",
+      "source_category": "cs.CV",
+      "title": "FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis",
+      "authors": [
+        "Khang Nguyen Quoc",
+        "Trang V. Nguyen",
+        "Luyl-Da Quach",
+        "David Harwath",
+        "Phuong D. Dao"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15938",
+      "abs_url": "https://arxiv.org/abs/2612.15938",
+      "source_category": "cs.CV",
+      "title": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
+      "authors": [
+        "Drew Linsley",
+        "Grégoire Dhimoïla",
+        "Alekh Karkada Ashok",
+        "Brian Kim",
+        "Thomas Serre"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.NE"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15910",
+      "abs_url": "https://arxiv.org/abs/2612.15910",
+      "source_category": "cs.CV",
+      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+      "authors": [
+        "Mingrui Zhao",
+        "Pengkai Zhu",
+        "Sunil Hadap",
+        "Seungbae Bang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15909",
+      "abs_url": "https://arxiv.org/abs/2612.15909",
+      "source_category": "cs.CV",
+      "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+      "authors": [
+        "Youngjoon Jeong",
+        "Hyunwoo Ryu",
+        "Jinwoo Kim",
+        "Thomas W. Mitchel",
+        "Floor Eijkelboom",
+        "Gihoon Kim",
+        "Takeru Miyato",
+        "Vincent Sitzmann",
+        "Taesup Kim"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15883",
+      "abs_url": "https://arxiv.org/abs/2612.15883",
+      "source_category": "cs.CV",
+      "title": "LENS: Too Much of Hidden ''Smoothness\" in AI-Generated Videos",
+      "authors": [
+        "Jianchong Chen",
+        "Debottam Dutta",
+        "Xinzhuo Li",
+        "Yongwei Wang",
+        "Yaqi Xie",
+        "Romit Roy Choudhury"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15866",
+      "abs_url": "https://arxiv.org/abs/2612.15866",
+      "source_category": "cs.CV",
+      "title": "SPINventory: A Dataset for Subpart Instance Segmentation",
+      "authors": [
+        "Zhuoheng Li",
+        "Danna Gurari"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15805",
+      "abs_url": "https://arxiv.org/abs/2612.15805",
+      "source_category": "cs.CV",
+      "title": "UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting",
+      "authors": [
+        "Harish N Sathishchandra",
+        "Liyan Chen",
+        "Philippos Mordohai"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15791",
+      "abs_url": "https://arxiv.org/abs/2612.15791",
+      "source_category": "cs.CV",
+      "title": "EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation",
+      "authors": [
+        "Bikram Boote",
+        "Ozgur Kara",
+        "Junho Kim",
+        "James M Rehg"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15779",
+      "abs_url": "https://arxiv.org/abs/2612.15779",
+      "source_category": "cs.CV",
+      "title": "DynaSlice: Multi-Class 4D Neural SDF Reconstruction from Dynamic Cross Sections",
+      "authors": [
+        "Thomas Walker",
+        "Jõao Paulo Lima",
+        "Diana Aldana",
+        "Oisín Nolan",
+        "Salvatore Esposito",
+        "Tiago Novello"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15776",
+      "abs_url": "https://arxiv.org/abs/2612.15776",
+      "source_category": "cs.CV",
+      "title": "Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering",
+      "authors": [
+        "Abrar Zahin Raihan",
+        "Aurchi Chowdhury",
+        "Nazia Tasnim"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15768",
+      "abs_url": "https://arxiv.org/abs/2612.15768",
+      "source_category": "cs.CV",
+      "title": "MatQuant: A Benchmark and Coding Harness for Quantitative Figure Reading in Materials Science",
+      "authors": [
+        "Zhengding Hu",
+        "Chenyi Wang",
+        "Laisi Chen",
+        "Jinyu Liu",
+        "Kuntal Talit",
+        "Samah Mustafa Alawfi",
+        "Haseeb Ahmad",
+        "Tharushi N K E Ekanayake Mudiyanselage",
+        "Zhengyi Bian",
+        "Aaditya Jagtap",
+        "Kian Parikh",
+        "Zhen Wang",
+        "Elizabeth A. Nowadnick",
+        "Luis A Jauregui",
+        "Archana Raja",
+        "Yufei Ding"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15751",
+      "abs_url": "https://arxiv.org/abs/2612.15751",
+      "source_category": "cs.CV",
+      "title": "Multi-Level Drift Consolidation for Prompt-Based Domain-Incremental Recognition",
+      "authors": [
+        "Yu Ji",
+        "Ruihan Liu",
+        "Xueyi Zhang",
+        "Siqi Cai",
+        "Hongli Chang",
+        "Jinlin Guo",
+        "Jinping Sui",
+        "Jincai Huang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15742",
+      "abs_url": "https://arxiv.org/abs/2612.15742",
+      "source_category": "cs.CV",
+      "title": "The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery",
+      "authors": [
+        "Yilun Ai",
+        "Xinxiang Chen",
+        "Chengkang Li",
+        "Tao Zhu",
+        "Haoran Liu",
+        "Ruizhong Liu",
+        "Tingzhang Luo"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15740",
+      "abs_url": "https://arxiv.org/abs/2612.15740",
+      "source_category": "cs.CV",
+      "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation",
+      "authors": [
+        "Bowen Lin",
+        "Zhenghui Guo",
+        "Fanjiang Ye",
+        "Boyuan Zhang",
+        "Sheng Di",
+        "Chengming Zhang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15711",
+      "abs_url": "https://arxiv.org/abs/2612.15711",
+      "source_category": "cs.CV",
+      "title": "ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition",
+      "authors": [
+        "Armin Danesh Pazho",
+        "Ghazal Alinezhad Noghre",
+        "Shanle Yao",
+        "Babak Rahimi Ardabili",
+        "Dominick Reilly",
+        "Srijan Das",
+        "Hamed Tabkhi"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15692",
+      "abs_url": "https://arxiv.org/abs/2612.15692",
+      "source_category": "cs.CV",
+      "title": "Deciding Sets and Exact Tests for Comparing Long-Video Frame Selectors",
+      "authors": [
+        "Hasan Yazar",
+        "Mehmet Tuncel",
+        "Hasan Kurban"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15686",
+      "abs_url": "https://arxiv.org/abs/2612.15686",
+      "source_category": "cs.CV",
+      "title": "Knowledge-Guided Geometric Adaptation of Vision-Language Models",
+      "authors": [
+        "Akash Rao",
+        "Sathyanarayanan N. Aakur"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15683",
+      "abs_url": "https://arxiv.org/abs/2612.15683",
+      "source_category": "cs.CV",
+      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "authors": [
+        "Daniel Zou",
+        "Shalin Jain",
+        "Xianghui Xie",
+        "Ziqiang Huang",
+        "Hang Qiu",
+        "Umar Iqbal",
+        "Jiefeng Li",
+        "Jingrui Yu",
+        "Aleksandr Efitorov",
+        "Xinghao Zhu",
+        "Huihua Zhao",
+        "Jan Kautz",
+        "Yan Chang",
+        "Soha Pouya",
+        "Stan Birchfield",
+        "Hesam Rabeti",
+        "Bowen Wen"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.GR",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15574",
+      "abs_url": "https://arxiv.org/abs/2612.15574",
+      "source_category": "cs.CV",
+      "title": "A Reproducible Multi-Camera Framework for Synchronized Video Acquisition, Calibration, 3D Human Pose Reconstruction, and Markerless Gait Analysis",
+      "authors": [
+        "Sergio Mejia-Romero",
+        "Joseph Paul Nemargut"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "eess.IV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15501",
+      "abs_url": "https://arxiv.org/abs/2612.15501",
+      "source_category": "cs.CV",
+      "title": "PRISM: Toward Simple, Robust, and Efficient Any-to-Any Multimodal Object Re-Identification",
+      "authors": [
+        "Chengbo Huang",
+        "Jun-Jie Huang",
+        "Tianrui Liu",
+        "Jianxin Si",
+        "Yinuo Liu",
+        "Xingchen Hu",
+        "Yuanxi Peng",
+        "Xinwang Liu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "eess.IV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17289",
+      "abs_url": "https://arxiv.org/abs/2612.17289",
+      "source_category": "cs.CV",
+      "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+      "authors": [
+        "Navve Wasserman",
+        "Colin Conwell"
+      ],
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "subject_categories": [
+        "cs.CV",
+        "q-bio.NC"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17231",
+      "abs_url": "https://arxiv.org/abs/2612.17231",
+      "source_category": "cs.CV",
+      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+      "authors": [
+        "Akshat Pandey",
+        "Aryan Jain",
+        "Sarwari Mallela",
+        "Mohith Kotiya"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.MA"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17163",
+      "abs_url": "https://arxiv.org/abs/2612.17163",
+      "source_category": "cs.CV",
+      "title": "TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events",
+      "authors": [
+        "Zijian Wu",
+        "Mazeyu Ji",
+        "Yuelei Li",
+        "Xinglei Yu",
+        "Qiming Qiu",
+        "Zhongyuan Bao",
+        "Shengzhe Gan",
+        "Haowen Gong",
+        "Xun Cao",
+        "Hao Zhu",
+        "Fangneng Zhan"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17160",
+      "abs_url": "https://arxiv.org/abs/2612.17160",
+      "source_category": "cs.CV",
+      "title": "An amodal code for occluded objects emerges in primate visual cortex",
+      "authors": [
+        "Wenxuan Guo",
+        "Matthew Ainsworth",
+        "Tim C. Kietzmann",
+        "Marieke Mur",
+        "Heiko H. Schütt",
+        "Fan L. Cheng",
+        "Mark J. Buckley",
+        "John Duncan",
+        "Andrew H. Bell",
+        "Nikolaus Kriegeskorte"
+      ],
+      "primary_subject": "Neurons and Cognition (q-bio.NC)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.NE",
+        "q-bio.NC"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.17132",
+      "abs_url": "https://arxiv.org/abs/2612.17132",
+      "source_category": "cs.CV",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "authors": [
+        "Kangye Ji",
+        "Lei Bai",
+        "Huanan Liu",
+        "Ye Li",
+        "Hanyun Cui",
+        "Liuyang Song",
+        "Chenglei Wu",
+        "Hongbo Zhang",
+        "Yuan Meng",
+        "Zhi Wang"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16912",
+      "abs_url": "https://arxiv.org/abs/2612.16912",
+      "source_category": "cs.CV",
+      "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
+      "authors": [
+        "Jinhe Tang",
+        "Yuhao Wei",
+        "Ruixiao Dai",
+        "Yanan Zhou",
+        "Weiming Zhi"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16904",
+      "abs_url": "https://arxiv.org/abs/2612.16904",
+      "source_category": "cs.CV",
+      "title": "Simulator-Based Machine Learning for Picking Up and Manipulating Tangled Wires",
+      "authors": [
+        "Masataka Goto",
+        "Thanisorn Oon pitipongsa",
+        "Nima Asgharbeygi",
+        "Jad Tarifi"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16897",
+      "abs_url": "https://arxiv.org/abs/2612.16897",
+      "source_category": "cs.CV",
+      "title": "WarpVox: Observation-Guided Deformable Voxel Maps for Efficient TSDF Correction after Loop Closure",
+      "authors": [
+        "Jixian Tang",
+        "Boyang Sun",
+        "Marc Pollefeys",
+        "Daniel Barath"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16824",
+      "abs_url": "https://arxiv.org/abs/2612.16824",
+      "source_category": "cs.CV",
+      "title": "When Gradient Agreement Misleads: Cross-Domain Transfer for Parameter-Efficient Adaptation of Grounding DINO",
+      "authors": [
+        "Iliya Jafarizadeh",
+        "Amir Mahdi Sajjadi",
+        "Sayeh Mirzaei"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16783",
+      "abs_url": "https://arxiv.org/abs/2612.16783",
+      "source_category": "cs.CV",
+      "title": "CARE-OPD: CAlibrated Reward Extrapolation for Multi-Teacher On-Policy Distillation of Flow-Matching Models",
+      "authors": [
+        "Tiankuo Hou",
+        "Zhong Fan",
+        "Ronghui Mu",
+        "Xiaoyang Wang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16579",
+      "abs_url": "https://arxiv.org/abs/2612.16579",
+      "source_category": "cs.CV",
+      "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+      "authors": [
+        "Wolin Liang",
+        "Yirui Yuan",
+        "Chenxu Zhang",
+        "Zhoutou Liu",
+        "Yang Gao",
+        "Zhanpeng Jin"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16436",
+      "abs_url": "https://arxiv.org/abs/2612.16436",
+      "source_category": "cs.CV",
+      "title": "ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping",
+      "authors": [
+        "Shayan Ahmadi",
+        "Amir Arsalan Nematollahi",
+        "Mehdi Tale Masouleh",
+        "Ahmad Kalhor"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16337",
+      "abs_url": "https://arxiv.org/abs/2612.16337",
+      "source_category": "cs.CV",
+      "title": "ADAPT: Aggregate, Defer, and Align for Reliable Phenotype Screening under Treatment and Experiment Shift",
+      "authors": [
+        "Junsu Lim",
+        "Kyeonghun Kim",
+        "Jieun Lee",
+        "Sewon Park",
+        "Youngung Han",
+        "Eunseob Choi",
+        "Ken Ying-Kai Liao",
+        "Hyuk-Jae Lee",
+        "Nam-Joon Kim"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16334",
+      "abs_url": "https://arxiv.org/abs/2612.16334",
+      "source_category": "cs.CV",
+      "title": "STARFlow Policy: Learning Robot Actions with Normalizing Flows",
+      "authors": [
+        "Ruichen Deng",
+        "Mutian Tong",
+        "Qinyu Zhao",
+        "Wanxi Dong",
+        "Yong-Hyun Park",
+        "Liang Zheng",
+        "Lingjie Liu",
+        "Jiatao Gu"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16278",
+      "abs_url": "https://arxiv.org/abs/2612.16278",
+      "source_category": "cs.CV",
+      "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+      "authors": [
+        "Boxiang Wang",
+        "Huizhi Chen",
+        "Zhiquan Wang",
+        "Zhaolin Yuan",
+        "Chao Yao"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16189",
+      "abs_url": "https://arxiv.org/abs/2612.16189",
+      "source_category": "cs.CV",
+      "title": "EPIC: Robust Self-Intersection Handling via Early Prevention in Neural Cloth Simulation",
+      "authors": [
+        "Sinan Wang",
+        "Zhouyingcheng Liao",
+        "Jinjin He",
+        "Yuchen Sun",
+        "Duowen Chen",
+        "Jihun Yu",
+        "Taku Komura",
+        "Bo Zhu"
+      ],
+      "primary_subject": "Graphics (cs.GR)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.16143",
+      "abs_url": "https://arxiv.org/abs/2612.16143",
+      "source_category": "cs.CV",
+      "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+      "authors": [
+        "Hyeonbeom Choi",
+        "Daechul Ahn",
+        "Taewook Kang",
+        "Jonghyun Choi"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15943",
+      "abs_url": "https://arxiv.org/abs/2612.15943",
+      "source_category": "cs.CV",
+      "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+      "authors": [
+        "Amirhossein Abaskohi",
+        "Yuhang He",
+        "Neel Joshi",
+        "Peter West",
+        "Giuseppe Carenini",
+        "Vibhav Vineet"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15587",
+      "abs_url": "https://arxiv.org/abs/2612.15587",
+      "source_category": "cs.CV",
+      "title": "Quantitative neuropathologic lesion measures enable identification of subgroups with frontal- or occipital-biased neurofibrillary tangle distributions and candidate genetic modifiers in Alzheimer's disease",
+      "authors": [
+        "Lakmali Nadeesha Kumari Rathukohe Mudiyanselage",
+        "Jiangyue Zhu",
+        "Yuriko Katsumata",
+        "David W. Fardo",
+        "Ryan K. Shahidehpour",
+        "Sen-Ching S. Cheung",
+        "Peter T. Nelson"
+      ],
+      "primary_subject": "Populations and Evolution (q-bio.PE)",
+      "subject_categories": [
+        "cs.CV",
+        "q-bio.NC",
+        "q-bio.PE"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15572",
+      "abs_url": "https://arxiv.org/abs/2612.15572",
+      "source_category": "cs.CV",
+      "title": "DSTFT: A Dual-Stream Time-Frequency Transformer for EEG-Based Alzheimer's and Frontotemporal Dementia Detection",
+      "authors": [
+        "Narendra Natha Mishra",
+        "Yashwant Gutulla",
+        "Gourav Siddhad"
+      ],
+      "primary_subject": "Signal Processing (eess.SP)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "eess.SP"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15560",
+      "abs_url": "https://arxiv.org/abs/2612.15560",
+      "source_category": "cs.CV",
+      "title": "Evaluating the Impact of Gender on Facial Expression Recognition",
+      "authors": [
+        "Abdul-Qadir Mohammed",
+        "Mustafa Atay"
+      ],
+      "primary_subject": "Computers and Society (cs.CY)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.CY",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-11"
+    },
+    {
+      "paper_id": "2612.15512",
+      "abs_url": "https://arxiv.org/abs/2612.15512",
+      "source_category": "cs.CV",
+      "title": "Caught on Camera: Toward Evaluating and Defending On-screen Deepfakes With Mobile and Wearable Camera Devices",
+      "authors": [
+        "Shuhao Zhang",
+        "Pai Zheng",
+        "Yuanzhe Yang",
+        "Qinhong Jiang",
+        "Yan Long"
+      ],
+      "primary_subject": "Computers and Society (cs.CY)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.CY"
+      ],
+      "announcement_date": "2026-12-11"
+    }
+  ]
+}
