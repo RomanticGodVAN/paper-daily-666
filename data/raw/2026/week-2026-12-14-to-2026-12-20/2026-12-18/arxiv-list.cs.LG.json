@@ -1,0 +1,5422 @@
+{
+  "source": "arxiv_list_pastweek_html",
+  "category": "cs.LG",
+  "announcement_date": "2026-12-18",
+  "fetched_at": "2026-12-18T06:40:33Z",
+  "count": 295,
+  "entries": [
+    {
+      "paper_id": "2612.29437",
+      "abs_url": "https://arxiv.org/abs/2612.29437",
+      "source_category": "cs.LG",
+      "title": "Joint Discrete Diffusion",
+      "authors": [
+        "Andreas Bjerregaard",
+        "Ole Winther"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29416",
+      "abs_url": "https://arxiv.org/abs/2612.29416",
+      "source_category": "cs.LG",
+      "title": "Executable annotations of SAE features",
+      "authors": [
+        "Aditya N. Singh"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29397",
+      "abs_url": "https://arxiv.org/abs/2612.29397",
+      "source_category": "cs.LG",
+      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+      "authors": [
+        "Fanzhe Yan",
+        "An Wang",
+        "Hankun Dai",
+        "Ming Hu",
+        "Jiaqi Yu",
+        "Xuanyu Zheng",
+        "Kaiyu Jiang",
+        "Bin Wen",
+        "Lin Wang",
+        "Chengru Song"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29390",
+      "abs_url": "https://arxiv.org/abs/2612.29390",
+      "source_category": "cs.LG",
+      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+      "authors": [
+        "Akshat Valse",
+        "Mahdi Samani",
+        "Ali Jannesari"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.DC",
+        "cs.LG",
+        "cs.PF"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29385",
+      "abs_url": "https://arxiv.org/abs/2612.29385",
+      "source_category": "cs.LG",
+      "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+      "authors": [
+        "Puyu Wang",
+        "Marcio Monteiro",
+        "Dennis Wagner",
+        "Junyu Zhou",
+        "Boris Ndjia Njike",
+        "Sophie Fellenz",
+        "Marius Kloft"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29360",
+      "abs_url": "https://arxiv.org/abs/2612.29360",
+      "source_category": "cs.LG",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+      "authors": [
+        "Geewook Kim",
+        "Sangdoo Yun"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29341",
+      "abs_url": "https://arxiv.org/abs/2612.29341",
+      "source_category": "cs.LG",
+      "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+      "authors": [
+        "Adam Karvonen",
+        "Johannes Treutlein",
+        "Jan Betley",
+        "Jorio Cocola",
+        "Owain Evans"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29311",
+      "abs_url": "https://arxiv.org/abs/2612.29311",
+      "source_category": "cs.LG",
+      "title": "ReAdam: Reformulating Adam for Low-bit Quantization",
+      "authors": [
+        "Darshan Prabhu",
+        "Dan Jurafsky",
+        "Preethi Jyothi"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29300",
+      "abs_url": "https://arxiv.org/abs/2612.29300",
+      "source_category": "cs.LG",
+      "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+      "authors": [
+        "Adilet Metinov"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29214",
+      "abs_url": "https://arxiv.org/abs/2612.29214",
+      "source_category": "cs.LG",
+      "title": "Logical Distillation of Transformer Encoders",
+      "authors": [
+        "Matteo Forasassi",
+        "Thomas Gärtner",
+        "Thomas Lukasiewicz",
+        "Sagar Malhotra"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29209",
+      "abs_url": "https://arxiv.org/abs/2612.29209",
+      "source_category": "cs.LG",
+      "title": "Attention Regulates Resolution, Not Sharpness: A Diffraction Limit for the Softmax Scale",
+      "authors": [
+        "Meiying Xue",
+        "Yu Wang",
+        "Bing Zhou"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29203",
+      "abs_url": "https://arxiv.org/abs/2612.29203",
+      "source_category": "cs.LG",
+      "title": "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets",
+      "authors": [
+        "Alexis Fox",
+        "David Alvarez-Melis"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29196",
+      "abs_url": "https://arxiv.org/abs/2612.29196",
+      "source_category": "cs.LG",
+      "title": "EpiSTAGE-Net: An Epidemic Spatial-Temporal Age-Aware Graph Network for Direct Multi-Horizon Forecasting",
+      "authors": [
+        "Samra Sana"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29176",
+      "abs_url": "https://arxiv.org/abs/2612.29176",
+      "source_category": "cs.LG",
+      "title": "RoPlay: Scaling Imitation Learning Creates Human-Like Agents in Multiplayer 3D Environments",
+      "authors": [
+        "David Durst",
+        "Yuguang Yue",
+        "Alex Ustimenko",
+        "Thomas Lane",
+        "Bo Deng",
+        "John Wu",
+        "Daniel Zhang",
+        "Anson Chen",
+        "Dian Jia",
+        "Kevin Logan",
+        "Janet Yu Jin",
+        "Yongzhen Qiu",
+        "Patrick Liu",
+        "Ziyu Guo",
+        "Chris Green",
+        "Karl Rehm",
+        "Yunze Zeng",
+        "Nameer Hirschkind",
+        "Anphu Dong",
+        "David O'Sullivan",
+        "Qi Wu",
+        "Jack Boever",
+        "Jesse Delan",
+        "Xiao Yu",
+        "Kyle Spence",
+        "Wenzhe Shi"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29156",
+      "abs_url": "https://arxiv.org/abs/2612.29156",
+      "source_category": "cs.LG",
+      "title": "Gated Delta Hyper-Connections: Separating Residual Mixing from State Retention",
+      "authors": [
+        "Junyuan Shang",
+        "Zhuangfei Hu",
+        "Yehan Yang",
+        "Yinqi Yang",
+        "Shuohuan Wang",
+        "Dianhai Yu",
+        "Yongqi Zhang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29153",
+      "abs_url": "https://arxiv.org/abs/2612.29153",
+      "source_category": "cs.LG",
+      "title": "Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion",
+      "authors": [
+        "Nazanin Ahmadi Daryakenari",
+        "George Em Karniadakis"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.NE"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29138",
+      "abs_url": "https://arxiv.org/abs/2612.29138",
+      "source_category": "cs.LG",
+      "title": "MirageBench: When Does Lagged Causal Discovery Survive Latent Confounding?",
+      "authors": [
+        "Yutong Xia",
+        "See-Kiong Ng",
+        "Roger Zimmermann"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29133",
+      "abs_url": "https://arxiv.org/abs/2612.29133",
+      "source_category": "cs.LG",
+      "title": "Iditarod: What Makes a Good Distributed Trace Representation?",
+      "authors": [
+        "Hugo Miccinilli",
+        "Ben Cohen",
+        "Ameet Talwalkar",
+        "Othmane Abou-Amal",
+        "David Asker",
+        "Wassila Ouerdane",
+        "Mikhail Khodak"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29083",
+      "abs_url": "https://arxiv.org/abs/2612.29083",
+      "source_category": "cs.LG",
+      "title": "Transfer Learning of a Neural Ship Hydrodynamics Surrogate across Vessel Families",
+      "authors": [
+        "Kirsten Odendaal",
+        "George Drakoulas"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CE",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29065",
+      "abs_url": "https://arxiv.org/abs/2612.29065",
+      "source_category": "cs.LG",
+      "title": "Stability of deep test-time-training memories: divergence and silent collapse",
+      "authors": [
+        "Joseph Léger",
+        "Amaury Planquart",
+        "Lai Xing Ng",
+        "Joo Hwee Lim",
+        "Christophe Jouffrais",
+        "Benoit R Cottereau",
+        "Qianli Xu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29033",
+      "abs_url": "https://arxiv.org/abs/2612.29033",
+      "source_category": "cs.LG",
+      "title": "HyperBeam: Codebook-based beamforming for NextG networks",
+      "authors": [
+        "Drake Lovelady",
+        "Zaid Aljerme",
+        "Benjamin Scott",
+        "Tajana Rosing",
+        "Flavio Ponzina"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29026",
+      "abs_url": "https://arxiv.org/abs/2612.29026",
+      "source_category": "cs.LG",
+      "title": "What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?",
+      "authors": [
+        "Chaofan Pan",
+        "Yonghao Li",
+        "Xin Yang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29011",
+      "abs_url": "https://arxiv.org/abs/2612.29011",
+      "source_category": "cs.LG",
+      "title": "MultiProjHD: Projection-Aligned Unsupervised HDC Ensembles for Efficient Edge Inference",
+      "authors": [
+        "Siddharth Sharma",
+        "Anya Wang",
+        "Tajana Rosing",
+        "Flavio Ponzina"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28975",
+      "abs_url": "https://arxiv.org/abs/2612.28975",
+      "source_category": "cs.LG",
+      "title": "Near-optimal PAC Learning for Low-rank MDPs",
+      "authors": [
+        "Ruiquan Huang",
+        "Jiawen Cheng"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28965",
+      "abs_url": "https://arxiv.org/abs/2612.28965",
+      "source_category": "cs.LG",
+      "title": "Faster, lighter, better: compressed earth observation foundation models",
+      "authors": [
+        "Mengting Ai",
+        "Alice L. Fan",
+        "Xinrui He",
+        "Xinyu He",
+        "Sirui Chen",
+        "Yikun Han",
+        "Maggie Zarekarizi",
+        "Kommy Weldemariam",
+        "Hanghang Tong",
+        "Jingrui He"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28957",
+      "abs_url": "https://arxiv.org/abs/2612.28957",
+      "source_category": "cs.LG",
+      "title": "Operationalizing a Geospatial Foundation Model: Principles, Framework, Readiness Profile, Failure Modes, and Future Directions",
+      "authors": [
+        "Rajat Shinde",
+        "Venkatesh Kolluru",
+        "Abdelhak Marouane",
+        "Caden Helbling",
+        "Deepak Shah",
+        "Othneil Drew",
+        "Slesa Adhikari",
+        "Iksha Gurung",
+        "Manil Maskey",
+        "Rahul Ramachandran"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28912",
+      "abs_url": "https://arxiv.org/abs/2612.28912",
+      "source_category": "cs.LG",
+      "title": "Forecasting a Gannon: Does a Time-Series Foundation Model Know a Superstorm When It Sees One?",
+      "authors": [
+        "Jayabrata Bhaduri"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28910",
+      "abs_url": "https://arxiv.org/abs/2612.28910",
+      "source_category": "cs.LG",
+      "title": "GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation",
+      "authors": [
+        "Seyed Mehdi Ayyoubzadeh",
+        "Yang Wang",
+        "Yuanhao Yu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28906",
+      "abs_url": "https://arxiv.org/abs/2612.28906",
+      "source_category": "cs.LG",
+      "title": "How Flexible Is Mixture-of-Experts Routing? Feasibility, Complexity, and Empirical Limits",
+      "authors": [
+        "Imad Buljic"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28898",
+      "abs_url": "https://arxiv.org/abs/2612.28898",
+      "source_category": "cs.LG",
+      "title": "Overcoming Replay in Online Continual Self-Supervised Learning via Multi-Patch Representations",
+      "authors": [
+        "Giacomo Cignoni",
+        "Andrea Cossu",
+        "Alexandra Gomez-Villa",
+        "Joost van de Weijer",
+        "Antonio Carta"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28895",
+      "abs_url": "https://arxiv.org/abs/2612.28895",
+      "source_category": "cs.LG",
+      "title": "Plan Globally, Act Locally: Adaptive Segment Forecasting for Long-Horizon Human Mobility",
+      "authors": [
+        "Yuxi Wang",
+        "Haoyu He",
+        "Yu Zheng",
+        "Guanghui Min",
+        "Chen Chen",
+        "Jundong Li",
+        "Jing Du",
+        "Qi R. Wang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28875",
+      "abs_url": "https://arxiv.org/abs/2612.28875",
+      "source_category": "cs.LG",
+      "title": "Decoding the Living Organism: A Deep Learning Digital Twin for Plant Stress Forecasting",
+      "authors": [
+        "Serge Kernbach",
+        "Andreas Kernbach",
+        "Alper Yaman"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28869",
+      "abs_url": "https://arxiv.org/abs/2612.28869",
+      "source_category": "cs.LG",
+      "title": "Learning Self-Explainable Edge Representations via Compositional Geometry",
+      "authors": [
+        "Christian Vestergaard Djurhuus",
+        "Konstantinos Tsirkas",
+        "Sune Lehmann",
+        "Nicholas A. Christakis",
+        "Nikolaos Nakis"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.SI"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28867",
+      "abs_url": "https://arxiv.org/abs/2612.28867",
+      "source_category": "cs.LG",
+      "title": "Aligning and Folding: What Networks Do Before They Learn",
+      "authors": [
+        "Jingchuan Xiao",
+        "Xinyi Sui",
+        "Cihan Ruan"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.NE"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28866",
+      "abs_url": "https://arxiv.org/abs/2612.28866",
+      "source_category": "cs.LG",
+      "title": "Approximation Theory for Transformers",
+      "authors": [
+        "Filippo de Feo"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "math.NA"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28864",
+      "abs_url": "https://arxiv.org/abs/2612.28864",
+      "source_category": "cs.LG",
+      "title": "APEX: Accuracy Projection from Verifier-Labeled Experience for Offline RLVR",
+      "authors": [
+        "Junbin Qiu",
+        "Yao Shu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28849",
+      "abs_url": "https://arxiv.org/abs/2612.28849",
+      "source_category": "cs.LG",
+      "title": "Decoupled in Time, Aligned in Space: Geometric Alignment for Temporally Heterogeneous Federated Continual Learning",
+      "authors": [
+        "Haoyuan Li",
+        "Zheng Wang",
+        "Mathias Funk",
+        "Sen Lin",
+        "Aaqib Saeed"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28848",
+      "abs_url": "https://arxiv.org/abs/2612.28848",
+      "source_category": "cs.LG",
+      "title": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
+      "authors": [
+        "Jiajun Huang",
+        "Chengyuan Li",
+        "Feiyu Yin",
+        "TungYu Yeung"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28845",
+      "abs_url": "https://arxiv.org/abs/2612.28845",
+      "source_category": "cs.LG",
+      "title": "The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence",
+      "authors": [
+        "Saleh Sadeghi Gougheri",
+        "Wei Sun"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28839",
+      "abs_url": "https://arxiv.org/abs/2612.28839",
+      "source_category": "cs.LG",
+      "title": "Checkpoint accuracy is insufficient for deployable AI virtual sensing",
+      "authors": [
+        "Jason Yoo",
+        "William Howes",
+        "Subhankar Sarkar",
+        "Kazuma Kobayashi",
+        "Shailesh Garg",
+        "Souvik Chakraborty",
+        "Syed Bahauddin Alam"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28835",
+      "abs_url": "https://arxiv.org/abs/2612.28835",
+      "source_category": "cs.LG",
+      "title": "Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice",
+      "authors": [
+        "Jeremias Knoblauch",
+        "Tom Diethe"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CC",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28819",
+      "abs_url": "https://arxiv.org/abs/2612.28819",
+      "source_category": "cs.LG",
+      "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+      "authors": [
+        "Ziwen Zhao",
+        "Haowei He",
+        "Shuangyong Song",
+        "Menglin Yang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28815",
+      "abs_url": "https://arxiv.org/abs/2612.28815",
+      "source_category": "cs.LG",
+      "title": "Denoising Lévy Scores for Generative Modeling",
+      "authors": [
+        "Chengyu Liu",
+        "Zheyuan Lai",
+        "Yuanfei Huang",
+        "Xiang Zhou"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28812",
+      "abs_url": "https://arxiv.org/abs/2612.28812",
+      "source_category": "cs.LG",
+      "title": "Discovering internal states for multi-scale constitutive modelling of granular materials",
+      "authors": [
+        "Yi Zhu",
+        "Su Chen",
+        "Xiaojun Li"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28776",
+      "abs_url": "https://arxiv.org/abs/2612.28776",
+      "source_category": "cs.LG",
+      "title": "Optimization subject to Approachability",
+      "authors": [
+        "Alireza AmaniHamedani",
+        "Neil Walton"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "math.OC"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28764",
+      "abs_url": "https://arxiv.org/abs/2612.28764",
+      "source_category": "cs.LG",
+      "title": "Order-Invariant Online Learning Forces an Exponential Family",
+      "authors": [
+        "Thomas L. Lee",
+        "William Toner"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28750",
+      "abs_url": "https://arxiv.org/abs/2612.28750",
+      "source_category": "cs.LG",
+      "title": "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+      "authors": [
+        "Jie Zhang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28745",
+      "abs_url": "https://arxiv.org/abs/2612.28745",
+      "source_category": "cs.LG",
+      "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
+      "authors": [
+        "Dat Nguyen",
+        "Thong Bach",
+        "Truyen Tran"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28739",
+      "abs_url": "https://arxiv.org/abs/2612.28739",
+      "source_category": "cs.LG",
+      "title": "FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding",
+      "authors": [
+        "Sangheon Lee",
+        "Hyuk-Jae Lee"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28738",
+      "abs_url": "https://arxiv.org/abs/2612.28738",
+      "source_category": "cs.LG",
+      "title": "A Foundation Model for Small-Molecule Annotation from Tandem Mass Spectra",
+      "authors": [
+        "Xujun Che",
+        "Xiuxia Du",
+        "Depeng Xu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28717",
+      "abs_url": "https://arxiv.org/abs/2612.28717",
+      "source_category": "cs.LG",
+      "title": "Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution",
+      "authors": [
+        "Xuyuan Liu",
+        "Yeon Seonwoo",
+        "Limeng Cui",
+        "Tianyu Cao",
+        "Duanshun Li",
+        "Zhenyu Liao",
+        "Sheikh Muhammad Sarwar",
+        "Haiyang Zhang",
+        "Yujun Yan"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28713",
+      "abs_url": "https://arxiv.org/abs/2612.28713",
+      "source_category": "cs.LG",
+      "title": "DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs",
+      "authors": [
+        "Yujie Ying",
+        "Feiran You",
+        "Kang Wei",
+        "Yiyang Ni",
+        "Hongyang Du",
+        "Jun Li",
+        "Shi Jin"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28687",
+      "abs_url": "https://arxiv.org/abs/2612.28687",
+      "source_category": "cs.LG",
+      "title": "EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation",
+      "authors": [
+        "Han Le Hoang Ngoc",
+        "Hieu Nguyen Van",
+        "Truong-Son Hy"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28684",
+      "abs_url": "https://arxiv.org/abs/2612.28684",
+      "source_category": "cs.LG",
+      "title": "FedLiMuon: Memory-Efficient and Communication-Efficient Federated Muon Algorithms",
+      "authors": [
+        "Zijun Ye",
+        "Feihu Huang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG",
+        "math.OC"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28670",
+      "abs_url": "https://arxiv.org/abs/2612.28670",
+      "source_category": "cs.LG",
+      "title": "$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models",
+      "authors": [
+        "Yuezhe Yang",
+        "Xingbo Dong",
+        "Hao Wang",
+        "Zhe Jin",
+        "Jinman Kim",
+        "Lei Bi"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28655",
+      "abs_url": "https://arxiv.org/abs/2612.28655",
+      "source_category": "cs.LG",
+      "title": "Safe to Switch: Target-Covered Off-Policy Evaluation via Policy Replacement",
+      "authors": [
+        "Yanxiao Zhao",
+        "Xiaolin Qin"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28628",
+      "abs_url": "https://arxiv.org/abs/2612.28628",
+      "source_category": "cs.LG",
+      "title": "TRACE: Temporal Relevance Attribution for Clinical Explanations",
+      "authors": [
+        "He-Kai Cheng",
+        "Joyce Tzu-Yu Liu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28623",
+      "abs_url": "https://arxiv.org/abs/2612.28623",
+      "source_category": "cs.LG",
+      "title": "Tangent Geometry Structures Fine-Tuning Forgetting",
+      "authors": [
+        "Ido Nitzan Hidekel",
+        "Dan Raviv"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28615",
+      "abs_url": "https://arxiv.org/abs/2612.28615",
+      "source_category": "cs.LG",
+      "title": "AdaRelate: Learning to Acquire Multiscale Evidence for EEG Emotion Recognition",
+      "authors": [
+        "Qilin Li",
+        "Bianna Chen",
+        "Zelin Song",
+        "Yulin Wang",
+        "Gao Huang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28564",
+      "abs_url": "https://arxiv.org/abs/2612.28564",
+      "source_category": "cs.LG",
+      "title": "When Is Accuracy Enough? Verifiers as Replacements versus Verifiers as Tests under Correlated AI Experts",
+      "authors": [
+        "Md Shihabul Islam Shovo",
+        "Nishi Kanta Paul",
+        "Guanghui Wang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28538",
+      "abs_url": "https://arxiv.org/abs/2612.28538",
+      "source_category": "cs.LG",
+      "title": "Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems",
+      "authors": [
+        "Esa Apriaskar",
+        "Xingyu Liu",
+        "Amornyos Horprasert",
+        "Lyudmila Mihaylova"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "eess.SY"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28528",
+      "abs_url": "https://arxiv.org/abs/2612.28528",
+      "source_category": "cs.LG",
+      "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "authors": [
+        "Jin Li",
+        "Yijun Shen",
+        "Mingxi Huang",
+        "Boyao Yang",
+        "Jingheng Ma",
+        "Zhiwei Yu",
+        "Sen Cui",
+        "Changshui Zhang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28508",
+      "abs_url": "https://arxiv.org/abs/2612.28508",
+      "source_category": "cs.LG",
+      "title": "When Can Randomization and Time Forecasts Help Exact Model Comparison?",
+      "authors": [
+        "Haojun Weng",
+        "Zijie Chen",
+        "Qing Yang",
+        "Qian Yu",
+        "Yuefu Zhou",
+        "Zhouting Mo",
+        "Xuenan Wang",
+        "Chuan Wu",
+        "Jin Xia",
+        "Haobin Pan",
+        "Hao Fu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28500",
+      "abs_url": "https://arxiv.org/abs/2612.28500",
+      "source_category": "cs.LG",
+      "title": "Label-Efficient Driver Behavior Assessment through Self-Supervised Multiscale Learning from Smartphone Inertial Signals",
+      "authors": [
+        "Mohammad Mahdi Bejani"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28498",
+      "abs_url": "https://arxiv.org/abs/2612.28498",
+      "source_category": "cs.LG",
+      "title": "Filter, Learn, Anchor: Verified Transition Amplification for Recursive Synthetic Data",
+      "authors": [
+        "Aarav Kulshrestha",
+        "Saisriram Lanke",
+        "Tarun Srinivasan Muthumari",
+        "Sai Mihir Ganapuram",
+        "Shivank Garg"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28483",
+      "abs_url": "https://arxiv.org/abs/2612.28483",
+      "source_category": "cs.LG",
+      "title": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
+      "authors": [
+        "Jiayi Qu",
+        "Longlong Lin"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28453",
+      "abs_url": "https://arxiv.org/abs/2612.28453",
+      "source_category": "cs.LG",
+      "title": "Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning",
+      "authors": [
+        "Esa Apriaskar",
+        "Xingyu Liu",
+        "Amornyos Horprasert",
+        "Lyudmila Mihaylova"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "eess.SY"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28452",
+      "abs_url": "https://arxiv.org/abs/2612.28452",
+      "source_category": "cs.LG",
+      "title": "Operator representations of maximal-update limits for neural networks and pathwise continuous couplings with uniform error bounds on compacta",
+      "authors": [
+        "Frederick Altrock",
+        "Steffen Dereich"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "math.PR",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28443",
+      "abs_url": "https://arxiv.org/abs/2612.28443",
+      "source_category": "cs.LG",
+      "title": "Optimal Acceleration from Arbitrary First-Order Histories",
+      "authors": [
+        "Nadav Hallak"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "math.OC"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28435",
+      "abs_url": "https://arxiv.org/abs/2612.28435",
+      "source_category": "cs.LG",
+      "title": "GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck",
+      "authors": [
+        "Junhua Shi",
+        "Qingyun Sun",
+        "Haonan Yuan",
+        "Jianxin Li"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28430",
+      "abs_url": "https://arxiv.org/abs/2612.28430",
+      "source_category": "cs.LG",
+      "title": "Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits",
+      "authors": [
+        "Ashutosh Soni",
+        "Peizhong Ju",
+        "Atilla Eryilmaz",
+        "Ness B. Shroff"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28405",
+      "abs_url": "https://arxiv.org/abs/2612.28405",
+      "source_category": "cs.LG",
+      "title": "Counterfactual Value-Guided Adversarial Training in Self-Play for Robust Autonomous Driving",
+      "authors": [
+        "Daniel Jost",
+        "Luca Paparusso",
+        "Jörg Wagner",
+        "Anna Rothenhäusler",
+        "Raghu Rajan",
+        "Joschka Bödecker"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28402",
+      "abs_url": "https://arxiv.org/abs/2612.28402",
+      "source_category": "cs.LG",
+      "title": "MARINER: Measuring and Modeling Repetition Harm for Multi-Epoch Data Mixing",
+      "authors": [
+        "Pinlin Xu",
+        "Suhas Kotha",
+        "Kaiyue Wen",
+        "William Held",
+        "Percy Liang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28330",
+      "abs_url": "https://arxiv.org/abs/2612.28330",
+      "source_category": "cs.LG",
+      "title": "FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration",
+      "authors": [
+        "Ziming Dai"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28322",
+      "abs_url": "https://arxiv.org/abs/2612.28322",
+      "source_category": "cs.LG",
+      "title": "Bias and Fairness Analysis of FAERS Conforming to Mehrabi et al. Framework: Evidence from Notable Pharmacovigilance Case Studies",
+      "authors": [
+        "Yu-Sian Ge",
+        "Wen-Yang Lin"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28314",
+      "abs_url": "https://arxiv.org/abs/2612.28314",
+      "source_category": "cs.LG",
+      "title": "Nambu World Model with Volume Preservation",
+      "authors": [
+        "Zhouyang Yu",
+        "Xiangteng Zhang",
+        "Haimingyue Zhang",
+        "Yang Guan",
+        "Shengbo Eben Li"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28305",
+      "abs_url": "https://arxiv.org/abs/2612.28305",
+      "source_category": "cs.LG",
+      "title": "VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization",
+      "authors": [
+        "Van Thanh Pham",
+        "Duy Tung Doan",
+        "Dzung Nguyen",
+        "Dinh Viet Sang",
+        "Dung D. Le",
+        "Khac Hoai Nam Bui"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28269",
+      "abs_url": "https://arxiv.org/abs/2612.28269",
+      "source_category": "cs.LG",
+      "title": "Demystifying Black-box Models with Symbolic Metamodels",
+      "authors": [
+        "Ahmed M. Alaa",
+        "Mihaela van der Schaar"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28262",
+      "abs_url": "https://arxiv.org/abs/2612.28262",
+      "source_category": "cs.LG",
+      "title": "Benchmarking design-of-experiments guidance in physics-grounded engineering simulations",
+      "authors": [
+        "Binglin Wang",
+        "Shaoxiong Cai",
+        "Junbo Zhang",
+        "Xiaojun Duan",
+        "Yongdao Zhou",
+        "Fasheng Sun",
+        "Zhaohui Li",
+        "Jianguo Sun"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.SE"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28242",
+      "abs_url": "https://arxiv.org/abs/2612.28242",
+      "source_category": "cs.LG",
+      "title": "Spherical Prototype-Guided Graph Clustering with Hard-Node Awareness",
+      "authors": [
+        "Jimei Li",
+        "Faqiang Zeng",
+        "Qianqian Yang",
+        "Qifa Yan",
+        "Xiaohu Tang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28221",
+      "abs_url": "https://arxiv.org/abs/2612.28221",
+      "source_category": "cs.LG",
+      "title": "Koopman-Guided Diffusion for Probabilistic Time Series Forecasting",
+      "authors": [
+        "Haokai Wang",
+        "Chang Fang",
+        "Wangqiu Zhou",
+        "Yufan Wang",
+        "Qi Song"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28204",
+      "abs_url": "https://arxiv.org/abs/2612.28204",
+      "source_category": "cs.LG",
+      "title": "Localized Probabilistic Conformal Prediction in the Space of Shapley Profiles",
+      "authors": [
+        "Vincent Lemaire",
+        "Fabrice Clérot"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28197",
+      "abs_url": "https://arxiv.org/abs/2612.28197",
+      "source_category": "cs.LG",
+      "title": "Reliable Model Selection for Positive-Unlabeled Learning, Under Label Bias and Class Imbalance",
+      "authors": [
+        "Elias Zavitsanos",
+        "Konstantinos Bougiatiotis",
+        "Andreas Sideras\\textsuperscript",
+        "Georgios Paliouras"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28196",
+      "abs_url": "https://arxiv.org/abs/2612.28196",
+      "source_category": "cs.LG",
+      "title": "Query-Structured Diffusion for Irregular Multivariate Time Series Forecasting",
+      "authors": [
+        "Haokai Wang",
+        "Chang Fang",
+        "Wangqiu Zhou",
+        "Jun Jia",
+        "Qi Song",
+        "Xiangyang Li"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28193",
+      "abs_url": "https://arxiv.org/abs/2612.28193",
+      "source_category": "cs.LG",
+      "title": "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction",
+      "authors": [
+        "Favour O. Igwezeke",
+        "Mary A. Adewunmi"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28181",
+      "abs_url": "https://arxiv.org/abs/2612.28181",
+      "source_category": "cs.LG",
+      "title": "Graft: Scaling Gaussian Splatting Training through Gradient Factorization",
+      "authors": [
+        "Sungju Kim",
+        "Seongtae Bang",
+        "Minho Kim",
+        "Jeasuk Woo",
+        "Daehoon Kim"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.OS"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28137",
+      "abs_url": "https://arxiv.org/abs/2612.28137",
+      "source_category": "cs.LG",
+      "title": "Multi-Class Fault Diagnosis of Hydraulic Rock Drills",
+      "authors": [
+        "Yun Lin"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28113",
+      "abs_url": "https://arxiv.org/abs/2612.28113",
+      "source_category": "cs.LG",
+      "title": "A Few Experts Suffice: Near-Optimal (Private) Online Learning with Limited Subscriptions",
+      "authors": [
+        "Hilal Asi",
+        "Vitaly Feldman",
+        "Satyen Kale",
+        "Tomer Koren",
+        "Mihir Singhal",
+        "Kunal Talwar"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CR",
+        "cs.DS",
+        "cs.LG",
+        "math.OC"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28098",
+      "abs_url": "https://arxiv.org/abs/2612.28098",
+      "source_category": "cs.LG",
+      "title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
+      "authors": [
+        "Pranav Guruprasad",
+        "Arushi Jain",
+        "Sean Rivera",
+        "Helen Lu",
+        "Brayan Njoroge",
+        "Harshvardhan Sikka"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28081",
+      "abs_url": "https://arxiv.org/abs/2612.28081",
+      "source_category": "cs.LG",
+      "title": "The Supervision Ladder for Tabular Foundation Models",
+      "authors": [
+        "Tobias Maringgele"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28051",
+      "abs_url": "https://arxiv.org/abs/2612.28051",
+      "source_category": "cs.LG",
+      "title": "SAKI-RL: Kernel-Independent Sampling-Time Alignment for Aggressive Reinforcement Learning Rollouts",
+      "authors": [
+        "Songyan Dai"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28043",
+      "abs_url": "https://arxiv.org/abs/2612.28043",
+      "source_category": "cs.LG",
+      "title": "PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models",
+      "authors": [
+        "Jingbang Chen",
+        "Chunhe Wang",
+        "Edouardo Honig",
+        "Deqian Kong",
+        "Jianwen Xie",
+        "Ying Nian Wu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28041",
+      "abs_url": "https://arxiv.org/abs/2612.28041",
+      "source_category": "cs.LG",
+      "title": "Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization",
+      "authors": [
+        "Yuxin Li",
+        "Xinzhe Yuan",
+        "Jianshu Zhang",
+        "Nanyang Ye",
+        "Tianhang Zhou",
+        "Qinying Gu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "math.OC"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28037",
+      "abs_url": "https://arxiv.org/abs/2612.28037",
+      "source_category": "cs.LG",
+      "title": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
+      "authors": [
+        "Sirisilp Kongsilp"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28033",
+      "abs_url": "https://arxiv.org/abs/2612.28033",
+      "source_category": "cs.LG",
+      "title": "The Matched-Outcome Paradox: Minimax Topologies for Credit Assignment in Verifiable RL",
+      "authors": [
+        "Guhan Chen",
+        "Zixiong Yu",
+        "Bohan Li",
+        "Hejin Wang",
+        "Songtao Tian",
+        "Yexin Xie",
+        "Peng Yuan",
+        "Xiaojun Meng"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28022",
+      "abs_url": "https://arxiv.org/abs/2612.28022",
+      "source_category": "cs.LG",
+      "title": "Scalable Topological Clustering through the Lens of Persistent Distributions",
+      "authors": [
+        "Kaifeng Zhang",
+        "Kai Ming Ting"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28017",
+      "abs_url": "https://arxiv.org/abs/2612.28017",
+      "source_category": "cs.LG",
+      "title": "Do Wide Neural Networks Prefer the Same Training Data?",
+      "authors": [
+        "Fan Zhou"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27960",
+      "abs_url": "https://arxiv.org/abs/2612.27960",
+      "source_category": "cs.LG",
+      "title": "Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting",
+      "authors": [
+        "Zhimin Mei",
+        "Gezheng Xu",
+        "Mohammad Hossein Moslemi",
+        "Ruiyi Fang",
+        "Nima Hosseini Dashtbayaz",
+        "Ziyan Wang",
+        "Jincheng Zhou",
+        "Haolin Jiang",
+        "Song Tang",
+        "Charles Ling",
+        "Boyu Wang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27957",
+      "abs_url": "https://arxiv.org/abs/2612.27957",
+      "source_category": "cs.LG",
+      "title": "How Deep Should We Retest? A Precision Phase Transition in Learning from Repeated Feedback",
+      "authors": [
+        "Zehao Lin",
+        "Erenkai Zhu",
+        "Xixuan Hao",
+        "Chenxu Du",
+        "Qishuai Wen",
+        "Yihang Sun",
+        "Linyun Liu",
+        "Tianxiao Xu",
+        "Chunyu Li",
+        "Helan Hu",
+        "Juncheng Zhang",
+        "Zhenkai Ding",
+        "Bo Tang",
+        "Zhiyu Li",
+        "Shaobo Cui",
+        "Feiyu Xiong"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "math.ST",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27942",
+      "abs_url": "https://arxiv.org/abs/2612.27942",
+      "source_category": "cs.LG",
+      "title": "STAC-R: Subspace-Tracked Activation Compression with Residuals",
+      "authors": [
+        "Manar Hamed",
+        "Yassine Yaakoubi"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG",
+        "cs.PF"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27937",
+      "abs_url": "https://arxiv.org/abs/2612.27937",
+      "source_category": "cs.LG",
+      "title": "HMS: Bounded Harmonic-Mean Parameter Perturbations for Stochastic Regression Optimization",
+      "authors": [
+        "Rathinaraja Jeyaraj",
+        "Barathi Subramanian",
+        "Hemanth Thulasiraman",
+        "Aryan Jain",
+        "Anand Paul"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27910",
+      "abs_url": "https://arxiv.org/abs/2612.27910",
+      "source_category": "cs.LG",
+      "title": "Accelerated-JKO: Discretizing Wasserstein Accelerated-Information Gradient Flow",
+      "authors": [
+        "Sujong Lee",
+        "Atsushi Nitanda"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27908",
+      "abs_url": "https://arxiv.org/abs/2612.27908",
+      "source_category": "cs.LG",
+      "title": "Surrogate Tracking for Single-Loop Hessian-Free Bilevel Optimization: Sharp $κ^4$ Scaling and Tight Step Sizes",
+      "authors": [
+        "Jialin Ying",
+        "Guohua Wu",
+        "Yihuan Liao"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27907",
+      "abs_url": "https://arxiv.org/abs/2612.27907",
+      "source_category": "cs.LG",
+      "title": "Don't Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs",
+      "authors": [
+        "Dai Shi",
+        "Luke Thompson",
+        "Zhiyong Wang",
+        "Junbin Gao",
+        "José Miguel Hernández-Lobato"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27897",
+      "abs_url": "https://arxiv.org/abs/2612.27897",
+      "source_category": "cs.LG",
+      "title": "SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models",
+      "authors": [
+        "Bing Hu",
+        "Helen Chen",
+        "Anita T. Layton"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27896",
+      "abs_url": "https://arxiv.org/abs/2612.27896",
+      "source_category": "cs.LG",
+      "title": "NOMUS-preview, A Neural Operator Model for Universal Simulation",
+      "authors": [
+        "E. W.",
+        "Yi Tan",
+        "Mingzhi Ye",
+        "Yanhui Chen",
+        "Elsie Dai",
+        "Tongxu Lin",
+        "Shaobin Ling",
+        "Zhaorong Dai",
+        "Weijian Liu",
+        "Langqi Zhao",
+        "Wenyuan Li"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27891",
+      "abs_url": "https://arxiv.org/abs/2612.27891",
+      "source_category": "cs.LG",
+      "title": "Learning symbolic Koopman representations to discover governing equations from sparse observations",
+      "authors": [
+        "Zhexuan Zeng",
+        "Dongming Xie",
+        "Ruoying Yan",
+        "Kaiqi Fang",
+        "Yiming Meng",
+        "Ruijuan Chen",
+        "Pengyuan Ran",
+        "Jiahao Shi",
+        "Xiaoxiao Lu",
+        "Jun Liu",
+        "Han Ding",
+        "Ye Yuan"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "eess.SY"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27883",
+      "abs_url": "https://arxiv.org/abs/2612.27883",
+      "source_category": "cs.LG",
+      "title": "Evaluating the epidemiological fidelity of LLM-generated synthetic cardiovascular cohorts: A multi-country benchmarking study",
+      "authors": [
+        "Nicholas I-Hsien Kuo",
+        "Blanca Gallego",
+        "Louisa Jorm"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27867",
+      "abs_url": "https://arxiv.org/abs/2612.27867",
+      "source_category": "cs.LG",
+      "title": "Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks",
+      "authors": [
+        "Ben Duffus",
+        "Simon Denman",
+        "Ethan Goan",
+        "Matthew J. Aburn"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27858",
+      "abs_url": "https://arxiv.org/abs/2612.27858",
+      "source_category": "cs.LG",
+      "title": "Action-Conditioned Visual Prediction on a Product of Spheres",
+      "authors": [
+        "Youyan Chen",
+        "Hangxin Chen"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27857",
+      "abs_url": "https://arxiv.org/abs/2612.27857",
+      "source_category": "cs.LG",
+      "title": "When Can We Trust LLM Personas? Stress-Testing Behavioral Validity Beyond a Single Scenario",
+      "authors": [
+        "Jiwoo Choi",
+        "In Ik Lee",
+        "Woo Sung Seo",
+        "Minho Lee",
+        "Yun Young Choi"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27854",
+      "abs_url": "https://arxiv.org/abs/2612.27854",
+      "source_category": "cs.LG",
+      "title": "Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks",
+      "authors": [
+        "Yunxiao Liang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27840",
+      "abs_url": "https://arxiv.org/abs/2612.27840",
+      "source_category": "cs.LG",
+      "title": "Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models",
+      "authors": [
+        "Jinghong Xu",
+        "Shengdong Du",
+        "Xiuwen Yi",
+        "Jie Hu",
+        "Yan Yang",
+        "Junbo Zhang",
+        "Tianrui Li",
+        "Yu Zheng"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27768",
+      "abs_url": "https://arxiv.org/abs/2612.27768",
+      "source_category": "cs.LG",
+      "title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
+      "authors": [
+        "Zihao Luo",
+        "Zhonghou Xu",
+        "Conrad Zorn",
+        "Emily M. Lane",
+        "Jingfeng Zhang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27765",
+      "abs_url": "https://arxiv.org/abs/2612.27765",
+      "source_category": "cs.LG",
+      "title": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+      "authors": [
+        "Jun He",
+        "Deying Yu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27757",
+      "abs_url": "https://arxiv.org/abs/2612.27757",
+      "source_category": "cs.LG",
+      "title": "Generalizing Multi-Modal Learning with Causal Complete Cause Discovery",
+      "authors": [
+        "Jingyao Wang",
+        "Wenwen Qiang",
+        "Jiahuan Zhou",
+        "Changwen Zheng",
+        "Hui Xiong",
+        "Gang Hua"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27738",
+      "abs_url": "https://arxiv.org/abs/2612.27738",
+      "source_category": "cs.LG",
+      "title": "SOLAR: Neural Operator Training with Solver Online Labeling and Replay",
+      "authors": [
+        "Átila Ambrósio Luna",
+        "Ulisses Braga-Neto",
+        "Maziar Raissi",
+        "Eduardo Gildin"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27732",
+      "abs_url": "https://arxiv.org/abs/2612.27732",
+      "source_category": "cs.LG",
+      "title": "PreFira: Historical Prescaling for Subspace Optimization",
+      "authors": [
+        "Yanzhou Wei",
+        "Yutong He",
+        "Shengping Xie",
+        "Boao Kong",
+        "Kun Yuan"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27713",
+      "abs_url": "https://arxiv.org/abs/2612.27713",
+      "source_category": "cs.LG",
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "authors": [
+        "Jian Hu",
+        "Yifan Zhang",
+        "Binfeng Xu",
+        "Hao Zhang",
+        "Linglin Jing",
+        "Shaokun Zhang",
+        "Yunheng Zou",
+        "Huiying Li",
+        "Jan Kautz",
+        "Yi Dong"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27697",
+      "abs_url": "https://arxiv.org/abs/2612.27697",
+      "source_category": "cs.LG",
+      "title": "Secant-Guided Counterfactual Evolution of Dynamical Systems via Physics-Informed Inverse Learning",
+      "authors": [
+        "Jianxin Xie"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "eess.SP"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27694",
+      "abs_url": "https://arxiv.org/abs/2612.27694",
+      "source_category": "cs.LG",
+      "title": "Stem Fission: Source Separation Using Pre-learned Embeddings",
+      "authors": [
+        "Reuben Dunn",
+        "Labinot Polisi",
+        "Zhentian Qian",
+        "Jiahui Cheng",
+        "Gene-Ping Yang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27693",
+      "abs_url": "https://arxiv.org/abs/2612.27693",
+      "source_category": "cs.LG",
+      "title": "Demo: Blocking Silent Safety Regressions in Prompt Optimization for Health AI",
+      "authors": [
+        "E. Barreto-Ojeda",
+        "A. E. G. F. Arnold"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27690",
+      "abs_url": "https://arxiv.org/abs/2612.27690",
+      "source_category": "cs.LG",
+      "title": "Improving AI forecasts through bias correction: Application to heatwaves",
+      "authors": [
+        "Yan Xie",
+        "Amy McGovern",
+        "Ann Bostrom",
+        "Yuhan Rao"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27689",
+      "abs_url": "https://arxiv.org/abs/2612.27689",
+      "source_category": "cs.LG",
+      "title": "AutoDP: Automating Model Deployment on Heterogeneous Embedded Devices",
+      "authors": [
+        "Leming Shen",
+        "Qiang Yang",
+        "Xinyu Huang",
+        "Zijing Ma",
+        "Yuanqing Zheng",
+        "Chris Xiaoxuan Lu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27688",
+      "abs_url": "https://arxiv.org/abs/2612.27688",
+      "source_category": "cs.LG",
+      "title": "StruJEPA for Elastic AI-RAN Inference: Structure-Masked Predictive Learning and Budget-Aware Deployment",
+      "authors": [
+        "Kuiyuan Ding",
+        "Caili Guo",
+        "Yang Yang",
+        "Jiangbo Dong",
+        "Dong Wei",
+        "Meng Zhang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.NI"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27687",
+      "abs_url": "https://arxiv.org/abs/2612.27687",
+      "source_category": "cs.LG",
+      "title": "What Adapter Reuse Buys: Early Gains and the Cost of Source Selection",
+      "authors": [
+        "Mohaddeseh Tabrizian",
+        "Islam Mesabah",
+        "Sebastian Josef Vollmer"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27684",
+      "abs_url": "https://arxiv.org/abs/2612.27684",
+      "source_category": "cs.LG",
+      "title": "A Modular Multi agent AI Explanation Framework and Causal Association Study for Risk Analysis of Alzheimer's Disease",
+      "authors": [
+        "Siyuan Chen",
+        "Fahad Mostafa"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "stat.ME"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27682",
+      "abs_url": "https://arxiv.org/abs/2612.27682",
+      "source_category": "cs.LG",
+      "title": "Federated learning of 3D point clouds for geometric qualification of gears",
+      "authors": [
+        "Juliana Tu",
+        "Yujing Yang",
+        "Ruo-Syuan Mei",
+        "Chenhui Shao"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27681",
+      "abs_url": "https://arxiv.org/abs/2612.27681",
+      "source_category": "cs.LG",
+      "title": "NuXS: Efficient Execution of Adaptive-Compute MoEs",
+      "authors": [
+        "Philipp Guevorguian",
+        "Armen Aghajanyan",
+        "Akshat Shrivastava"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.DC",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27680",
+      "abs_url": "https://arxiv.org/abs/2612.27680",
+      "source_category": "cs.LG",
+      "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+      "authors": [
+        "Ruixuan An",
+        "Zeyu Zhang",
+        "Xinxin Tang",
+        "Dong Gong"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27677",
+      "abs_url": "https://arxiv.org/abs/2612.27677",
+      "source_category": "cs.LG",
+      "title": "Implicit Manifold Reconstruction by Potential Learning with Diffusion Score Function",
+      "authors": [
+        "Shiliang Zhang",
+        "Yiming Xu",
+        "Jiayu Zhai"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27674",
+      "abs_url": "https://arxiv.org/abs/2612.27674",
+      "source_category": "cs.LG",
+      "title": "PhysOne 1.0: Geometry-Aware Attention and Mixture-of-Experts for Physics Foundation Model",
+      "authors": [
+        "Jiashan Gao",
+        "Kaifeng Jiang",
+        "Ruijie Wang",
+        "Haixu Zhao",
+        "Hao Chen"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27657",
+      "abs_url": "https://arxiv.org/abs/2612.27657",
+      "source_category": "cs.LG",
+      "title": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+      "authors": [
+        "Van-Hoan Trinh",
+        "Vincent Pauline",
+        "Stefan Bauer"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27648",
+      "abs_url": "https://arxiv.org/abs/2612.27648",
+      "source_category": "cs.LG",
+      "title": "Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval",
+      "authors": [
+        "Shubhanshu Mishra",
+        "Sourabh Kulkarni",
+        "Wenhan Gao",
+        "Wenjun Zhao",
+        "Alvin Chen",
+        "Jiarui Feng",
+        "Xiyuan Wang",
+        "Wenyu Wang",
+        "Luoshu Wang",
+        "Yao Wu",
+        "Zheng Wu",
+        "Nazanin Khosravani",
+        "Li Yu",
+        "Ke Pan",
+        "Haomin Yu",
+        "Chenglin Wei",
+        "Tao Jia",
+        "Dongqi Fu",
+        "Jerry Fu",
+        "Sri Reddy",
+        "Hong Li"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27640",
+      "abs_url": "https://arxiv.org/abs/2612.27640",
+      "source_category": "cs.LG",
+      "title": "Fulfillment Networks as Random Graphs: Two Degree Distributions Predict Aggregate Behavior",
+      "authors": [
+        "Daniel Russo",
+        "Harrison Waldon"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27629",
+      "abs_url": "https://arxiv.org/abs/2612.27629",
+      "source_category": "cs.LG",
+      "title": "Solving the Inverse Problem for the Bloch--McConnell Equations in Quantitative CEST MRI",
+      "authors": [
+        "Chu Chen",
+        "Raymond H. Chan",
+        "Graham Treece",
+        "Kannie W. Y. Chan",
+        "Carola-Bibiane Schönlieb",
+        "Davide Murari"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "math.NA"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27628",
+      "abs_url": "https://arxiv.org/abs/2612.27628",
+      "source_category": "cs.LG",
+      "title": "Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations",
+      "authors": [
+        "Wenhan Gao",
+        "Sourabh Kulkarni",
+        "Shubhanshu Mishra",
+        "Wenjun Zhao",
+        "Alvin Chen",
+        "Jiarui Feng",
+        "Xiyuan Wang",
+        "Wenyu Wang",
+        "Luoshu Wang",
+        "Yao Wu",
+        "Zheng Wu",
+        "Nazanin Khosravani",
+        "Li Yu",
+        "Ke Pan",
+        "Haomin Yu",
+        "Chenglin Wei",
+        "Tao Jia",
+        "Dongqi Fu",
+        "Jerry Fu",
+        "Sri Reddy",
+        "Hong Li"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27616",
+      "abs_url": "https://arxiv.org/abs/2612.27616",
+      "source_category": "cs.LG",
+      "title": "Online Subspace Tracking for Kronecker Preconditioners: Partial-Refresh SOAP and Low-Rank Coupled KL-Shampoo",
+      "authors": [
+        "Ethan Smith"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27610",
+      "abs_url": "https://arxiv.org/abs/2612.27610",
+      "source_category": "cs.LG",
+      "title": "From Coarse Grids to Sparse Chambers: Simulation-Observation Integrated Learning for Global Methane Uptake Prediction",
+      "authors": [
+        "Rongchao Dong",
+        "Yiming Sun",
+        "Chonghao Qiu",
+        "Shuo Chen",
+        "Youmi Oh",
+        "Licheng Liu",
+        "Yiqun Xie",
+        "Xiaowei Jia"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27545",
+      "abs_url": "https://arxiv.org/abs/2612.27545",
+      "source_category": "cs.LG",
+      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "authors": [
+        "Max Pagels"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27534",
+      "abs_url": "https://arxiv.org/abs/2612.27534",
+      "source_category": "cs.LG",
+      "title": "IsoExec: Eliminating Training-Inference Mismatch in LLM Reinforcement Learning Systems",
+      "authors": [
+        "Alexander Jiang",
+        "Han-Ju Chen",
+        "Jia-Wei Jiang",
+        "Charlie Ruan",
+        "Shushi Hong",
+        "Sumanth Hegde",
+        "Eric Tang",
+        "Philipp Moritz",
+        "Lingxiao Ma",
+        "Tianqi Chen",
+        "Ion Stoica"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27505",
+      "abs_url": "https://arxiv.org/abs/2612.27505",
+      "source_category": "cs.LG",
+      "title": "Training-Free Label Ranking with Tabular Foundation Models",
+      "authors": [
+        "Goran Oreški"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27500",
+      "abs_url": "https://arxiv.org/abs/2612.27500",
+      "source_category": "cs.LG",
+      "title": "Robust Class-Incremental Learning from Noisy Data",
+      "authors": [
+        "Danishjeet Singh",
+        "Maorong Wang",
+        "Nicolas Michel",
+        "Jiangpeng He"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27497",
+      "abs_url": "https://arxiv.org/abs/2612.27497",
+      "source_category": "cs.LG",
+      "title": "X-MECH: Compact Multimodal Wearable Representations for Participant-Independent Activity Recognition and Explainability Assessment",
+      "authors": [
+        "Franka Anyama Undie",
+        "Victor Agorye Undie",
+        "Akomaye Jeremiah Ikwen",
+        "Michelle Uke Eraye"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27482",
+      "abs_url": "https://arxiv.org/abs/2612.27482",
+      "source_category": "cs.LG",
+      "title": "Score Accuracy and the Query Complexity of Diffusion Sampling",
+      "authors": [
+        "Shihao Wang",
+        "Xueru Zhang"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27450",
+      "abs_url": "https://arxiv.org/abs/2612.27450",
+      "source_category": "cs.LG",
+      "title": "On Target Update Schedules in Q-learning Under Independent and Markovian Sampling",
+      "authors": [
+        "Benedikt Wille",
+        "Simon Weissmann",
+        "Tilman Aach",
+        "Sebastian Kassing",
+        "Leif Döring"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27439",
+      "abs_url": "https://arxiv.org/abs/2612.27439",
+      "source_category": "cs.LG",
+      "title": "STOP: Sparse Task-Orthogonal Projections for Controlled Sharing in Multi-Task Recommendation",
+      "authors": [
+        "Yiming Che",
+        "Rajdeep Arora",
+        "Omid Memarrast",
+        "Ali Yaqoob",
+        "Sinduja Subramaniam",
+        "Evren Korpeoglu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27425",
+      "abs_url": "https://arxiv.org/abs/2612.27425",
+      "source_category": "cs.LG",
+      "title": "Learning a Distribution Can Be Exponentially Easier Than Learning Its Score",
+      "authors": [
+        "Kundan Baliga"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27419",
+      "abs_url": "https://arxiv.org/abs/2612.27419",
+      "source_category": "cs.LG",
+      "title": "Heterogeneous Graph Reinforcement Learning with Edge Pruning and Rollout Enhancement for Dual-Resource Constrained Lithography Scheduling",
+      "authors": [
+        "Jaejin Lee",
+        "Woosang Cho",
+        "Kabsoo Jang",
+        "George Runger"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27377",
+      "abs_url": "https://arxiv.org/abs/2612.27377",
+      "source_category": "cs.LG",
+      "title": "Landau theory of regularized neural networks: critical exponents and initialization",
+      "authors": [
+        "Joydeep Chakravarty",
+        "Diksha Jain",
+        "Ioanna Kourkoulou",
+        "Alexander Maloney"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27335",
+      "abs_url": "https://arxiv.org/abs/2612.27335",
+      "source_category": "cs.LG",
+      "title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
+      "authors": [
+        "Weizhong Huang",
+        "Yuexiao Ma",
+        "Xiawu Zheng",
+        "Liujuan Cao",
+        "Rongrong Ji"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27328",
+      "abs_url": "https://arxiv.org/abs/2612.27328",
+      "source_category": "cs.LG",
+      "title": "Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior",
+      "authors": [
+        "Arsalan Kaleem"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27321",
+      "abs_url": "https://arxiv.org/abs/2612.27321",
+      "source_category": "cs.LG",
+      "title": "$\\mathbf{CoreX}$-RdNN: A Unified Framework for Stable, Balanced, and Structured Shallow \\& ensemble deep Randomized Learning",
+      "authors": [
+        "A. Rahaman",
+        "M. Sajid",
+        "M. Tanveer"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27313",
+      "abs_url": "https://arxiv.org/abs/2612.27313",
+      "source_category": "cs.LG",
+      "title": "Miro: Predicted Covariates as an Internal Reference for Forecast Revision in Time Series World Models",
+      "authors": [
+        "Yangyou Liu",
+        "Yutong Xia",
+        "Yuankai Wu"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27309",
+      "abs_url": "https://arxiv.org/abs/2612.27309",
+      "source_category": "cs.LG",
+      "title": "LeShell: Planning on the Gaussian Shell of LeWorldModel",
+      "authors": [
+        "Kai Lv",
+        "Heng Fan",
+        "Xingping Dong"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27307",
+      "abs_url": "https://arxiv.org/abs/2612.27307",
+      "source_category": "cs.LG",
+      "title": "Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization",
+      "authors": [
+        "Ghazaleh Khodabandelou",
+        "Marius George Linguraru",
+        "Syed Muhammad Anwar"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27266",
+      "abs_url": "https://arxiv.org/abs/2612.27266",
+      "source_category": "cs.LG",
+      "title": "Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis",
+      "authors": [
+        "Jiansheng Wu",
+        "Xing Zhang",
+        "Xiaoli Luo"
+      ],
+      "primary_subject": "Machine Learning (cs.LG)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29447",
+      "abs_url": "https://arxiv.org/abs/2612.29447",
+      "source_category": "cs.LG",
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "authors": [
+        "Shravan Venkatraman",
+        "Abdelrahman Shaker",
+        "Rao Muhammad Anwer",
+        "Salman Khan",
+        "Fahad Khan"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29435",
+      "abs_url": "https://arxiv.org/abs/2612.29435",
+      "source_category": "cs.LG",
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "authors": [
+        "Zehao Chen",
+        "Guojun Liu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29429",
+      "abs_url": "https://arxiv.org/abs/2612.29429",
+      "source_category": "cs.LG",
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "authors": [
+        "Eliot Xing",
+        "Eric Heiden",
+        "Miles Macklin"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29415",
+      "abs_url": "https://arxiv.org/abs/2612.29415",
+      "source_category": "cs.LG",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "authors": [
+        "Jungwon Choi",
+        "Saehoon Kim",
+        "Byungseok Roh",
+        "Juho Lee"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29405",
+      "abs_url": "https://arxiv.org/abs/2612.29405",
+      "source_category": "cs.LG",
+      "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+      "authors": [
+        "Benito van der Zander",
+        "Esfandiar Mohammadi",
+        "Maciej Liśkiewicz"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.DS",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29403",
+      "abs_url": "https://arxiv.org/abs/2612.29403",
+      "source_category": "cs.LG",
+      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+      "authors": [
+        "Subrata Ashe",
+        "Thomas Rochman",
+        "Naren Nallapareddy",
+        "Adhithya Ravichandran"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29399",
+      "abs_url": "https://arxiv.org/abs/2612.29399",
+      "source_category": "cs.LG",
+      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+      "authors": [
+        "Soroosh Tayebi Arasteh",
+        "Andreas Maier",
+        "Daniel Truhn"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29398",
+      "abs_url": "https://arxiv.org/abs/2612.29398",
+      "source_category": "cs.LG",
+      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+      "authors": [
+        "Matthew Gombolay"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29375",
+      "abs_url": "https://arxiv.org/abs/2612.29375",
+      "source_category": "cs.LG",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "authors": [
+        "Elie Aljalbout",
+        "Moritz Reuss",
+        "Alperen Degirmenci",
+        "Jenai Xuning Yang",
+        "Yashraj Narang",
+        "Fabio Ramos"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29373",
+      "abs_url": "https://arxiv.org/abs/2612.29373",
+      "source_category": "cs.LG",
+      "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+      "authors": [
+        "Xiyuan Wei",
+        "Siqi Guo",
+        "Fahim Ahmed Zaman",
+        "Yuyi Chen",
+        "Xiaodong Wu",
+        "Kan Liu",
+        "Tianbao Yang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29372",
+      "abs_url": "https://arxiv.org/abs/2612.29372",
+      "source_category": "cs.LG",
+      "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+      "authors": [
+        "Jun Yang"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29367",
+      "abs_url": "https://arxiv.org/abs/2612.29367",
+      "source_category": "cs.LG",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "authors": [
+        "Shuhong Zheng",
+        "Sushant Veer",
+        "Thomas Tian",
+        "Han Qi",
+        "Yulong Cao",
+        "Chaowei Xiao",
+        "Yan Wang",
+        "Igor Gilitschenski",
+        "Boris Ivanovic",
+        "Marco Pavone",
+        "Xinshuo Weng"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29328",
+      "abs_url": "https://arxiv.org/abs/2612.29328",
+      "source_category": "cs.LG",
+      "title": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image",
+      "authors": [
+        "Paul Borne Pons",
+        "Kara D. Lamb",
+        "Mikolaj Czerkawski",
+        "Odran Sourdeval",
+        "Loic Landrieu"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29319",
+      "abs_url": "https://arxiv.org/abs/2612.29319",
+      "source_category": "cs.LG",
+      "title": "Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold",
+      "authors": [
+        "Syamantak Kumar",
+        "Purnamrita Sarkar",
+        "Kevin Tian",
+        "Yusong Zhu"
+      ],
+      "primary_subject": "Machine Learning (stat.ML)",
+      "subject_categories": [
+        "cs.DS",
+        "cs.LG",
+        "math.ST",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29308",
+      "abs_url": "https://arxiv.org/abs/2612.29308",
+      "source_category": "cs.LG",
+      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+      "authors": [
+        "Xavier A Velez",
+        "Audrey Weigle",
+        "Qichen Li",
+        "Zuzana Koscova",
+        "Haoqi Sun",
+        "Shenghan Wen",
+        "Umakanth Katwa",
+        "Robert Thomas",
+        "Dennis Hwang",
+        "Lynn M Trotti",
+        "Emmanuel Mignot",
+        "Reza Sameni",
+        "Samaneh Nasiri",
+        "M Brandon Westover",
+        "Yashar Kiarashi",
+        "Matthew A Reyna",
+        "Gari D Clifford"
+      ],
+      "primary_subject": "Quantitative Methods (q-bio.QM)",
+      "subject_categories": [
+        "cs.LG",
+        "eess.SP",
+        "q-bio.QM"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29305",
+      "abs_url": "https://arxiv.org/abs/2612.29305",
+      "source_category": "cs.LG",
+      "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+      "authors": [
+        "Hao Shi",
+        "Yongxin Guo",
+        "Xingyuan Bu",
+        "Shilong Li",
+        "Hao Zhou",
+        "Kai Fan",
+        "Qiangpeng Yang",
+        "Shilei Wen"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29304",
+      "abs_url": "https://arxiv.org/abs/2612.29304",
+      "source_category": "cs.LG",
+      "title": "Fast Local Graph Clustering via $\\ell_1$ Diffusion",
+      "authors": [
+        "Malika Satayeva",
+        "Meher Chaitanya Pindiprolu",
+        "Aristides Gionis"
+      ],
+      "primary_subject": "Social and Information Networks (cs.SI)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.SI"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29267",
+      "abs_url": "https://arxiv.org/abs/2612.29267",
+      "source_category": "cs.LG",
+      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+      "authors": [
+        "Chuye Hong",
+        "Qiayuan Liao",
+        "Koushil Sreenath"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.MA",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29261",
+      "abs_url": "https://arxiv.org/abs/2612.29261",
+      "source_category": "cs.LG",
+      "title": "Imitative Autonomous Play for Robotic World Model Data Collection",
+      "authors": [
+        "Albert J. Zhai",
+        "Huang Huang",
+        "Yide Shentu",
+        "Philipp Wu"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29251",
+      "abs_url": "https://arxiv.org/abs/2612.29251",
+      "source_category": "cs.LG",
+      "title": "Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors",
+      "authors": [
+        "Michail Spitieris",
+        "Ingelin STeinsland"
+      ],
+      "primary_subject": "Methodology (stat.ME)",
+      "subject_categories": [
+        "cs.LG",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29219",
+      "abs_url": "https://arxiv.org/abs/2612.29219",
+      "source_category": "cs.LG",
+      "title": "Learning to Bargain Through an Allocation-Sensitive Value Bridge",
+      "authors": [
+        "Mazen Hamid",
+        "Jeremy Kedziora"
+      ],
+      "primary_subject": "Multiagent Systems (cs.MA)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29218",
+      "abs_url": "https://arxiv.org/abs/2612.29218",
+      "source_category": "cs.LG",
+      "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+      "authors": [
+        "Johan Fredin Haslum",
+        "Alán F. Muñoz",
+        "Cihan Ruan",
+        "Anne E. Carpenter",
+        "Shantanu Singh",
+        "Runxi Shen"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG",
+        "q-bio.QM",
+        "q-bio.SC"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29194",
+      "abs_url": "https://arxiv.org/abs/2612.29194",
+      "source_category": "cs.LG",
+      "title": "When can repeated queries dominate a single query?",
+      "authors": [
+        "Yuxuan Han",
+        "Zhongyuan Lyu",
+        "Xiaocong Xu",
+        "Zhengyuan Zhou"
+      ],
+      "primary_subject": "Machine Learning (stat.ML)",
+      "subject_categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29191",
+      "abs_url": "https://arxiv.org/abs/2612.29191",
+      "source_category": "cs.LG",
+      "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+      "authors": [
+        "Jai Bardhan",
+        "Elizaveta Isianova",
+        "Josef Sivic",
+        "Vladimir Petrik"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29172",
+      "abs_url": "https://arxiv.org/abs/2612.29172",
+      "source_category": "cs.LG",
+      "title": "When Maps Are Incomplete: Evaluating Vision-Language-Guided Navigation Against Nav2",
+      "authors": [
+        "Brian Fitzpatrick",
+        "Noorbakhsh Amiri Golilarz",
+        "Soroush Korivand"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29158",
+      "abs_url": "https://arxiv.org/abs/2612.29158",
+      "source_category": "cs.LG",
+      "title": "Curvilinear search via constraint curvature",
+      "authors": [
+        "Xinhui Xiong",
+        "Bin Gao",
+        "P.-A. Absil"
+      ],
+      "primary_subject": "Optimization and Control (math.OC)",
+      "subject_categories": [
+        "cs.LG",
+        "math.DG",
+        "math.OC"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29142",
+      "abs_url": "https://arxiv.org/abs/2612.29142",
+      "source_category": "cs.LG",
+      "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+      "authors": [
+        "Advait Gupta",
+        "Hasin Us Sami",
+        "Basak Guler",
+        "Hang Qiu",
+        "Srikanth Krishnamurthy",
+        "Amit Roy-Chowdhury"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29121",
+      "abs_url": "https://arxiv.org/abs/2612.29121",
+      "source_category": "cs.LG",
+      "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+      "authors": [
+        "Lorenzo Calisti",
+        "Leonardo Bigelli",
+        "Emanuele Lattanzi"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29096",
+      "abs_url": "https://arxiv.org/abs/2612.29096",
+      "source_category": "cs.LG",
+      "title": "Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback",
+      "authors": [
+        "Vicente Barros",
+        "Luis Carlos Casanova Afonso",
+        "Jorge Miguel Ferreira da Silva",
+        "João Rafael Almeida",
+        "José Luis Oliveira"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29092",
+      "abs_url": "https://arxiv.org/abs/2612.29092",
+      "source_category": "cs.LG",
+      "title": "Mosaic: Improving Out-of-Distribution Detection in Vision Transformers with Patch Representations",
+      "authors": [
+        "Md Tawheedul Islam Bhuian",
+        "Md Farhan Sadiq",
+        "Rahim Hossain",
+        "Kyoung-Don Kang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29078",
+      "abs_url": "https://arxiv.org/abs/2612.29078",
+      "source_category": "cs.LG",
+      "title": "How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks",
+      "authors": [
+        "Enming Liang",
+        "Minghua Chen"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29050",
+      "abs_url": "https://arxiv.org/abs/2612.29050",
+      "source_category": "cs.LG",
+      "title": "Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians",
+      "authors": [
+        "Mingran Kong",
+        "Bartomeu Monserrat"
+      ],
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29037",
+      "abs_url": "https://arxiv.org/abs/2612.29037",
+      "source_category": "cs.LG",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "authors": [
+        "Yuanhao Guo",
+        "Junhao Tan",
+        "Hejun Zhang",
+        "Boxuan Dong",
+        "Bin Xiao",
+        "Junyi Hu",
+        "Zhenxiong Tan",
+        "Weihao Yu"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29034",
+      "abs_url": "https://arxiv.org/abs/2612.29034",
+      "source_category": "cs.LG",
+      "title": "Usersonas: How Language Models Hold and Use Information About the User",
+      "authors": [
+        "Anna B. Stephenson",
+        "Ondřej Havlíček",
+        "Ivar Frisch",
+        "Raymond Douglas",
+        "Jan Kulveit"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.29006",
+      "abs_url": "https://arxiv.org/abs/2612.29006",
+      "source_category": "cs.LG",
+      "title": "Feature-Based Transfer Learning via Dependence-Adjusted False Negative Control",
+      "authors": [
+        "Xinge Jessie Jeng",
+        "Jingtian Bai"
+      ],
+      "primary_subject": "Machine Learning (stat.ML)",
+      "subject_categories": [
+        "cs.LG",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28996",
+      "abs_url": "https://arxiv.org/abs/2612.28996",
+      "source_category": "cs.LG",
+      "title": "Molecularizing Modern AI Models",
+      "authors": [
+        "Toshiaki Koike-Akino"
+      ],
+      "primary_subject": "Emerging Technologies (cs.ET)",
+      "subject_categories": [
+        "cs.ET",
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28974",
+      "abs_url": "https://arxiv.org/abs/2612.28974",
+      "source_category": "cs.LG",
+      "title": "FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation",
+      "authors": [
+        "Tengteng Zhu",
+        "Can Liu",
+        "Feng Liang",
+        "Wen Xiaolin",
+        "Kai Yin",
+        "Hao Wang",
+        "Yong Wang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28966",
+      "abs_url": "https://arxiv.org/abs/2612.28966",
+      "source_category": "cs.LG",
+      "title": "Face inversion effects in a vision--language model",
+      "authors": [
+        "Jonathan Prunty",
+        "John Burden",
+        "Patrick Quinn",
+        "Lucy Cheke"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28884",
+      "abs_url": "https://arxiv.org/abs/2612.28884",
+      "source_category": "cs.LG",
+      "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
+      "authors": [
+        "Zhenyu Zhang",
+        "Zhichao Cao"
+      ],
+      "primary_subject": "Distributed, Parallel, and Cluster Computing (cs.DC)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.DC",
+        "cs.LG",
+        "cs.PF"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28806",
+      "abs_url": "https://arxiv.org/abs/2612.28806",
+      "source_category": "cs.LG",
+      "title": "Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies",
+      "authors": [
+        "Xuefeng Wang",
+        "Xinyi Tang",
+        "Lei Zhang"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28804",
+      "abs_url": "https://arxiv.org/abs/2612.28804",
+      "source_category": "cs.LG",
+      "title": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
+      "authors": [
+        "Zinan Liu",
+        "Zhaolin Men",
+        "Chengbo Yan",
+        "Qiutian Li",
+        "Yawei Li",
+        "Cheston Tan",
+        "Lin Wang"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.NE",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28801",
+      "abs_url": "https://arxiv.org/abs/2612.28801",
+      "source_category": "cs.LG",
+      "title": "Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams",
+      "authors": [
+        "Shahrzad Esmat",
+        "Sriram Chakaravarthy",
+        "Sanyukta Tuti",
+        "Aryan Mistry",
+        "Kiran Byadarhaly",
+        "Ali Jannesari",
+        "Harish Kashyap"
+      ],
+      "primary_subject": "Software Engineering (cs.SE)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.SE"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28787",
+      "abs_url": "https://arxiv.org/abs/2612.28787",
+      "source_category": "cs.LG",
+      "title": "Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M",
+      "authors": [
+        "Jiaqi Zheng",
+        "Shi Tang",
+        "Zirui Chen",
+        "Xiaoyang Dong"
+      ],
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "subject_categories": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28765",
+      "abs_url": "https://arxiv.org/abs/2612.28765",
+      "source_category": "cs.LG",
+      "title": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling",
+      "authors": [
+        "Hongjun Xu",
+        "Jiaxin Bai"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28743",
+      "abs_url": "https://arxiv.org/abs/2612.28743",
+      "source_category": "cs.LG",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "authors": [
+        "Jörg Frochte"
+      ],
+      "primary_subject": "Computers and Society (cs.CY)",
+      "subject_categories": [
+        "cs.CY",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28719",
+      "abs_url": "https://arxiv.org/abs/2612.28719",
+      "source_category": "cs.LG",
+      "title": "Certifying Segmentation Performance Gains Under Benchmark Reweighting",
+      "authors": [
+        "Trong Cuong Tran",
+        "Binh Minh Tran"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28716",
+      "abs_url": "https://arxiv.org/abs/2612.28716",
+      "source_category": "cs.LG",
+      "title": "TwinCore: Native-Exact Heterogeneous CPU-GPU Serving for Memory-Constrained MoE Models",
+      "authors": [
+        "Can Xiao",
+        "Kangda Cui",
+        "Renpeng Zhang",
+        "Huage Deng",
+        "Bo Jiang",
+        "Lei Wang"
+      ],
+      "primary_subject": "Distributed, Parallel, and Cluster Computing (cs.DC)",
+      "subject_categories": [
+        "cs.AR",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28714",
+      "abs_url": "https://arxiv.org/abs/2612.28714",
+      "source_category": "cs.LG",
+      "title": "Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models",
+      "authors": [
+        "Marc Lafon",
+        "Elias Ramzi",
+        "Monika Wysoczańska",
+        "Spyros Gidaris",
+        "Renaud Marlet"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28653",
+      "abs_url": "https://arxiv.org/abs/2612.28653",
+      "source_category": "cs.LG",
+      "title": "Music Emotion Recognition Using Interpretable MIDI Features: An Empirical Study of 6,000 XMIDI Files",
+      "authors": [
+        "Abiola Mayokun Aderoju",
+        "Great Linus Etim",
+        "Adekunle Oyewumi Ojewande",
+        "Mba Obasi Odim"
+      ],
+      "primary_subject": "Sound (cs.SD)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28650",
+      "abs_url": "https://arxiv.org/abs/2612.28650",
+      "source_category": "cs.LG",
+      "title": "Noise Robustness of Deep-Learning-Based Stress Concentration Factor Estimation from Weld Bead Point Clouds",
+      "authors": [
+        "Mao Yokoyama",
+        "Minato Akahori",
+        "Tetsuo Okada",
+        "Yasumi Kawamura",
+        "Ginga Hayakawa"
+      ],
+      "primary_subject": "Computational Engineering, Finance, and Science (cs.CE)",
+      "subject_categories": [
+        "cs.CE",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28610",
+      "abs_url": "https://arxiv.org/abs/2612.28610",
+      "source_category": "cs.LG",
+      "title": "Budget-Aware State Criticality via Optimal Interventions under Decaying Agency",
+      "authors": [
+        "Niklas Dieckow",
+        "Pierre-Alexandre Murena"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28608",
+      "abs_url": "https://arxiv.org/abs/2612.28608",
+      "source_category": "cs.LG",
+      "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+      "authors": [
+        "Kirill Dubovikov",
+        "Martin Takáč",
+        "Salem Lahlou"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28558",
+      "abs_url": "https://arxiv.org/abs/2612.28558",
+      "source_category": "cs.LG",
+      "title": "Let It Go: Reliable Online Evolution of System Policies with Humans Out of the Loop",
+      "authors": [
+        "Jiahao Zhou",
+        "Chengliang Lin",
+        "Mingkai Dong",
+        "Haibo Chen"
+      ],
+      "primary_subject": "Operating Systems (cs.OS)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.OS"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28550",
+      "abs_url": "https://arxiv.org/abs/2612.28550",
+      "source_category": "cs.LG",
+      "title": "Thermodynamic Screening of Pharmaceutical Routes for Strongly Exothermic Steps Using Machine Learning",
+      "authors": [
+        "Navin Rajapriya",
+        "Kotaro Kawajiri"
+      ],
+      "primary_subject": "Chemical Physics (physics.chem-ph)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28536",
+      "abs_url": "https://arxiv.org/abs/2612.28536",
+      "source_category": "cs.LG",
+      "title": "Copying Verbatim Is Not Trivial: Token Misalignment in Substring-Constrained Decoding",
+      "authors": [
+        "Martin Docekal",
+        "Martin Fajcik",
+        "Pavel Smrz"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28530",
+      "abs_url": "https://arxiv.org/abs/2612.28530",
+      "source_category": "cs.LG",
+      "title": "Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation",
+      "authors": [
+        "Yijie Zhang",
+        "Congcong Ma"
+      ],
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "subject_categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28519",
+      "abs_url": "https://arxiv.org/abs/2612.28519",
+      "source_category": "cs.LG",
+      "title": "CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model",
+      "authors": [
+        "Xin Wen",
+        "Jiahua Ma",
+        "Wangxin Liu",
+        "Ruimao Zhang"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28504",
+      "abs_url": "https://arxiv.org/abs/2612.28504",
+      "source_category": "cs.LG",
+      "title": "One prediction, many explanations: evolutionary multi-objective evidence search over discourse units for suicide-risk detection",
+      "authors": [
+        "Víctor Ramos-Osuna",
+        "Raúl Lara-Cabrera",
+        "Alberto Díaz-Álvarez"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG",
+        "cs.NE"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28489",
+      "abs_url": "https://arxiv.org/abs/2612.28489",
+      "source_category": "cs.LG",
+      "title": "Multivariate ScoringBench: Benchmarking Multivariate Joint Distributional Regression",
+      "authors": [
+        "Jonas Landsgesell",
+        "Pascal Knoll",
+        "Tizian Wenzel",
+        "Mathias Niepert"
+      ],
+      "primary_subject": "Machine Learning (stat.ML)",
+      "subject_categories": [
+        "cs.LG",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28478",
+      "abs_url": "https://arxiv.org/abs/2612.28478",
+      "source_category": "cs.LG",
+      "title": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
+      "authors": [
+        "Yongxian Wei",
+        "Jiafei Lyu",
+        "Saiyong Yang",
+        "Chun Yuan",
+        "Li Shen"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28473",
+      "abs_url": "https://arxiv.org/abs/2612.28473",
+      "source_category": "cs.LG",
+      "title": "The Price of Missing Labels under Routed Binary Readout",
+      "authors": [
+        "Roberto Fernández-Barrios",
+        "Iker Pastor-López",
+        "Rubén López De Juan",
+        "Pablo García Bringas"
+      ],
+      "primary_subject": "Machine Learning (stat.ML)",
+      "subject_categories": [
+        "cs.IT",
+        "cs.LG",
+        "math.ST",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28445",
+      "abs_url": "https://arxiv.org/abs/2612.28445",
+      "source_category": "cs.LG",
+      "title": "Checking the Statistics Before the Sum: A Statistics-Aware Fault Check for One-Shot Federated Ridge Classification",
+      "authors": [
+        "Saqib Hussain Bangash"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28439",
+      "abs_url": "https://arxiv.org/abs/2612.28439",
+      "source_category": "cs.LG",
+      "title": "Data centres on the distribution grid underuse their connection capacity",
+      "authors": [
+        "C. Fusar Bassini"
+      ],
+      "primary_subject": "General Economics (econ.GN)",
+      "subject_categories": [
+        "cs.LG",
+        "econ.GN"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28386",
+      "abs_url": "https://arxiv.org/abs/2612.28386",
+      "source_category": "cs.LG",
+      "title": "Energy-Calibrated Task-Oriented Communication for Cooperative Multi-UAV Edge Inference",
+      "authors": [
+        "Exaud Tarimo",
+        "Huanlai Xing",
+        "Lexi Xu",
+        "Zonghai Zhu",
+        "Li Feng"
+      ],
+      "primary_subject": "Emerging Technologies (cs.ET)",
+      "subject_categories": [
+        "cs.ET",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28378",
+      "abs_url": "https://arxiv.org/abs/2612.28378",
+      "source_category": "cs.LG",
+      "title": "A Benchmark for Compact Aerial Face Recognition Across Acquisition Days",
+      "authors": [
+        "Athanasios Angelakis",
+        "Marta Gomez-Barrero"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28368",
+      "abs_url": "https://arxiv.org/abs/2612.28368",
+      "source_category": "cs.LG",
+      "title": "AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression",
+      "authors": [
+        "Zihan Yang",
+        "Feng Lin",
+        "Yifan Yang",
+        "Yue-Jiao Gong",
+        "Yishan Yao",
+        "Pengyu Li",
+        "Xiaotian Yu",
+        "Aijun Li"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28365",
+      "abs_url": "https://arxiv.org/abs/2612.28365",
+      "source_category": "cs.LG",
+      "title": "An Independent Single-Protocol Evaluation of the Bilge Turkish-First Open Models",
+      "authors": [
+        "Oguzhan Katar",
+        "Emre Yilmaz",
+        "Mustafa Ulas",
+        "Ozal Yildirim"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28358",
+      "abs_url": "https://arxiv.org/abs/2612.28358",
+      "source_category": "cs.LG",
+      "title": "Differential-Inclusion-Robust Control Barrier Functions for Safe Control with On-the-Fly Learning",
+      "authors": [
+        "Ali Mesbah",
+        "Christos K. Verginis"
+      ],
+      "primary_subject": "Systems and Control (eess.SY)",
+      "subject_categories": [
+        "cs.LG",
+        "eess.SY",
+        "math.OC"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28346",
+      "abs_url": "https://arxiv.org/abs/2612.28346",
+      "source_category": "cs.LG",
+      "title": "PeekTok: Pre-Encoder Nested Tokenization for High-Resolution Transformers",
+      "authors": [
+        "Othman Sbai"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28329",
+      "abs_url": "https://arxiv.org/abs/2612.28329",
+      "source_category": "cs.LG",
+      "title": "Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference",
+      "authors": [
+        "Siju Samuel"
+      ],
+      "primary_subject": "Distributed, Parallel, and Cluster Computing (cs.DC)",
+      "subject_categories": [
+        "cs.DC",
+        "cs.LG",
+        "cs.PF"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28320",
+      "abs_url": "https://arxiv.org/abs/2612.28320",
+      "source_category": "cs.LG",
+      "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
+      "authors": [
+        "Maria K. Tzevelekou",
+        "Alexandros Barmperis",
+        "George K. Matsopoulos"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG",
+        "q-bio.NC"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28294",
+      "abs_url": "https://arxiv.org/abs/2612.28294",
+      "source_category": "cs.LG",
+      "title": "TSpot: A Simple Ensemble Sets the One-Frame State of the Art in Tennis Event Spotting",
+      "authors": [
+        "Kaijun Lin",
+        "Qijie Feng"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28290",
+      "abs_url": "https://arxiv.org/abs/2612.28290",
+      "source_category": "cs.LG",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "authors": [
+        "Siqi Miao",
+        "Xuehan Xiong",
+        "Youbao Tang",
+        "Bo Wu",
+        "Pan Li",
+        "Ting Yu"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28265",
+      "abs_url": "https://arxiv.org/abs/2612.28265",
+      "source_category": "cs.LG",
+      "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+      "authors": [
+        "Jingchen Nie",
+        "Ningyue Wang",
+        "Rongjin Zheng",
+        "Guangqi Jiang",
+        "Yuxuan Xu",
+        "Kunqi Xu",
+        "Mengdi Xu",
+        "Mingyu Ding",
+        "Xueyan Zou"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28253",
+      "abs_url": "https://arxiv.org/abs/2612.28253",
+      "source_category": "cs.LG",
+      "title": "Teach What the Student Can Execute: Executable Privileged Distillation for Multi-Turn Whole-Slide Agents",
+      "authors": [
+        "Xinyu Yang",
+        "Qinghua Lin",
+        "Xin Liu"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28227",
+      "abs_url": "https://arxiv.org/abs/2612.28227",
+      "source_category": "cs.LG",
+      "title": "Composable and Exact Context Parallelism for Million-Token LLM Training",
+      "authors": [
+        "Honghao Ma",
+        "Hengmao Zhang"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28223",
+      "abs_url": "https://arxiv.org/abs/2612.28223",
+      "source_category": "cs.LG",
+      "title": "Measuring AI Text in Training Data Without a Detector: The Déjà Vu Method",
+      "authors": [
+        "Misha Lyashenko",
+        "Danyl Yarmolenko"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28207",
+      "abs_url": "https://arxiv.org/abs/2612.28207",
+      "source_category": "cs.LG",
+      "title": "Keeping a Public Story Straight: Memory Interventions for LLM Agents in AIWolf",
+      "authors": [
+        "Seungjae Ryan Lee"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28168",
+      "abs_url": "https://arxiv.org/abs/2612.28168",
+      "source_category": "cs.LG",
+      "title": "Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning",
+      "authors": [
+        "Zinan Liu",
+        "Soumyaratna Debnath",
+        "Zhaolin Men",
+        "Lin Wang"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.NE"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28154",
+      "abs_url": "https://arxiv.org/abs/2612.28154",
+      "source_category": "cs.LG",
+      "title": "One Flow, Two Tasks: Direct Classification from Class-Structured Flow Matching",
+      "authors": [
+        "Mshari Alsirhni",
+        "Senjian An",
+        "Ling Li",
+        "Qilin Li"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28138",
+      "abs_url": "https://arxiv.org/abs/2612.28138",
+      "source_category": "cs.LG",
+      "title": "Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks",
+      "authors": [
+        "Yen-hsuan Tseng"
+      ],
+      "primary_subject": "Machine Learning (stat.ML)",
+      "subject_categories": [
+        "cs.LG",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28106",
+      "abs_url": "https://arxiv.org/abs/2612.28106",
+      "source_category": "cs.LG",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "authors": [
+        "Harsh Pare",
+        "Naman Jain",
+        "Jayakrishna Sahit Patnala",
+        "Sachin Kumar Singh",
+        "Siddharth Batra"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28080",
+      "abs_url": "https://arxiv.org/abs/2612.28080",
+      "source_category": "cs.LG",
+      "title": "Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes",
+      "authors": [
+        "Hadi Mohammadi"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28077",
+      "abs_url": "https://arxiv.org/abs/2612.28077",
+      "source_category": "cs.LG",
+      "title": "The Architecture Was Doing the Work: Why NLI Debiasing Results Do Not Generalise",
+      "authors": [
+        "Prabhjot Singh"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28068",
+      "abs_url": "https://arxiv.org/abs/2612.28068",
+      "source_category": "cs.LG",
+      "title": "Fast Band Structure Calculation of Photonic Crystals via Rayleigh-Ritz Method on DEN Subspace",
+      "authors": [
+        "Haoqian Li",
+        "Jiguang Sun",
+        "Zhiwen Zhang"
+      ],
+      "primary_subject": "Optics (physics.optics)",
+      "subject_categories": [
+        "cs.LG",
+        "math.NA"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28056",
+      "abs_url": "https://arxiv.org/abs/2612.28056",
+      "source_category": "cs.LG",
+      "title": "Better Than a Perfect Match? When Soft-DTW Divergences Reward Distortion",
+      "authors": [
+        "Yechan Cho",
+        "Jaeson Jang"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28038",
+      "abs_url": "https://arxiv.org/abs/2612.28038",
+      "source_category": "cs.LG",
+      "title": "Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents",
+      "authors": [
+        "Haoxuan Jia",
+        "Yingguang Yang",
+        "Yang Liu",
+        "Shang Luo",
+        "Chenhao Wu",
+        "Yangming Li",
+        "Yancheng Chen",
+        "Kefu Xu",
+        "Congjing Ran",
+        "Hao Peng",
+        "Philip S. Yu",
+        "Bin Chong"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.DS",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.28005",
+      "abs_url": "https://arxiv.org/abs/2612.28005",
+      "source_category": "cs.LG",
+      "title": "Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL",
+      "authors": [
+        "Yongjae Shin",
+        "Seongmin Kim",
+        "Jongseong Chae",
+        "Jongeui Park",
+        "Jeongwoo Park",
+        "Youngchul Sung"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27965",
+      "abs_url": "https://arxiv.org/abs/2612.27965",
+      "source_category": "cs.LG",
+      "title": "Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation",
+      "authors": [
+        "Wenhao Li",
+        "Yurong Liu",
+        "Kai Kang",
+        "Yilong Yin",
+        "Liqiang Nie"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27954",
+      "abs_url": "https://arxiv.org/abs/2612.27954",
+      "source_category": "cs.LG",
+      "title": "Multiple Shooting for Gradient-Based Planning with World Models",
+      "authors": [
+        "Oumayma Bounou",
+        "Yann LeCun"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27951",
+      "abs_url": "https://arxiv.org/abs/2612.27951",
+      "source_category": "cs.LG",
+      "title": "What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models",
+      "authors": [
+        "Guilherme Dallmann Lima",
+        "Ulisses Brisolara Corrêa",
+        "Marilia Rosa Silveira",
+        "Larissa Astrogildo de Freitas"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27946",
+      "abs_url": "https://arxiv.org/abs/2612.27946",
+      "source_category": "cs.LG",
+      "title": "Estimation of the Stress Concentration Factor and Stress Gradient around Weld Beads Using Machine Learning",
+      "authors": [
+        "Mao Yokoyama",
+        "Fei Wang",
+        "Tetsuo Okada",
+        "Yasumi Kawamura",
+        "Ginga Hayakawa"
+      ],
+      "primary_subject": "Computational Engineering, Finance, and Science (cs.CE)",
+      "subject_categories": [
+        "cs.CE",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27932",
+      "abs_url": "https://arxiv.org/abs/2612.27932",
+      "source_category": "cs.LG",
+      "title": "Representation Regularization and Human Alignment in Embedding-Based Text Evaluation",
+      "authors": [
+        "Zahra Sadeghi",
+        "Gabriel Spadon",
+        "Evangelos Milios"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27924",
+      "abs_url": "https://arxiv.org/abs/2612.27924",
+      "source_category": "cs.LG",
+      "title": "What Limits Few-Step Diffusion Bridge Sampling?",
+      "authors": [
+        "Sankarshana Venugopal",
+        "Mohammad Mostafavi",
+        "Jonghyun Choi"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27856",
+      "abs_url": "https://arxiv.org/abs/2612.27856",
+      "source_category": "cs.LG",
+      "title": "Sparse Factor Rotation on the Manifold of Orthogonal Matrices",
+      "authors": [
+        "Aramayis Dallakyan",
+        "Mohsen Pourahmadi"
+      ],
+      "primary_subject": "Machine Learning (stat.ML)",
+      "subject_categories": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27836",
+      "abs_url": "https://arxiv.org/abs/2612.27836",
+      "source_category": "cs.LG",
+      "title": "AI-Assisted Software as a Medical Device (SaMD) Development with MAEA",
+      "authors": [
+        "Joshua Owoyemi"
+      ],
+      "primary_subject": "Software Engineering (cs.SE)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.SE"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27792",
+      "abs_url": "https://arxiv.org/abs/2612.27792",
+      "source_category": "cs.LG",
+      "title": "TerriFi: Territory Fields of the Earth",
+      "authors": [
+        "Maan Qraitem",
+        "Brian Wei",
+        "Daniel Cher",
+        "Eric Xing",
+        "Isaac Corley",
+        "Nathan Jacobs"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27764",
+      "abs_url": "https://arxiv.org/abs/2612.27764",
+      "source_category": "cs.LG",
+      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+      "authors": [
+        "Farnaz Sadat Mirnezami",
+        "Heidar Davoudi",
+        "Ali Neshati"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.HC",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27750",
+      "abs_url": "https://arxiv.org/abs/2612.27750",
+      "source_category": "cs.LG",
+      "title": "Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting",
+      "authors": [
+        "Prathap Selvakumar"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27737",
+      "abs_url": "https://arxiv.org/abs/2612.27737",
+      "source_category": "cs.LG",
+      "title": "Depth- and Rank-Selective Multilinear Transformation Layers for Compact CNNs",
+      "authors": [
+        "Van Tien Nguyen",
+        "Mayur Dhanaraj",
+        "Panagiotis Markopoulos"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27731",
+      "abs_url": "https://arxiv.org/abs/2612.27731",
+      "source_category": "cs.LG",
+      "title": "Why can SGD prefer flatter minima? A pedagogical toy model",
+      "authors": [
+        "Ilya Nemenman"
+      ],
+      "primary_subject": "Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27729",
+      "abs_url": "https://arxiv.org/abs/2612.27729",
+      "source_category": "cs.LG",
+      "title": "The Jacobian Energy Deficit in Generative Modeling",
+      "authors": [
+        "Konpat Preechakul",
+        "Jorge Diaz Chao",
+        "Donghoon Ahn",
+        "Runqian Wang",
+        "A. Sophia Koepke",
+        "Nicolas Dufour",
+        "Alexei A. Efros"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27721",
+      "abs_url": "https://arxiv.org/abs/2612.27721",
+      "source_category": "cs.LG",
+      "title": "Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO",
+      "authors": [
+        "Shaoyang Sun",
+        "Chongwen Huang"
+      ],
+      "primary_subject": "Information Theory (cs.IT)",
+      "subject_categories": [
+        "cs.IT",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27718",
+      "abs_url": "https://arxiv.org/abs/2612.27718",
+      "source_category": "cs.LG",
+      "title": "Structured Brain-to-Image Decoding via Manifold Alignment",
+      "authors": [
+        "Zhiqi Lin",
+        "Yanning Wu",
+        "Wei Chen",
+        "Delu Zeng",
+        "Qibin Zhao",
+        "Min Chen",
+        "Jonathan M. Garibaldi"
+      ],
+      "primary_subject": "Image and Video Processing (eess.IV)",
+      "subject_categories": [
+        "cs.LG",
+        "eess.IV"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27710",
+      "abs_url": "https://arxiv.org/abs/2612.27710",
+      "source_category": "cs.LG",
+      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+      "authors": [
+        "Rohith Reddy Bellibatlu",
+        "Manpreet Singh",
+        "Rahul Joshi"
+      ],
+      "primary_subject": "Computation and Language (cs.CL)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.DL",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27671",
+      "abs_url": "https://arxiv.org/abs/2612.27671",
+      "source_category": "cs.LG",
+      "title": "DamBreakNet: A Hydrograph-Conditioned Convolutional Neural Network for Dam-Break Flood Mapping",
+      "authors": [
+        "Marcus Nóbrega Gomes Júnior"
+      ],
+      "primary_subject": "Geophysics (physics.geo-ph)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27653",
+      "abs_url": "https://arxiv.org/abs/2612.27653",
+      "source_category": "cs.LG",
+      "title": "SkipBand: Training VLMs on Questions That Are Hard, but Not Too Hard",
+      "authors": [
+        "Shahrzad Esmat",
+        "Sriram Chakaravarthy",
+        "Kiran Byadarhaly",
+        "Ali Jannesari",
+        "Harish Kashyap"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27649",
+      "abs_url": "https://arxiv.org/abs/2612.27649",
+      "source_category": "cs.LG",
+      "title": "Energy-Efficient LLM-Based Decompilation via a Two-Stage Pipeline on Constrained Hardware",
+      "authors": [
+        "Rodolphe Picot",
+        "Ahmad Shahnejat Bushehri",
+        "Felipe Gohring de Magalhães",
+        "Maroua Ben Atti",
+        "Alejandro Quintero",
+        "Gabriela Nicolescu"
+      ],
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "subject_categories": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27622",
+      "abs_url": "https://arxiv.org/abs/2612.27622",
+      "source_category": "cs.LG",
+      "title": "A Generative Computational Calculus of Physical Complexity",
+      "authors": [
+        "Nima Dehghani"
+      ],
+      "primary_subject": "Statistical Mechanics (cond-mat.stat-mech)",
+      "subject_categories": [
+        "cs.IT",
+        "cs.LG",
+        "nlin.AO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27620",
+      "abs_url": "https://arxiv.org/abs/2612.27620",
+      "source_category": "cs.LG",
+      "title": "Inlining MLIR with Machine Learning Guided Optimization",
+      "authors": [
+        "Andrew Kallai",
+        "Sunita Chandrasekaran"
+      ],
+      "primary_subject": "Programming Languages (cs.PL)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.PL"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27603",
+      "abs_url": "https://arxiv.org/abs/2612.27603",
+      "source_category": "cs.LG",
+      "title": "HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory",
+      "authors": [
+        "Mufeng Chen",
+        "Luqi Zheng",
+        "Haitong Li"
+      ],
+      "primary_subject": "Hardware Architecture (cs.AR)",
+      "subject_categories": [
+        "cs.AR",
+        "cs.ET",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27582",
+      "abs_url": "https://arxiv.org/abs/2612.27582",
+      "source_category": "cs.LG",
+      "title": "A Description is Worth a Million Clicks",
+      "authors": [
+        "André F. Cruz",
+        "Andreas Bjerre-Nielsen",
+        "Jon Kleinberg",
+        "Rediet Abebe"
+      ],
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "subject_categories": [
+        "cs.CY",
+        "cs.IR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27577",
+      "abs_url": "https://arxiv.org/abs/2612.27577",
+      "source_category": "cs.LG",
+      "title": "FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving",
+      "authors": [
+        "Mona Mirzaie",
+        "Julie Stephany Berrio-Perez",
+        "Bodo Rosenhahn"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27576",
+      "abs_url": "https://arxiv.org/abs/2612.27576",
+      "source_category": "cs.LG",
+      "title": "Understanding Distribution Structure on Calibrated Recommendation Systems: A Study on Genre-Based Movie Recommendation",
+      "authors": [
+        "Diego Correa da Silva",
+        "Denis Robson Dantas Boaventura",
+        "Mayki dos Santos Oliveira",
+        "Eduardo Ferreira da Silva",
+        "Joel Machado Pires",
+        "Frederico Araújo Durão"
+      ],
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "subject_categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27570",
+      "abs_url": "https://arxiv.org/abs/2612.27570",
+      "source_category": "cs.LG",
+      "title": "Learning Shared Crystal-Language Representations through Progressive Alignment",
+      "authors": [
+        "Xianrong Liu",
+        "David Ming Segura",
+        "Jeremy Goumaz",
+        "Philippe Schwaller",
+        "Tong Xie"
+      ],
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "subject_categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27511",
+      "abs_url": "https://arxiv.org/abs/2612.27511",
+      "source_category": "cs.LG",
+      "title": "Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2",
+      "authors": [
+        "James P. C. Duncan",
+        "Troy Arcomano",
+        "Spencer K. Clark",
+        "Elynn Wu",
+        "Brian Henn",
+        "Anna Kwa",
+        "Jeremy McGibbon",
+        "W. Andre Perkins",
+        "Adam Subel",
+        "Surya Dheeshjith",
+        "William J. Hurlin",
+        "Mitchell Bushuk",
+        "Alistair Adcroft",
+        "Christopher Bretherton",
+        "Laure Zanna",
+        "Oliver Watt-Meyer"
+      ],
+      "primary_subject": "Atmospheric and Oceanic Physics (physics.ao-ph)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27496",
+      "abs_url": "https://arxiv.org/abs/2612.27496",
+      "source_category": "cs.LG",
+      "title": "End-to-End Test-Time Training for Object Navigation",
+      "authors": [
+        "Xinhao Li",
+        "Hanrong Ye",
+        "Yukang Chen",
+        "Pavlo Molchanov",
+        "Jan Kautz",
+        "Sifei Liu"
+      ],
+      "primary_subject": "Robotics (cs.RO)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27495",
+      "abs_url": "https://arxiv.org/abs/2612.27495",
+      "source_category": "cs.LG",
+      "title": "Structured-Edit Backdoors on Event Extraction: Inverting Time, Dropping Arguments, and a Task-Structure Defense",
+      "authors": [
+        "Ruiyang Zhang"
+      ],
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "subject_categories": [
+        "cs.CL",
+        "cs.CR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27494",
+      "abs_url": "https://arxiv.org/abs/2612.27494",
+      "source_category": "cs.LG",
+      "title": "Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP",
+      "authors": [
+        "Uyen N. Le-Khac",
+        "Golnoush Abaei",
+        "Hieu Thao Nguyen",
+        "Vinh Truong"
+      ],
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CR",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27492",
+      "abs_url": "https://arxiv.org/abs/2612.27492",
+      "source_category": "cs.LG",
+      "title": "Algorithmic Stability of LTL Safety Specification Mining for LLM Agent Runtime Monitors",
+      "authors": [
+        "Ruiyang Zhang"
+      ],
+      "primary_subject": "Cryptography and Security (cs.CR)",
+      "subject_categories": [
+        "cs.CR",
+        "cs.LG",
+        "cs.LO"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27491",
+      "abs_url": "https://arxiv.org/abs/2612.27491",
+      "source_category": "cs.LG",
+      "title": "Randomized Block and Parallel Proximal Linearization without Mandatory Sweeps",
+      "authors": [
+        "Weifeng Yang"
+      ],
+      "primary_subject": "Optimization and Control (math.OC)",
+      "subject_categories": [
+        "cs.LG",
+        "math.OC"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27424",
+      "abs_url": "https://arxiv.org/abs/2612.27424",
+      "source_category": "cs.LG",
+      "title": "From Explainability to Operational Verification using Symbolic AI for Deep Reinforcement Learning in Mobile Networks",
+      "authors": [
+        "Abhishek Duttagupta",
+        "MohammadErfan Jabbari",
+        "Claudio Fiandrino",
+        "Marco Fiore",
+        "Joerg Widmer"
+      ],
+      "primary_subject": "Networking and Internet Architecture (cs.NI)",
+      "subject_categories": [
+        "cs.LG",
+        "cs.NI"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27420",
+      "abs_url": "https://arxiv.org/abs/2612.27420",
+      "source_category": "cs.LG",
+      "title": "VLM-Guided Cross-Encoders for Scalable Search Relevance",
+      "authors": [
+        "Austin Jenkins",
+        "Han Wang",
+        "Sheng-Min Shih",
+        "Mukuntha Narayanan Sundararaman",
+        "Bonnie Liu",
+        "Manas Pathak",
+        "Pak-Ming Cheung",
+        "Xi Chen",
+        "Roberto Konow"
+      ],
+      "primary_subject": "Information Retrieval (cs.IR)",
+      "subject_categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27418",
+      "abs_url": "https://arxiv.org/abs/2612.27418",
+      "source_category": "cs.LG",
+      "title": "Interpret Like A Radiologist: Deliberative (System 2) Inference for Medical Vision-Language Models",
+      "authors": [
+        "Pranav Kulkarni",
+        "Heng Huang",
+        "Florence X. Doo"
+      ],
+      "primary_subject": "Image and Video Processing (eess.IV)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "eess.IV"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27407",
+      "abs_url": "https://arxiv.org/abs/2612.27407",
+      "source_category": "cs.LG",
+      "title": "Kernelized Koopman Representation Geometry Governs Transient Amplification in Neural Dynamical Systems",
+      "authors": [
+        "Himanshu Singh"
+      ],
+      "primary_subject": "Dynamical Systems (math.DS)",
+      "subject_categories": [
+        "cs.LG",
+        "math.DS",
+        "math.FA",
+        "math.RT"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27349",
+      "abs_url": "https://arxiv.org/abs/2612.27349",
+      "source_category": "cs.LG",
+      "title": "Hysteretic dynamics of nonlinear learning in neural networks",
+      "authors": [
+        "Omri Lesser",
+        "Asadullah Bhuiyan",
+        "Debanjan Chowdhury"
+      ],
+      "primary_subject": "Disordered Systems and Neural Networks (cond-mat.dis-nn)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27331",
+      "abs_url": "https://arxiv.org/abs/2612.27331",
+      "source_category": "cs.LG",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "authors": [
+        "Arena Team",
+        "Anastasios N. Angelopoulos",
+        "Kai-Wei Chang",
+        "Wei-Lin Chiang",
+        "Sam Corbett-Davies",
+        "Evan Frick",
+        "Thu Le",
+        "Shawn Liu",
+        "Chen Peng",
+        "Rattana Pukdee",
+        "Ion Stoica",
+        "Lezhi Tan",
+        "Clayton Thorrez",
+        "Ryan J. Tibshirani",
+        "Aryan Vichare",
+        "Kunhe Yang",
+        "Wayne Zhang",
+        "Tijana Zrnic"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "stat.AP",
+        "stat.ME"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27316",
+      "abs_url": "https://arxiv.org/abs/2612.27316",
+      "source_category": "cs.LG",
+      "title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
+      "authors": [
+        "Bryant Yuhao Liu",
+        "Shengfeng Yang"
+      ],
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "subject_categories": [
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27294",
+      "abs_url": "https://arxiv.org/abs/2612.27294",
+      "source_category": "cs.LG",
+      "title": "Gx: Prefix-Coded Floating-Point Words with a Fitted Per-Tensor Precision Allocation",
+      "authors": [
+        "John C. Howell"
+      ],
+      "primary_subject": "Hardware Architecture (cs.AR)",
+      "subject_categories": [
+        "cs.AR",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27291",
+      "abs_url": "https://arxiv.org/abs/2612.27291",
+      "source_category": "cs.LG",
+      "title": "Fuzzy Join of Data with Shared Features",
+      "authors": [
+        "Donghui Yan",
+        "Yingjie Wang",
+        "Haiping Xu",
+        "Chenyu Li",
+        "Hongyu Zhao"
+      ],
+      "primary_subject": "Databases (cs.DB)",
+      "subject_categories": [
+        "cs.DB",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27282",
+      "abs_url": "https://arxiv.org/abs/2612.27282",
+      "source_category": "cs.LG",
+      "title": "Reliable Activation Steering under Sampling",
+      "authors": [
+        "Kristiyan Sakalyan",
+        "Niklas Herbster",
+        "Tommaso Tosato",
+        "Gauthier Gidel",
+        "Leo Schwinn"
+      ],
+      "primary_subject": "Artificial Intelligence (cs.AI)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27269",
+      "abs_url": "https://arxiv.org/abs/2612.27269",
+      "source_category": "cs.LG",
+      "title": "Toward Wireless Foundation Models: Architecture, Training Pipeline, and Case Study",
+      "authors": [
+        "Feibo Jiang",
+        "Chaofan Shen",
+        "Li Dong",
+        "Kezhi Wang",
+        "Cunhua Pan",
+        "Xianbin Wang",
+        "Jiangzhou Wang"
+      ],
+      "primary_subject": "Networking and Internet Architecture (cs.NI)",
+      "subject_categories": [
+        "cs.IT",
+        "cs.LG",
+        "cs.NI"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27258",
+      "abs_url": "https://arxiv.org/abs/2612.27258",
+      "source_category": "cs.LG",
+      "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+      "authors": [
+        "Akio Hayakawa",
+        "Masato Ishii",
+        "Takashi Shibuya",
+        "Yuki Mitsufuji"
+      ],
+      "primary_subject": "Computer Vision and Pattern Recognition (cs.CV)",
+      "subject_categories": [
+        "cs.CR",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27253",
+      "abs_url": "https://arxiv.org/abs/2612.27253",
+      "source_category": "cs.LG",
+      "title": "Channel-State-Aware Decoder Routing Using Conformal Prediction",
+      "authors": [
+        "Omer Levi",
+        "Alon Amar",
+        "Nir Weinberger"
+      ],
+      "primary_subject": "Signal Processing (eess.SP)",
+      "subject_categories": [
+        "cs.LG",
+        "eess.SP"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27252",
+      "abs_url": "https://arxiv.org/abs/2612.27252",
+      "source_category": "cs.LG",
+      "title": "A Linear Reparameterization of PROMETHEE I and II Methods, with Applications to Achievable Flow Scores and Robust Ordinal Regression",
+      "authors": [
+        "Alexandre Flachs",
+        "Yves De Smet"
+      ],
+      "primary_subject": "Optimization and Control (math.OC)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG",
+        "math.OC"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.27242",
+      "abs_url": "https://arxiv.org/abs/2612.27242",
+      "source_category": "cs.LG",
+      "title": "KAN-WiFi: Benchmarking Kolmogorov-Arnold Networks for Wi-Fi CSI-Based Human Activity Recognition",
+      "authors": [
+        "Thai Duy Quy",
+        "Hoang-Thang Ta",
+        "Ervin Yohannes"
+      ],
+      "primary_subject": "Human-Computer Interaction (cs.HC)",
+      "subject_categories": [
+        "cs.HC",
+        "cs.LG",
+        "cs.MM"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.26436",
+      "abs_url": "https://arxiv.org/abs/2612.26436",
+      "source_category": "cs.LG",
+      "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+      "authors": [
+        "Jiahao Pi",
+        "Yijun Li",
+        "Shiqian Tan",
+        "Caiyuan Ye",
+        "Canhui Li",
+        "Hanyu Gao",
+        "Quansheng Wu",
+        "Chenlin Chai"
+      ],
+      "primary_subject": "Materials Science (cond-mat.mtrl-sci)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "announcement_date": "2026-12-18"
+    },
+    {
+      "paper_id": "2612.13735",
+      "abs_url": "https://arxiv.org/abs/2612.13735",
+      "source_category": "cs.LG",
+      "title": "Benchmarking synthetic tabular data generators for structural coherence of behavioral and educational datasets",
+      "authors": [
+        "Mithun Thakkar"
+      ],
+      "primary_subject": "Computers and Society (cs.CY)",
+      "subject_categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.LG",
+        "stat.ME"
+      ],
+      "announcement_date": "2026-12-18"
+    }
+  ]
+}
