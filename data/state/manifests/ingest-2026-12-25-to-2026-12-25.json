@@ -1,0 +1,53 @@
+{
+  "stage": "ingest",
+  "start_date": "2026-12-25",
+  "end_date": "2026-12-25",
+  "created_at": "2026-12-25T07:42:25Z",
+  "categories": {
+    "cs.AI": {
+      "fetched_entries": 1608,
+      "kept_entries": 240,
+      "days": {
+        "2026-12-25": 240
+      }
+    },
+    "cs.CL": {
+      "fetched_entries": 737,
+      "kept_entries": 130,
+      "days": {
+        "2026-12-25": 130
+      }
+    },
+    "cs.CV": {
+      "fetched_entries": 1200,
+      "kept_entries": 153,
+      "days": {
+        "2026-12-25": 153
+      }
+    },
+    "cs.LG": {
+      "fetched_entries": 1494,
+      "kept_entries": 177,
+      "days": {
+        "2026-12-25": 177
+      }
+    },
+    "cs.MA": {
+      "fetched_entries": 107,
+      "kept_entries": 16,
+      "days": {
+        "2026-12-25": 16
+      }
+    }
+  },
+  "dates": {
+    "2026-12-25": {
+      "cs.AI": 240,
+      "cs.CL": 130,
+      "cs.CV": 153,
+      "cs.LG": 177,
+      "cs.MA": 16
+    }
+  },
+  "total_entries": 716
+}
